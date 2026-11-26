@@ -1,0 +1,67 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Rahu</th>
+        <th>Jupiter</th>
+        <th>Saturn</th>
+        <th>Mercury</th>
+        <th>Ketu</th>
+        <th>Venus</th>
+    </tr>
+    <tr>
+        <th> </th>
+        <th>n</th>
+        <th>n</th>
+        <th>s</th>
+        <th>u</th>
+        <th>r</th>
+        <th>n</th>
+        <th>y</th>
+        <th>u</th>
+        <th>s</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Month</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>10</td>
+        <td>7</td>
+        <td>18</td>
+        <td>16</td>
+        <td>19</td>
+        <td>17</td>
+        <td>7</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Ghatik a</td>
+        <td>18</td>
+        <td>30</td>
+        <td>21</td>
+        <td>54</td>
+        <td>48</td>
+        <td>57</td>
+        <td>51</td>
+        <td>21</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+

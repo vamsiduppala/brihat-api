@@ -1,0 +1,57 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>VEN</th>
+        <th>SN</th>
+        <th>MN</th>
+        <th>MRS</th>
+        <th>RH</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>MCY</th>
+        <th>KT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>18</td>
+        <td>0</td>
+        <td>21</td>
+        <td>24</td>
+        <td>18</td>
+        <td>27</td>
+        <td>21</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>-</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Effects of Pratyantar Dasha in the Antardasa of the Sun
+

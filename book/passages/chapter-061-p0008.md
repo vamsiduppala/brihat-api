@@ -1,0 +1,55 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>MRS</th>
+        <th>RH</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>MCY</th>
+        <th>KT</th>
+        <th>VEN</th>
+        <th>SN</th>
+        <th>MN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>18</td>
+        <td>16</td>
+        <td>19</td>
+        <td>17</td>
+        <td>7</td>
+        <td>21</td>
+        <td>16</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>21</td>
+        <td>54</td>
+        <td>48</td>
+        <td>57</td>
+        <td>21</td>
+        <td>21</td>
+        <td>0</td>
+        <td>18</td>
+        <td>30</td>
+    </tr>
+  </tbody>
+</table>
+

@@ -1,0 +1,72 @@
+<table>
+  <thead>
+    <tr>
+        <th colspan="10">Pratyantar Dasha in the Antardasa of the Moon</th>
+    </tr>
+    <tr>
+        <th> </th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Rahu</th>
+        <th>Jupiter</th>
+        <th>Saturn</th>
+        <th>Mercury</th>
+        <th>Ketu</th>
+        <th>Venus</th>
+        <th>Sun</th>
+    </tr>
+    <tr>
+        <th> </th>
+        <th>n</th>
+        <th>s</th>
+        <th>u</th>
+        <th>r</th>
+        <th>n</th>
+        <th>y</th>
+        <th>u</th>
+        <th>s</th>
+        <th>n</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Month</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>10</td>
+        <td>28</td>
+        <td>12</td>
+        <td>4</td>
+        <td>16</td>
+        <td>8</td>
+        <td>28</td>
+        <td>20</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>Ghatika</td>
+        <td>24</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+        <td>24</td>
+        <td>36</td>
+        <td>48</td>
+        <td>48</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 602</page_number>
+

@@ -1,0 +1,4925 @@
+{
+  "scope": "Every explicit API route declaration in the backend. Static control-flow inventory plus targeted runtime tests; not an independent validation of every astrological formula.",
+  "sourceSha256": "3f79edfae83b29bcc7f1cb6c03bcf924a5d6792c4bae1d0a29fa78270c75038f",
+  "totalRoutes": 270,
+  "routes": [
+    {
+      "method": "GET",
+      "path": "/health",
+      "file": "apps/api/src/server.ts",
+      "line": 202,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/mentor/status",
+      "file": "apps/api/src/server.ts",
+      "line": 210,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/mentor/chat",
+      "file": "apps/api/src/server.ts",
+      "line": 215,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/auth/register",
+      "file": "apps/api/src/server.ts",
+      "line": 282,
+      "role": "account and authentication; not a book-answer API",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/auth/login",
+      "file": "apps/api/src/server.ts",
+      "line": 287,
+      "role": "account and authentication; not a book-answer API",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/auth/me",
+      "file": "apps/api/src/server.ts",
+      "line": 292,
+      "role": "account and authentication; not a book-answer API",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/profile",
+      "file": "apps/api/src/server.ts",
+      "line": 298,
+      "role": "account and authentication; not a book-answer API",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "PUT",
+      "path": "/profile",
+      "file": "apps/api/src/server.ts",
+      "line": 304,
+      "role": "account and authentication; not a book-answer API",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/auth/password",
+      "file": "apps/api/src/server.ts",
+      "line": 327,
+      "role": "account and authentication; not a book-answer API",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "DELETE",
+      "path": "/account",
+      "file": "apps/api/src/server.ts",
+      "line": 342,
+      "role": "account and authentication; not a book-answer API",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/grahas",
+      "file": "apps/api/src/server.ts",
+      "line": 350,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/grahas/:key",
+      "file": "apps/api/src/server.ts",
+      "line": 351,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/rasis",
+      "file": "apps/api/src/server.ts",
+      "line": 356,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/rasis/:i",
+      "file": "apps/api/src/server.ts",
+      "line": 357,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bhavas",
+      "file": "apps/api/src/server.ts",
+      "line": 358,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bhavas/:n",
+      "file": "apps/api/src/server.ts",
+      "line": 359,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/nakshatras",
+      "file": "apps/api/src/server.ts",
+      "line": 360,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/nakshatras/:i",
+      "file": "apps/api/src/server.ts",
+      "line": 361,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/yogas",
+      "file": "apps/api/src/server.ts",
+      "line": 362,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/yogas/sankhya",
+      "file": "apps/api/src/server.ts",
+      "line": 364,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/yogas/aakriti",
+      "file": "apps/api/src/server.ts",
+      "line": 370,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/yogas/vajra-yava",
+      "file": "apps/api/src/server.ts",
+      "line": 376,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/yogas/raja",
+      "file": "apps/api/src/server.ts",
+      "line": 383,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/yogas/:key",
+      "file": "apps/api/src/server.ts",
+      "line": 394,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/divisionals",
+      "file": "apps/api/src/server.ts",
+      "line": 398,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/divisionals/:n",
+      "file": "apps/api/src/server.ts",
+      "line": 399,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/karakas",
+      "file": "apps/api/src/server.ts",
+      "line": 403,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/karakas/chara",
+      "file": "apps/api/src/server.ts",
+      "line": 405,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/32/karakas",
+      "file": "apps/api/src/server.ts",
+      "line": 414,
+      "role": "calculation or reference data",
+      "chapters": [
+        32
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 32,
+          "file": "chapters/chapter-032.md",
+          "url": "/book/chapters/32"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/32/karaka-frames",
+      "file": "apps/api/src/server.ts",
+      "line": 432,
+      "role": "calculation or reference data",
+      "chapters": [
+        32
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 32,
+          "file": "chapters/chapter-032.md",
+          "url": "/book/chapters/32"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/32/paraspara",
+      "file": "apps/api/src/server.ts",
+      "line": 450,
+      "role": "calculation or reference data",
+      "chapters": [
+        32
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 32,
+          "file": "chapters/chapter-032.md",
+          "url": "/book/chapters/32"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/33/karakamsa",
+      "file": "apps/api/src/server.ts",
+      "line": 469,
+      "role": "calculation or reference data",
+      "chapters": [
+        33
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 33,
+          "file": "chapters/chapter-033.md",
+          "url": "/book/chapters/33"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/33/reading",
+      "file": "apps/api/src/server.ts",
+      "line": 482,
+      "role": "calculation or reference data",
+      "chapters": [
+        33
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 33,
+          "file": "chapters/chapter-033.md",
+          "url": "/book/chapters/33"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/34/yoga-karakas",
+      "file": "apps/api/src/server.ts",
+      "line": 526,
+      "role": "calculation or reference data",
+      "chapters": [
+        34
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 34,
+          "file": "chapters/chapter-034.md",
+          "url": "/book/chapters/34"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/34/yoga-karaka/:lagna",
+      "file": "apps/api/src/server.ts",
+      "line": 540,
+      "role": "calculation or reference data",
+      "chapters": [
+        34
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 34,
+          "file": "chapters/chapter-034.md",
+          "url": "/book/chapters/34"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/35/nabhasa",
+      "file": "apps/api/src/server.ts",
+      "line": 549,
+      "role": "calculation or reference data",
+      "chapters": [
+        35
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 35,
+          "file": "chapters/chapter-035.md",
+          "url": "/book/chapters/35"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/35/nabhasa",
+      "file": "apps/api/src/server.ts",
+      "line": 555,
+      "role": "calculation or reference data",
+      "chapters": [
+        35
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 35,
+          "file": "chapters/chapter-035.md",
+          "url": "/book/chapters/35"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 586,
+          "text": "withheld: y.surfaced ? undefined : y.withheld,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/36/yogas",
+      "file": "apps/api/src/server.ts",
+      "line": 593,
+      "role": "calculation or reference data",
+      "chapters": [
+        36
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 36,
+          "file": "chapters/chapter-036.md",
+          "url": "/book/chapters/36"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/36/yogas",
+      "file": "apps/api/src/server.ts",
+      "line": 601,
+      "role": "calculation or reference data",
+      "chapters": [
+        36
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 36,
+          "file": "chapters/chapter-036.md",
+          "url": "/book/chapters/36"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/37-38/luminary-yogas",
+      "file": "apps/api/src/server.ts",
+      "line": 624,
+      "role": "calculation or reference data",
+      "chapters": [
+        37,
+        38
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 37,
+          "file": "chapters/chapter-037.md",
+          "url": "/book/chapters/37"
+        },
+        {
+          "chapter": 38,
+          "file": "chapters/chapter-038.md",
+          "url": "/book/chapters/38"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/39-40/raja-yogas",
+      "file": "apps/api/src/server.ts",
+      "line": 631,
+      "role": "calculation or reference data",
+      "chapters": [
+        39,
+        40
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 39,
+          "file": "chapters/chapter-039.md",
+          "url": "/book/chapters/39"
+        },
+        {
+          "chapter": 40,
+          "file": "chapters/chapter-040.md",
+          "url": "/book/chapters/40"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/37-40/yogas",
+      "file": "apps/api/src/server.ts",
+      "line": 643,
+      "role": "calculation or reference data",
+      "chapters": [
+        37,
+        38,
+        39,
+        40
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 37,
+          "file": "chapters/chapter-037.md",
+          "url": "/book/chapters/37"
+        },
+        {
+          "chapter": 38,
+          "file": "chapters/chapter-038.md",
+          "url": "/book/chapters/38"
+        },
+        {
+          "chapter": 39,
+          "file": "chapters/chapter-039.md",
+          "url": "/book/chapters/39"
+        },
+        {
+          "chapter": 40,
+          "file": "chapters/chapter-040.md",
+          "url": "/book/chapters/40"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 663,
+          "text": "// Kemadruma is reported as a SHAPE only — its reading is refused (BPHS 37.11-13 is"
+        },
+        {
+          "line": 666,
+          "text": "? { present: hasKemadruma(b.lagnaSign, b.planets), readingRefused: KEMADRUMA_IS_AN_ABSENCE }"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/41/wealth",
+      "file": "apps/api/src/server.ts",
+      "line": 673,
+      "role": "calculation or reference data",
+      "chapters": [
+        41
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 41,
+          "file": "chapters/chapter-041.md",
+          "url": "/book/chapters/41"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 679,
+          "text": "amsaRefused: AMSA_EFFECTS.filter((e) => !e.surfaced).length,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/42/resource-conditions",
+      "file": "apps/api/src/server.ts",
+      "line": 689,
+      "role": "calculation or reference data",
+      "chapters": [
+        42
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 42,
+          "file": "chapters/chapter-042.md",
+          "url": "/book/chapters/42"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 691,
+          "text": "refusedCount: PENURY_COMBINATIONS.filter((c) => !c.surfaced).length,"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/41-42/reading",
+      "file": "apps/api/src/server.ts",
+      "line": 696,
+      "role": "calculation or reference data",
+      "chapters": [
+        41,
+        42
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 41,
+          "file": "chapters/chapter-041.md",
+          "url": "/book/chapters/41"
+        },
+        {
+          "chapter": 42,
+          "file": "chapters/chapter-042.md",
+          "url": "/book/chapters/42"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/46/vimshottari",
+      "file": "apps/api/src/server.ts",
+      "line": 721,
+      "role": "calculation or reference data",
+      "chapters": [
+        46
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 46,
+          "file": "chapters/chapter-046.md",
+          "url": "/book/chapters/46"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/46/dasha-systems",
+      "file": "apps/api/src/server.ts",
+      "line": 735,
+      "role": "calculation or reference data",
+      "chapters": [
+        46
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 46,
+          "file": "chapters/chapter-046.md",
+          "url": "/book/chapters/46"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/46/conditional-dashas",
+      "file": "apps/api/src/server.ts",
+      "line": 746,
+      "role": "calculation or reference data",
+      "chapters": [
+        46
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 46,
+          "file": "chapters/chapter-046.md",
+          "url": "/book/chapters/46"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/46/kalachakra",
+      "file": "apps/api/src/server.ts",
+      "line": 755,
+      "role": "calculation or reference data",
+      "chapters": [
+        46
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 46,
+          "file": "chapters/chapter-046.md",
+          "url": "/book/chapters/46"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/46/amsa-from-pada",
+      "file": "apps/api/src/server.ts",
+      "line": 765,
+      "role": "calculation or reference data",
+      "chapters": [
+        46
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 46,
+          "file": "chapters/chapter-046.md",
+          "url": "/book/chapters/46"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/46/select-dasha",
+      "file": "apps/api/src/server.ts",
+      "line": 779,
+      "role": "calculation or reference data",
+      "chapters": [
+        46
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 46,
+          "file": "chapters/chapter-046.md",
+          "url": "/book/chapters/46"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/46/rasi-dashas",
+      "file": "apps/api/src/server.ts",
+      "line": 807,
+      "role": "calculation or reference data",
+      "chapters": [
+        46
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 46,
+          "file": "chapters/chapter-046.md",
+          "url": "/book/chapters/46"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 809,
+          "text": "refused: RASI_DASHA_SYSTEMS.filter((r) => !r.surfaced).length,"
+        },
+        {
+          "line": 812,
+          "text": "gatiEffectsRefused: GATI_EFFECTS_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/functional-nature",
+      "file": "apps/api/src/server.ts",
+      "line": 815,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/functional-nature/:lagna",
+      "file": "apps/api/src/server.ts",
+      "line": 816,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transits",
+      "file": "apps/api/src/server.ts",
+      "line": 817,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transits/sodhya-timing",
+      "file": "apps/api/src/server.ts",
+      "line": 820,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/relationships",
+      "file": "apps/api/src/server.ts",
+      "line": 825,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dignities",
+      "file": "apps/api/src/server.ts",
+      "line": 826,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/aspects/graha",
+      "file": "apps/api/src/server.ts",
+      "line": 828,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/aspects/rasi",
+      "file": "apps/api/src/server.ts",
+      "line": 834,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/aspects/notes",
+      "file": "apps/api/src/server.ts",
+      "line": 839,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/argala",
+      "file": "apps/api/src/server.ts",
+      "line": 840,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/varga",
+      "file": "apps/api/src/server.ts",
+      "line": 846,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/vargas",
+      "file": "apps/api/src/server.ts",
+      "line": 853,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/varga/dwadasa-bala",
+      "file": "apps/api/src/server.ts",
+      "line": 859,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/narayana/progression",
+      "file": "apps/api/src/server.ts",
+      "line": 867,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/narayana/length",
+      "file": "apps/api/src/server.ts",
+      "line": 872,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/narayana/antardashas",
+      "file": "apps/api/src/server.ts",
+      "line": 877,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/kendradi",
+      "file": "apps/api/src/server.ts",
+      "line": 884,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/sudasa",
+      "file": "apps/api/src/server.ts",
+      "line": 889,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/drigdasa",
+      "file": "apps/api/src/server.ts",
+      "line": 894,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/kalachakra",
+      "file": "apps/api/src/server.ts",
+      "line": 899,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/niryaana-shoola",
+      "file": "apps/api/src/server.ts",
+      "line": 904,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/shoola",
+      "file": "apps/api/src/server.ts",
+      "line": 909,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/avastha",
+      "file": "apps/api/src/server.ts",
+      "line": 919,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/longevity/marakas",
+      "file": "apps/api/src/server.ts",
+      "line": 931,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/longevity/estimate",
+      "file": "apps/api/src/server.ts",
+      "line": 937,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/longevity/maheswara",
+      "file": "apps/api/src/server.ts",
+      "line": 946,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/muntha",
+      "file": "apps/api/src/server.ts",
+      "line": 954,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/harsha",
+      "file": "apps/api/src/server.ts",
+      "line": 959,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/aspects",
+      "file": "apps/api/src/server.ts",
+      "line": 965,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/uchcha-bala",
+      "file": "apps/api/src/server.ts",
+      "line": 967,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/hadda",
+      "file": "apps/api/src/server.ts",
+      "line": 974,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/saham",
+      "file": "apps/api/src/server.ts",
+      "line": 980,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/tajaka/sahams",
+      "file": "apps/api/src/server.ts",
+      "line": 985,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/tajaka/sahams-bhava",
+      "file": "apps/api/src/server.ts",
+      "line": 994,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/muhurta/guidelines",
+      "file": "apps/api/src/server.ts",
+      "line": 1004,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/muhurta",
+      "file": "apps/api/src/server.ts",
+      "line": 1005,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/reference",
+      "file": "apps/api/src/server.ts",
+      "line": 1014,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/avastha/mood",
+      "file": "apps/api/src/server.ts",
+      "line": 1023,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/longevity/rudra",
+      "file": "apps/api/src/server.ts",
+      "line": 1032,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/longevity/maheswara-full",
+      "file": "apps/api/src/server.ts",
+      "line": 1041,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/tajaka/pancha-vargeeya",
+      "file": "apps/api/src/server.ts",
+      "line": 1055,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/bala-units",
+      "file": "apps/api/src/server.ts",
+      "line": 1066,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/narayana/varga-seed",
+      "file": "apps/api/src/server.ts",
+      "line": 1071,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/sudarsana",
+      "file": "apps/api/src/server.ts",
+      "line": 1082,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/sudarsana/all",
+      "file": "apps/api/src/server.ts",
+      "line": 1087,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/mudda",
+      "file": "apps/api/src/server.ts",
+      "line": 1094,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/dasha/patyayini",
+      "file": "apps/api/src/server.ts",
+      "line": 1101,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/varsha-narayana",
+      "file": "apps/api/src/server.ts",
+      "line": 1112,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/ithasala",
+      "file": "apps/api/src/server.ts",
+      "line": 1123,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/distribution-yoga",
+      "file": "apps/api/src/server.ts",
+      "line": 1129,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/tajaka/yogas",
+      "file": "apps/api/src/server.ts",
+      "line": 1135,
+      "role": "additional-tradition computation; not asserted to be complete BPHS text",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transit/tara",
+      "file": "apps/api/src/server.ts",
+      "line": 1138,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transit/special-nakshatras",
+      "file": "apps/api/src/server.ts",
+      "line": 1143,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transit/vedha",
+      "file": "apps/api/src/server.ts",
+      "line": 1150,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transit/murthi",
+      "file": "apps/api/src/server.ts",
+      "line": 1156,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transit/latta",
+      "file": "apps/api/src/server.ts",
+      "line": 1161,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/transit/nakshatra-aspects",
+      "file": "apps/api/src/server.ts",
+      "line": 1167,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/vimshottari",
+      "file": "apps/api/src/server.ts",
+      "line": 1175,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/vimshottari/subdivide",
+      "file": "apps/api/src/server.ts",
+      "line": 1182,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/dasha/ashtottari",
+      "file": "apps/api/src/server.ts",
+      "line": 1193,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/panchanga",
+      "file": "apps/api/src/server.ts",
+      "line": 1201,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/hora",
+      "file": "apps/api/src/server.ts",
+      "line": 1206,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/matter-tithi",
+      "file": "apps/api/src/server.ts",
+      "line": 1212,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/ashtakavarga",
+      "file": "apps/api/src/server.ts",
+      "line": 1223,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/ashtakavarga/sodhya",
+      "file": "apps/api/src/server.ts",
+      "line": 1233,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/upagrahas/sun",
+      "file": "apps/api/src/server.ts",
+      "line": 1251,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/upagrahas/parts",
+      "file": "apps/api/src/server.ts",
+      "line": 1256,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/upagrahas/fraction",
+      "file": "apps/api/src/server.ts",
+      "line": 1261,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/lagnas/special",
+      "file": "apps/api/src/server.ts",
+      "line": 1268,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/arudhas/names",
+      "file": "apps/api/src/server.ts",
+      "line": 1276,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/arudhas/graha",
+      "file": "apps/api/src/server.ts",
+      "line": 1278,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/arudhas",
+      "file": "apps/api/src/server.ts",
+      "line": 1286,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/classify",
+      "file": "apps/api/src/server.ts",
+      "line": 1295,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/remedies",
+      "file": "apps/api/src/server.ts",
+      "line": 1304,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/search",
+      "file": "apps/api/src/server.ts",
+      "line": 1307,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/interpret",
+      "file": "apps/api/src/server.ts",
+      "line": 1313,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/interpret/lagna-lord",
+      "file": "apps/api/src/server.ts",
+      "line": 1322,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/kundali",
+      "file": "apps/api/src/server.ts",
+      "line": 1332,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/ai/route",
+      "file": "apps/api/src/server.ts",
+      "line": 1351,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": [
+        {
+          "line": 1354,
+          "text": "if (q.length < 2) return reply.code(400).send({ error: 'question is required' });"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/geocode",
+      "file": "apps/api/src/server.ts",
+      "line": 1378,
+      "role": "external birthplace search; provider pacing retained",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": [
+        {
+          "line": 1380,
+          "text": "if (typeof q !== 'string' || q.trim().length < 3) {"
+        },
+        {
+          "line": 1384,
+          "text": "const results = await geocode(q, { limit: 6 });"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/report/full",
+      "file": "apps/api/src/server.ts",
+      "line": 1411,
+      "role": "report generation; caller-selected duration",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/ai/answer",
+      "file": "apps/api/src/server.ts",
+      "line": 1449,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": [
+        {
+          "line": 1453,
+          "text": "if (question.length < 2) return reply.code(400).send({ error: 'question is required' });"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/ai/status",
+      "file": "apps/api/src/server.ts",
+      "line": 1480,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/chat/start",
+      "file": "apps/api/src/server.ts",
+      "line": 1496,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/chat/status/:messageId",
+      "file": "apps/api/src/server.ts",
+      "line": 1535,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/chat/ack/:messageId",
+      "file": "apps/api/src/server.ts",
+      "line": 1544,
+      "role": "answer orchestration or status; full source available through book tools",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/exaltation",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 248,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dignity-band",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 265,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/relation",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 281,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/effect-ratio",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 299,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/prana-pada",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 316,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/time-unit",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 340,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/strength-seeds",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 349,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/horary-class",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 359,
+      "role": "calculation or reference data",
+      "chapters": [
+        3
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/upagraha-notes",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 366,
+      "role": "calculation or reference data",
+      "chapters": [
+        3,
+        25
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 3,
+          "file": "chapters/chapter-003.md",
+          "url": "/book/chapters/3"
+        },
+        {
+          "chapter": 25,
+          "file": "chapters/chapter-025.md",
+          "url": "/book/chapters/25"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/rules/evaluate",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 380,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/rules/fire",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 395,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/sign-class",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 423,
+      "role": "calculation or reference data",
+      "chapters": [
+        4
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 4,
+          "file": "chapters/chapter-004.md",
+          "url": "/book/chapters/4"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/limbs",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 447,
+      "role": "calculation or reference data",
+      "chapters": [
+        4
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 4,
+          "file": "chapters/chapter-004.md",
+          "url": "/book/chapters/4"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/special-lagnas",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 463,
+      "role": "calculation or reference data",
+      "chapters": [
+        5
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 5,
+          "file": "chapters/chapter-005.md",
+          "url": "/book/chapters/5"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/cusp-strength",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 488,
+      "role": "calculation or reference data",
+      "chapters": [
+        5
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 5,
+          "file": "chapters/chapter-005.md",
+          "url": "/book/chapters/5"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/bhava-agreement",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 505,
+      "role": "calculation or reference data",
+      "chapters": [
+        5
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 5,
+          "file": "chapters/chapter-005.md",
+          "url": "/book/chapters/5"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/varnada",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 523,
+      "role": "calculation or reference data",
+      "chapters": [
+        5
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 5,
+          "file": "chapters/chapter-005.md",
+          "url": "/book/chapters/5"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/nisheka",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 542,
+      "role": "calculation or reference data",
+      "chapters": [
+        4
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 4,
+          "file": "chapters/chapter-004.md",
+          "url": "/book/chapters/4"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/rectify-adhana",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 563,
+      "role": "calculation or reference data",
+      "chapters": [
+        4
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 4,
+          "file": "chapters/chapter-004.md",
+          "url": "/book/chapters/4"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/shodasavarga",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 588,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/varga-start",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 598,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/navamsa-class",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 623,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dasamsa-direction",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 639,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/hora-lord",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 657,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/trimsamsa",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 684,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/shashtiamsa",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 698,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/varga-schemes",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 714,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/varga-classify",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 727,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/varga-grade",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 757,
+      "role": "calculation or reference data",
+      "chapters": [
+        6
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 6,
+          "file": "chapters/chapter-006.md",
+          "url": "/book/chapters/6"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/vimsopaka",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 800,
+      "role": "calculation or reference data",
+      "chapters": [
+        7
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 7,
+          "file": "chapters/chapter-007.md",
+          "url": "/book/chapters/7"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/sun-distance",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 826,
+      "role": "calculation or reference data",
+      "chapters": [
+        7
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 7,
+          "file": "chapters/chapter-007.md",
+          "url": "/book/chapters/7"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/varga-use",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 837,
+      "role": "calculation or reference data",
+      "chapters": [
+        7
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 7,
+          "file": "chapters/chapter-007.md",
+          "url": "/book/chapters/7"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/house-categories",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 846,
+      "role": "calculation or reference data",
+      "chapters": [
+        7
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 7,
+          "file": "chapters/chapter-007.md",
+          "url": "/book/chapters/7"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/rasi-drishti",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 857,
+      "role": "calculation or reference data",
+      "chapters": [
+        8
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 8,
+          "file": "chapters/chapter-008.md",
+          "url": "/book/chapters/8"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/house-indications",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 875,
+      "role": "calculation or reference data",
+      "chapters": [
+        11
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 11,
+          "file": "chapters/chapter-011.md",
+          "url": "/book/chapters/11"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/house-prosperity",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 889,
+      "role": "calculation or reference data",
+      "chapters": [
+        11
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 11,
+          "file": "chapters/chapter-011.md",
+          "url": "/book/chapters/11"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/aspect-quarters",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 918,
+      "role": "calculation or reference data",
+      "chapters": [
+        26
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 26,
+          "file": "chapters/chapter-026.md",
+          "url": "/book/chapters/26"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/drishti-value",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 946,
+      "role": "calculation or reference data",
+      "chapters": [
+        26
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 26,
+          "file": "chapters/chapter-026.md",
+          "url": "/book/chapters/26"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/uchcha-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 971,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/sthana-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 992,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/sthana-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1003,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dig-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1043,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/kala-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1067,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/kala-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1103,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/period-lord-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1119,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/shadbala-verdict",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1140,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/graha-yuddha",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1175,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/drik-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1198,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/bhava-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1221,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/cheshta-bala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1246,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ishta-kashta",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1269,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/bala-tendency",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1299,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/cheshta-kendra-luminary",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1309,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/subhanka",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1344,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/rasmi",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1366,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/ishta-attribution",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1383,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/bhava-effect",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1405,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/two-sign-bhava",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1439,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/aspect-tendency",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1453,
+      "role": "calculation or reference data",
+      "chapters": [
+        28
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/bhava-pada",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1473,
+      "role": "calculation or reference data",
+      "chapters": [
+        29
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 29,
+          "file": "chapters/chapter-029.md",
+          "url": "/book/chapters/29"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/pada-relation",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1491,
+      "role": "calculation or reference data",
+      "chapters": [
+        29
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 29,
+          "file": "chapters/chapter-029.md",
+          "url": "/book/chapters/29"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/upapada",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1508,
+      "role": "calculation or reference data",
+      "chapters": [
+        30
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 30,
+          "file": "chapters/chapter-030.md",
+          "url": "/book/chapters/30"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/upapada-house",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1528,
+      "role": "calculation or reference data",
+      "chapters": [
+        30
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 30,
+          "file": "chapters/chapter-030.md",
+          "url": "/book/chapters/30"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/argala-resolve",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1543,
+      "role": "calculation or reference data",
+      "chapters": [
+        31
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 31,
+          "file": "chapters/chapter-031.md",
+          "url": "/book/chapters/31"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/argala-quarter",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1573,
+      "role": "calculation or reference data",
+      "chapters": [
+        31
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 31,
+          "file": "chapters/chapter-031.md",
+          "url": "/book/chapters/31"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/argala-effects",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1595,
+      "role": "calculation or reference data",
+      "chapters": [
+        31
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 31,
+          "file": "chapters/chapter-031.md",
+          "url": "/book/chapters/31"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/table",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1617,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/verification",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1640,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/complement",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1650,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/verification-66b",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1670,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/transcribed",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1678,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/lagna",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1699,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 1708,
+          "text": "if (missing.length > 0) {"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/chapter-66",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1727,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/ashtakavarga/reduce",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1739,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/ashtakavarga/pinda",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1767,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ashtakavarga/reductions",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1790,
+      "role": "calculation or reference data",
+      "chapters": [
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 66,
+          "file": "chapters/chapter-066.md",
+          "url": "/book/chapters/66"
+        },
+        {
+          "chapter": 67,
+          "file": "chapters/chapter-067.md",
+          "url": "/book/chapters/67"
+        },
+        {
+          "chapter": 68,
+          "file": "chapters/chapter-068.md",
+          "url": "/book/chapters/68"
+        },
+        {
+          "chapter": 69,
+          "file": "chapters/chapter-069.md",
+          "url": "/book/chapters/69"
+        },
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        },
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/av-trigger",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1805,
+      "role": "calculation or reference data",
+      "chapters": [
+        70
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/av-transit",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1822,
+      "role": "calculation or reference data",
+      "chapters": [
+        70
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/av-matters",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1838,
+      "role": "calculation or reference data",
+      "chapters": [
+        70
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/av-children",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1849,
+      "role": "calculation or reference data",
+      "chapters": [
+        70
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 70,
+          "file": "chapters/chapter-070.md",
+          "url": "/book/chapters/70"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/samudaya",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1861,
+      "role": "calculation or reference data",
+      "chapters": [
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/samudaya-chart",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1878,
+      "role": "calculation or reference data",
+      "chapters": [
+        72
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 72,
+          "file": "chapters/chapter-072.md",
+          "url": "/book/chapters/72"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/rays",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1902,
+      "role": "calculation or reference data",
+      "chapters": [
+        73
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 73,
+          "file": "chapters/chapter-073.md",
+          "url": "/book/chapters/73"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/sudarshana",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1932,
+      "role": "calculation or reference data",
+      "chapters": [
+        74
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 74,
+          "file": "chapters/chapter-074.md",
+          "url": "/book/chapters/74"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 1953,
+          "text": "agreement: flags.length > 0 ? sudarshanaAgreement(flags) : null,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/majority-influence",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1961,
+      "role": "calculation or reference data",
+      "chapters": [
+        74
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 74,
+          "file": "chapters/chapter-074.md",
+          "url": "/book/chapters/74"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/ray-band",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1972,
+      "role": "calculation or reference data",
+      "chapters": [
+        73
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 73,
+          "file": "chapters/chapter-073.md",
+          "url": "/book/chapters/73"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/arbitration",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 1990,
+      "role": "calculation or reference data",
+      "chapters": [
+        7,
+        11,
+        24,
+        27,
+        28,
+        32,
+        74
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 7,
+          "file": "chapters/chapter-007.md",
+          "url": "/book/chapters/7"
+        },
+        {
+          "chapter": 11,
+          "file": "chapters/chapter-011.md",
+          "url": "/book/chapters/11"
+        },
+        {
+          "chapter": 24,
+          "file": "chapters/chapter-024.md",
+          "url": "/book/chapters/24"
+        },
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        },
+        {
+          "chapter": 28,
+          "file": "chapters/chapter-028.md",
+          "url": "/book/chapters/28"
+        },
+        {
+          "chapter": 32,
+          "file": "chapters/chapter-032.md",
+          "url": "/book/chapters/32"
+        },
+        {
+          "chapter": 74,
+          "file": "chapters/chapter-074.md",
+          "url": "/book/chapters/74"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/arbitrate",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2000,
+      "role": "calculation or reference data",
+      "chapters": [
+        7,
+        11,
+        24,
+        27,
+        32,
+        74
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 7,
+          "file": "chapters/chapter-007.md",
+          "url": "/book/chapters/7"
+        },
+        {
+          "chapter": 11,
+          "file": "chapters/chapter-011.md",
+          "url": "/book/chapters/11"
+        },
+        {
+          "chapter": 24,
+          "file": "chapters/chapter-024.md",
+          "url": "/book/chapters/24"
+        },
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        },
+        {
+          "chapter": 32,
+          "file": "chapters/chapter-032.md",
+          "url": "/book/chapters/32"
+        },
+        {
+          "chapter": 74,
+          "file": "chapters/chapter-074.md",
+          "url": "/book/chapters/74"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2026,
+          "text": "withheld: res.withheld.map((f) => ({"
+        },
+        {
+          "line": 2036,
+          "text": "why: f.trace.find((t) => t.stage === 'base-rate')?.why ?? 'withheld',"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/calibration",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2044,
+      "role": "calculation or reference data",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/house-rules",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2071,
+      "role": "calculation or reference data",
+      "chapters": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 12,
+          "file": "chapters/chapter-012.md",
+          "url": "/book/chapters/12"
+        },
+        {
+          "chapter": 13,
+          "file": "chapters/chapter-013.md",
+          "url": "/book/chapters/13"
+        },
+        {
+          "chapter": 14,
+          "file": "chapters/chapter-014.md",
+          "url": "/book/chapters/14"
+        },
+        {
+          "chapter": 15,
+          "file": "chapters/chapter-015.md",
+          "url": "/book/chapters/15"
+        },
+        {
+          "chapter": 16,
+          "file": "chapters/chapter-016.md",
+          "url": "/book/chapters/16"
+        },
+        {
+          "chapter": 17,
+          "file": "chapters/chapter-017.md",
+          "url": "/book/chapters/17"
+        },
+        {
+          "chapter": 18,
+          "file": "chapters/chapter-018.md",
+          "url": "/book/chapters/18"
+        },
+        {
+          "chapter": 19,
+          "file": "chapters/chapter-019.md",
+          "url": "/book/chapters/19"
+        },
+        {
+          "chapter": 20,
+          "file": "chapters/chapter-020.md",
+          "url": "/book/chapters/20"
+        },
+        {
+          "chapter": 21,
+          "file": "chapters/chapter-021.md",
+          "url": "/book/chapters/21"
+        },
+        {
+          "chapter": 22,
+          "file": "chapters/chapter-022.md",
+          "url": "/book/chapters/22"
+        },
+        {
+          "chapter": 23,
+          "file": "chapters/chapter-023.md",
+          "url": "/book/chapters/23"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/marriage-timing",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2134,
+      "role": "calculation or reference data",
+      "chapters": [
+        18
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 18,
+          "file": "chapters/chapter-018.md",
+          "url": "/book/chapters/18"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/lords-conjunct",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2143,
+      "role": "calculation or reference data",
+      "chapters": [
+        13,
+        15
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 13,
+          "file": "chapters/chapter-013.md",
+          "url": "/book/chapters/13"
+        },
+        {
+          "chapter": 15,
+          "file": "chapters/chapter-015.md",
+          "url": "/book/chapters/15"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/bhavat-bhavam",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2151,
+      "role": "calculation or reference data",
+      "chapters": [
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 12,
+          "file": "chapters/chapter-012.md",
+          "url": "/book/chapters/12"
+        },
+        {
+          "chapter": 13,
+          "file": "chapters/chapter-013.md",
+          "url": "/book/chapters/13"
+        },
+        {
+          "chapter": 14,
+          "file": "chapters/chapter-014.md",
+          "url": "/book/chapters/14"
+        },
+        {
+          "chapter": 15,
+          "file": "chapters/chapter-015.md",
+          "url": "/book/chapters/15"
+        },
+        {
+          "chapter": 16,
+          "file": "chapters/chapter-016.md",
+          "url": "/book/chapters/16"
+        },
+        {
+          "chapter": 17,
+          "file": "chapters/chapter-017.md",
+          "url": "/book/chapters/17"
+        },
+        {
+          "chapter": 18,
+          "file": "chapters/chapter-018.md",
+          "url": "/book/chapters/18"
+        },
+        {
+          "chapter": 19,
+          "file": "chapters/chapter-019.md",
+          "url": "/book/chapters/19"
+        },
+        {
+          "chapter": 20,
+          "file": "chapters/chapter-020.md",
+          "url": "/book/chapters/20"
+        },
+        {
+          "chapter": 21,
+          "file": "chapters/chapter-021.md",
+          "url": "/book/chapters/21"
+        },
+        {
+          "chapter": 22,
+          "file": "chapters/chapter-022.md",
+          "url": "/book/chapters/22"
+        },
+        {
+          "chapter": 23,
+          "file": "chapters/chapter-023.md",
+          "url": "/book/chapters/23"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dasha/house-lord",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2187,
+      "role": "calculation or reference data",
+      "chapters": [
+        48
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 48,
+          "file": "chapters/chapter-048.md",
+          "url": "/book/chapters/48"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2199,
+          "text": "withheld: row.withheld,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dasha/effects",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2231,
+      "role": "calculation or reference data",
+      "chapters": [
+        47,
+        48,
+        49,
+        50
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 47,
+          "file": "chapters/chapter-047.md",
+          "url": "/book/chapters/47"
+        },
+        {
+          "chapter": 48,
+          "file": "chapters/chapter-048.md",
+          "url": "/book/chapters/48"
+        },
+        {
+          "chapter": 49,
+          "file": "chapters/chapter-049.md",
+          "url": "/book/chapters/49"
+        },
+        {
+          "chapter": 50,
+          "file": "chapters/chapter-050.md",
+          "url": "/book/chapters/50"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2237,
+          "text": "withheld: MARAKA_ROWS_USE_THE_CHAPTERS_OWN_ALTERNATIVE,"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/dasha/chara",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2247,
+      "role": "calculation or reference data",
+      "chapters": [
+        50
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 50,
+          "file": "chapters/chapter-050.md",
+          "url": "/book/chapters/50"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/51/antardasa",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2301,
+      "role": "calculation or reference data",
+      "chapters": [
+        51
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 51,
+          "file": "chapters/chapter-051.md",
+          "url": "/book/chapters/51"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/51/rasi-antardasa-order",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2368,
+      "role": "calculation or reference data",
+      "chapters": [
+        51
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 51,
+          "file": "chapters/chapter-051.md",
+          "url": "/book/chapters/51"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/51/paka-bhoga",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2389,
+      "role": "calculation or reference data",
+      "chapters": [
+        51
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 51,
+          "file": "chapters/chapter-051.md",
+          "url": "/book/chapters/51"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/51/subdivision",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2414,
+      "role": "calculation or reference data",
+      "chapters": [
+        51
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 51,
+          "file": "chapters/chapter-051.md",
+          "url": "/book/chapters/51"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2426,
+          "text": "withheld: PINDA_SUBDIVISION_RECORDED_NOT_SURFACED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dasha/antar",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2442,
+      "role": "calculation or reference data",
+      "chapters": [
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 52,
+          "file": "chapters/chapter-052.md",
+          "url": "/book/chapters/52"
+        },
+        {
+          "chapter": 53,
+          "file": "chapters/chapter-053.md",
+          "url": "/book/chapters/53"
+        },
+        {
+          "chapter": 54,
+          "file": "chapters/chapter-054.md",
+          "url": "/book/chapters/54"
+        },
+        {
+          "chapter": 55,
+          "file": "chapters/chapter-055.md",
+          "url": "/book/chapters/55"
+        },
+        {
+          "chapter": 56,
+          "file": "chapters/chapter-056.md",
+          "url": "/book/chapters/56"
+        },
+        {
+          "chapter": 57,
+          "file": "chapters/chapter-057.md",
+          "url": "/book/chapters/57"
+        },
+        {
+          "chapter": 58,
+          "file": "chapters/chapter-058.md",
+          "url": "/book/chapters/58"
+        },
+        {
+          "chapter": 59,
+          "file": "chapters/chapter-059.md",
+          "url": "/book/chapters/59"
+        },
+        {
+          "chapter": 60,
+          "file": "chapters/chapter-060.md",
+          "url": "/book/chapters/60"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dasha/antar/cells",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2495,
+      "role": "calculation or reference data",
+      "chapters": [
+        52,
+        53,
+        54,
+        55,
+        56
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 52,
+          "file": "chapters/chapter-052.md",
+          "url": "/book/chapters/52"
+        },
+        {
+          "chapter": 53,
+          "file": "chapters/chapter-053.md",
+          "url": "/book/chapters/53"
+        },
+        {
+          "chapter": 54,
+          "file": "chapters/chapter-054.md",
+          "url": "/book/chapters/54"
+        },
+        {
+          "chapter": 55,
+          "file": "chapters/chapter-055.md",
+          "url": "/book/chapters/55"
+        },
+        {
+          "chapter": 56,
+          "file": "chapters/chapter-056.md",
+          "url": "/book/chapters/56"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dasha/antar/cells-57-60",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2515,
+      "role": "calculation or reference data",
+      "chapters": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 57,
+          "file": "chapters/chapter-057.md",
+          "url": "/book/chapters/57"
+        },
+        {
+          "chapter": 58,
+          "file": "chapters/chapter-058.md",
+          "url": "/book/chapters/58"
+        },
+        {
+          "chapter": 59,
+          "file": "chapters/chapter-059.md",
+          "url": "/book/chapters/59"
+        },
+        {
+          "chapter": 60,
+          "file": "chapters/chapter-060.md",
+          "url": "/book/chapters/60"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/dasha/antar/enmity",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2532,
+      "role": "calculation or reference data",
+      "chapters": [
+        57,
+        58,
+        59,
+        60
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 57,
+          "file": "chapters/chapter-057.md",
+          "url": "/book/chapters/57"
+        },
+        {
+          "chapter": 58,
+          "file": "chapters/chapter-058.md",
+          "url": "/book/chapters/58"
+        },
+        {
+          "chapter": 59,
+          "file": "chapters/chapter-059.md",
+          "url": "/book/chapters/59"
+        },
+        {
+          "chapter": 60,
+          "file": "chapters/chapter-060.md",
+          "url": "/book/chapters/60"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/61/pratyantar",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2552,
+      "role": "calculation or reference data",
+      "chapters": [
+        61
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 61,
+          "file": "chapters/chapter-061.md",
+          "url": "/book/chapters/61"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2587,
+          "text": "why: CH61_EFFECTS_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/61/summary",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2595,
+      "role": "calculation or reference data",
+      "chapters": [
+        61
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 61,
+          "file": "chapters/chapter-061.md",
+          "url": "/book/chapters/61"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2600,
+          "text": "refused: CH61_EFFECTS_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/62/span",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2615,
+      "role": "calculation or reference data",
+      "chapters": [
+        62
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 62,
+          "file": "chapters/chapter-062.md",
+          "url": "/book/chapters/62"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2622,
+          "text": "if (chain.length < 2 || chain.length > 5 || chain.some((g) => YEARS[g] == null)) {"
+        },
+        {
+          "line": 2629,
+          "text": "for (const g of chain.slice(1)) years = (years * YEARS[g]!) / 120;"
+        },
+        {
+          "line": 2649,
+          "text": "why: CH62_63_EFFECTS_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/62/summary",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2658,
+      "role": "calculation or reference data",
+      "chapters": [
+        62
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 62,
+          "file": "chapters/chapter-062.md",
+          "url": "/book/chapters/62"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2664,
+          "text": "refused: CH62_63_EFFECTS_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/64/kalachakra-antar",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2679,
+      "role": "calculation or reference data",
+      "chapters": [
+        64
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 64,
+          "file": "chapters/chapter-064.md",
+          "url": "/book/chapters/64"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/64/summary",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2714,
+      "role": "calculation or reference data",
+      "chapters": [
+        64
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 64,
+          "file": "chapters/chapter-064.md",
+          "url": "/book/chapters/64"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2721,
+          "text": "refused: CH64_EFFECT_PROSE_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/65/summary",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2734,
+      "role": "calculation or reference data",
+      "chapters": [
+        65
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 65,
+          "file": "chapters/chapter-065.md",
+          "url": "/book/chapters/65"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2741,
+          "text": "readings: { offered: false, why: CH65_READINGS_REFUSED },"
+        },
+        {
+          "line": 2742,
+          "text": "remedy: { offered: false, why: CH65_RITUAL_REMEDY_REFUSED },"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/75/mahapurusha",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2757,
+      "role": "calculation or reference data",
+      "chapters": [
+        75
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 75,
+          "file": "chapters/chapter-075.md",
+          "url": "/book/chapters/75"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2762,
+          "text": "descriptionsRefused: CH75_DESCRIPTIONS_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/76/temperament",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2771,
+      "role": "calculation or reference data",
+      "chapters": [
+        76
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 76,
+          "file": "chapters/chapter-076.md",
+          "url": "/book/chapters/76"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2793,
+          "text": "notCarried: [CH76_TEMPERAMENT_DESCRIPTIONS_REFUSED, CH77_CLASS_HIERARCHY_REFUSED],"
+        },
+        {
+          "line": 2794,
+          "text": "...(el?.tied && el.tied.length > 1"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/77/refused",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2808,
+      "role": "calculation or reference data",
+      "chapters": [
+        77
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 77,
+          "file": "chapters/chapter-077.md",
+          "url": "/book/chapters/77"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2808,
+          "text": "app.get('/bphs/77/refused', async () => ({"
+        },
+        {
+          "line": 2809,
+          "text": "status: 'refused-in-full',"
+        },
+        {
+          "line": 2811,
+          "text": "why: CH77_CLASS_HIERARCHY_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/78/rectification",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2821,
+      "role": "calculation or reference data",
+      "chapters": [
+        78
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 78,
+          "file": "chapters/chapter-078.md",
+          "url": "/book/chapters/78"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/78/samvatsara",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2833,
+      "role": "calculation or reference data",
+      "chapters": [
+        78
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 78,
+          "file": "chapters/chapter-078.md",
+          "url": "/book/chapters/78"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/79/yuddha-victor",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2860,
+      "role": "calculation or reference data",
+      "chapters": [
+        79
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 79,
+          "file": "chapters/chapter-079.md",
+          "url": "/book/chapters/79"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/79/ascetic",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2892,
+      "role": "calculation or reference data",
+      "chapters": [
+        79
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 79,
+          "file": "chapters/chapter-079.md",
+          "url": "/book/chapters/79"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2897,
+          "text": "withheld: CH79_PROXY_RULES_WITHHELD,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/80/refused",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2913,
+      "role": "calculation or reference data",
+      "chapters": [
+        80,
+        81,
+        82
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 80,
+          "file": "chapters/chapter-080.md",
+          "url": "/book/chapters/80"
+        },
+        {
+          "chapter": 81,
+          "file": "chapters/chapter-081.md",
+          "url": "/book/chapters/81"
+        },
+        {
+          "chapter": 82,
+          "file": "chapters/chapter-082.md",
+          "url": "/book/chapters/82"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2913,
+          "text": "app.get('/bphs/80/refused', async () => ({"
+        },
+        {
+          "line": 2914,
+          "text": "status: 'refused',"
+        },
+        {
+          "line": 2916,
+          "text": "summary: CH80_REFUSED,"
+        },
+        {
+          "line": 2917,
+          "text": "verses: CH80_REFUSED_VERSES,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/83/refused",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2933,
+      "role": "calculation or reference data",
+      "chapters": [
+        83
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 83,
+          "file": "chapters/chapter-083.md",
+          "url": "/book/chapters/83"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2933,
+          "text": "app.get('/bphs/83/refused', async () => ({"
+        },
+        {
+          "line": 2934,
+          "text": "status: 'refused-in-full',"
+        },
+        {
+          "line": 2936,
+          "text": "summary: CH83_REFUSED,"
+        },
+        {
+          "line": 2940,
+          "text": "whyNotJustTheCombinations: COMBINATION_IS_SEPARABLE_BUT_STILL_REFUSED,"
+        },
+        {
+          "line": 2941,
+          "text": "remedies: CH83_RITUAL_REMEDIES_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/84/remedial-block",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2954,
+      "role": "calculation or reference data",
+      "chapters": [
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 84,
+          "file": "chapters/chapter-084.md",
+          "url": "/book/chapters/84"
+        },
+        {
+          "chapter": 85,
+          "file": "chapters/chapter-085.md",
+          "url": "/book/chapters/85"
+        },
+        {
+          "chapter": 86,
+          "file": "chapters/chapter-086.md",
+          "url": "/book/chapters/86"
+        },
+        {
+          "chapter": 87,
+          "file": "chapters/chapter-087.md",
+          "url": "/book/chapters/87"
+        },
+        {
+          "chapter": 88,
+          "file": "chapters/chapter-088.md",
+          "url": "/book/chapters/88"
+        },
+        {
+          "chapter": 89,
+          "file": "chapters/chapter-089.md",
+          "url": "/book/chapters/89"
+        },
+        {
+          "chapter": 90,
+          "file": "chapters/chapter-090.md",
+          "url": "/book/chapters/90"
+        },
+        {
+          "chapter": 91,
+          "file": "chapters/chapter-091.md",
+          "url": "/book/chapters/91"
+        },
+        {
+          "chapter": 92,
+          "file": "chapters/chapter-092.md",
+          "url": "/book/chapters/92"
+        },
+        {
+          "chapter": 93,
+          "file": "chapters/chapter-093.md",
+          "url": "/book/chapters/93"
+        },
+        {
+          "chapter": 94,
+          "file": "chapters/chapter-094.md",
+          "url": "/book/chapters/94"
+        },
+        {
+          "chapter": 95,
+          "file": "chapters/chapter-095.md",
+          "url": "/book/chapters/95"
+        },
+        {
+          "chapter": 96,
+          "file": "chapters/chapter-096.md",
+          "url": "/book/chapters/96"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2963,
+          "text": "mapNotRecipe: MAP_KEPT_RECIPE_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/10/protections",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2977,
+      "role": "calculation or reference data",
+      "chapters": [
+        10
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 10,
+          "file": "chapters/chapter-010.md",
+          "url": "/book/chapters/10"
+        }
+      ],
+      "remainingControlMentions": [
+        {
+          "line": 2980,
+          "text": "whatWasRefused: CH09_REFUSED,"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/43/longevity-policy",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2987,
+      "role": "calculation or reference data",
+      "chapters": [
+        43,
+        44,
+        71
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 43,
+          "file": "chapters/chapter-043.md",
+          "url": "/book/chapters/43"
+        },
+        {
+          "chapter": 44,
+          "file": "chapters/chapter-044.md",
+          "url": "/book/chapters/44"
+        },
+        {
+          "chapter": 71,
+          "file": "chapters/chapter-071.md",
+          "url": "/book/chapters/71"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/bphs/bhava-madhya",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 2998,
+      "role": "calculation or reference data",
+      "chapters": [
+        5,
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 5,
+          "file": "chapters/chapter-005.md",
+          "url": "/book/chapters/5"
+        },
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/27/shadbala",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 3019,
+      "role": "calculation or reference data",
+      "chapters": [
+        27
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 27,
+          "file": "chapters/chapter-027.md",
+          "url": "/book/chapters/27"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/bphs/75/grade",
+      "file": "apps/api/src/routes/bphs.ts",
+      "line": 3045,
+      "role": "calculation or reference data",
+      "chapters": [
+        75
+      ],
+      "sourceReferences": [
+        {
+          "chapter": 75,
+          "file": "chapters/chapter-075.md",
+          "url": "/book/chapters/75"
+        }
+      ],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/book",
+      "file": "apps/api/src/routes/book.ts",
+      "line": 92,
+      "role": "complete source retrieval; no result cap",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/book/topics",
+      "file": "apps/api/src/routes/book.ts",
+      "line": 93,
+      "role": "complete source retrieval; no result cap",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/book/search",
+      "file": "apps/api/src/routes/book.ts",
+      "line": 98,
+      "role": "complete source retrieval; no result cap",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/book/passages/:id",
+      "file": "apps/api/src/routes/book.ts",
+      "line": 105,
+      "role": "complete source retrieval; no result cap",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "GET",
+      "path": "/book/chapters/:chapter",
+      "file": "apps/api/src/routes/book.ts",
+      "line": 110,
+      "role": "complete source retrieval; no result cap",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    },
+    {
+      "method": "POST",
+      "path": "/book/answer",
+      "file": "apps/api/src/routes/book.ts",
+      "line": 115,
+      "role": "complete source retrieval; no result cap",
+      "chapters": [],
+      "sourceReferences": [],
+      "remainingControlMentions": []
+    }
+  ]
+}

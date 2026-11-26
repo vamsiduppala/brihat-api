@@ -1,0 +1,27 @@
+{
+  "name": "brihat-backend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Independent backend with a lossless Brihat Parashara Hora Shastra topic library.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/api"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @aura/api",
+    "dev:api": "npm run dev --workspace @aura/api",
+    "start": "npm run start --workspace @aura/api",
+    "test": "npm run test --workspace packages/book && npm run test --workspace packages/engine && npm run test --workspace packages/knowledge && npm run test --workspace @aura/api",
+    "typecheck": "npm run typecheck --workspace packages/engine && npm run typecheck --workspace packages/knowledge && npm run typecheck --workspace @aura/api",
+    "book:build": "node scripts/build-book.mjs",
+    "book:verify": "node scripts/verify-book.mjs",
+    "book:search": "node scripts/search-book.mjs",
+    "api:audit": "tsx scripts/audit-api.ts"
+  },
+  "devDependencies": {},
+  "license": "UNLICENSED",
+  "type": "module"
+}

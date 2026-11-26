@@ -1,0 +1,56 @@
+<table>
+  <thead>
+    <tr>
+        <th colspan="2">Rahu's Dasha</th>
+    </tr>
+    <tr>
+        <th colspan="2">18 Years</th>
+    </tr>
+    <tr>
+        <th>Antardasa</th>
+        <th>Y. M. D</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Rahu</td>
+        <td>2.08.12</td>
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>2.04.24</td>
+    </tr>
+    <tr>
+        <td>Saturn</td>
+        <td>2.10.06</td>
+    </tr>
+    <tr>
+        <td>Mercury</td>
+        <td>2.06.18</td>
+    </tr>
+    <tr>
+        <td>Ketu</td>
+        <td>1.00.18</td>
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>3.00.00</td>
+    </tr>
+    <tr>
+        <td>Sun</td>
+        <td>0.10.24</td>
+    </tr>
+    <tr>
+        <td>Moon</td>
+        <td>1.06.00</td>
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>1.00.18</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>18.00.00</td>
+    </tr>
+  </tbody>
+</table>

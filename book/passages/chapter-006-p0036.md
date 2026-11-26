@@ -1,0 +1,189 @@
+<table>
+  <thead><tr><th colspan="14">Speculum of Chatvarimsamsa</th></tr><tr><th>Signs</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>10</th><th>11</th><th>12</th></tr></thead>
+  <tbody>
+    <tr>
+        <td rowspan="12">D<br/>I<br/>V<br/>I<br/>S<br/>I<br/>O<br/>N<br/>S</td>
+        <td>1st, 13th, 25th, 37th</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>2nd, 14th, 26th, 38th</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td>3rd, 15th, 27th, 39th</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>4th, 16th, 28th, 40th</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>5th, 17th, 29th</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <td>6th, 18th, 30th</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td>7th, 19th, 31st</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>8th, 20th, 32nd</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>9th, 21st, 33rd</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+        <td>9</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>10th, 22nd, 34th</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+        <td>10</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>11th, 23rd, 35th</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+        <td>11</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>12th, 24th, 36th</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+    </tr>
+  </tbody>
+</table>
+
+As regards ruling deities Vishnu to Varuua repeat 3 times while in the 4th round the ruler-ship is only up to Tvashta.
+

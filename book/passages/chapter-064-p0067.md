@@ -1,0 +1,31 @@
+<table>
+  <tbody>
+    <tr>
+        <td>Gh.</td>
+        <td>55</td>
+        <td>26</td>
+        <td>37</td>
+        <td>43</td>
+        <td>41</td>
+        <td>54</td>
+        <td>12</td>
+        <td>26</td>
+        <td>58</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>37</td>
+        <td>30</td>
+        <td>41</td>
+        <td>15</td>
+        <td>51</td>
+        <td>26</td>
+        <td>33</td>
+        <td>30</td>
+        <td>37</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+

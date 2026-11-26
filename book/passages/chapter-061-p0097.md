@@ -1,0 +1,57 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>Jupiter</th>
+        <th>Saturn</th>
+        <th>Mercury</th>
+        <th>Ketu</th>
+        <th>Venus</th>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Rahu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Month</td>
+        <td>3</td>
+        <td>4</td>
+        <td>2</td>
+        <td>1</td>
+        <td>4</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>12</td>
+        <td>1</td>
+        <td>18</td>
+        <td>14</td>
+        <td>8</td>
+        <td>8</td>
+        <td>4</td>
+        <td>14</td>
+        <td>25</td>
+    </tr>
+    <tr>
+        <td>Ghatika</td>
+        <td>24</td>
+        <td>36</td>
+        <td>48</td>
+        <td>48</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+    </tr>
+  </tbody>
+</table>
+
+Pratyantar Dasha in the Antardasa of the Saturn
+

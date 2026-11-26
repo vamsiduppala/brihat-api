@@ -1,0 +1,429 @@
+# Brihat — complete source and topic pointers
+
+Start here. Every line of `brihat.md` is preserved in the chapter and passage files, including Sanskrit, commentary, tables, front matter, errata and conversion notes. Topics are overlapping navigation aids; all source text remains unchanged.
+
+Source: **56,239 lines · 2,748,621 bytes · 97 chapters · 2,792 passages**. SHA-256: `3f79edfae83b29bcc7f1cb6c03bcf924a5d6792c4bae1d0a29fa78270c75038f`.
+
+For AI retrieval: choose a topic path below, read its verbatim passages, and follow previous/next IDs in `passage-index.json` when context is needed. Search uses full text as well as aliases; it has no default result cap. A topic prefix includes all descendants. The chapter spine is the completeness fallback when topic wording differs.
+
+Quick access: [Children](topics/children.md) · [Adoption](topics/children/adoption_and_upbringing.md) · [Marriage](topics/marriage_and_relationships.md) · [Wealth](topics/wealth_and_finances.md).
+
+## Subject pointers
+
+- [animals and livestock](topics/animals_and_livestock.md) — 222 passages; path: `animals_and_livestock`
+- [birth conditions](topics/birth_conditions.md) — 93 passages; path: `birth_conditions`
+  - [abhukta moola](topics/birth_conditions/abhukta_moola.md) — 6 passages; path: `birth_conditions/abhukta_moola`
+  - [amavasya](topics/birth_conditions/amavasya.md) — 2 passages; path: `birth_conditions/amavasya`
+  - [bhadra and inauspicious yogas](topics/birth_conditions/bhadra_and_inauspicious_yogas.md) — 2 passages; path: `birth_conditions/bhadra_and_inauspicious_yogas`
+  - [cancellation of evils](topics/birth_conditions/cancellation_of_evils.md) — 10 passages; path: `birth_conditions/cancellation_of_evils`
+  - [daughter after three sons](topics/birth_conditions/daughter_after_three_sons.md) — 3 passages; path: `birth_conditions/daughter_after_three_sons`
+  - [eclipses](topics/birth_conditions/eclipses.md) — 2 passages; path: `birth_conditions/eclipses`
+  - [evils at birth](topics/birth_conditions/evils_at_birth.md) — 36 passages; path: `birth_conditions/evils_at_birth`
+  - [gandanta](topics/birth_conditions/gandanta.md) — 8 passages; path: `birth_conditions/gandanta`
+  - [inauspicious births](topics/birth_conditions/inauspicious_births.md) — 2 passages; path: `birth_conditions/inauspicious_births`
+  - [jyeshtha gandanta](topics/birth_conditions/jyeshtha_gandanta.md) — 7 passages; path: `birth_conditions/jyeshtha_gandanta`
+  - [krishna chaturdashi](topics/birth_conditions/krishna_chaturdashi.md) — 4 passages; path: `birth_conditions/krishna_chaturdashi`
+  - [nakshatra birth](topics/birth_conditions/nakshatra_birth.md) — 2 passages; path: `birth_conditions/nakshatra_birth`
+  - [sankranti](topics/birth_conditions/sankranti.md) — 4 passages; path: `birth_conditions/sankranti`
+  - [unusual delivery](topics/birth_conditions/unusual_delivery.md) — 5 passages; path: `birth_conditions/unusual_delivery`
+- [career and status](topics/career_and_status.md) — 637 passages; path: `career_and_status`
+  - [authority and royal association](topics/career_and_status/authority_and_royal_association.md) — 422 passages; path: `career_and_status/authority_and_royal_association`
+  - [fame honour and reputation](topics/career_and_status/fame_honour_and_reputation.md) — 202 passages; path: `career_and_status/fame_honour_and_reputation`
+  - [profession and livelihood](topics/career_and_status/profession_and_livelihood.md) — 115 passages; path: `career_and_status/profession_and_livelihood`
+- [character and temperament](topics/character_and_temperament.md) — 295 passages; path: `character_and_temperament`
+- [children](topics/children.md) — 539 passages; path: `children`
+  - [adoption and upbringing](topics/children/adoption_and_upbringing.md) — 61 passages; path: `children/adoption_and_upbringing`
+  - [birth conditions](topics/children/birth_conditions.md) — 77 passages; path: `children/birth_conditions`
+  - [definitions and interpretation](topics/children/definitions_and_interpretation.md) — 26 passages; path: `children/definitions_and_interpretation`
+  - [fertility and conception](topics/children/fertility_and_conception.md) — 143 passages; path: `children/fertility_and_conception`
+    - [absence of children](topics/children/fertility_and_conception/absence_of_children.md) — 24 passages; path: `children/fertility_and_conception/absence_of_children`
+    - [delay and difficulty](topics/children/fertility_and_conception/delay_and_difficulty.md) — 23 passages; path: `children/fertility_and_conception/delay_and_difficulty`
+  - [health loss and longevity](topics/children/health_loss_and_longevity.md) — 205 passages; path: `children/health_loss_and_longevity`
+    - [pregnancy loss](topics/children/health_loss_and_longevity/pregnancy_loss.md) — 2 passages; path: `children/health_loss_and_longevity/pregnancy_loss`
+  - [indicators](topics/children/indicators.md) — 216 passages; path: `children/indicators`
+    - [ashtakavarga](topics/children/indicators/ashtakavarga.md) — 13 passages; path: `children/indicators/ashtakavarga`
+    - [fifth house and lord](topics/children/indicators/fifth_house_and_lord.md) — 73 passages; path: `children/indicators/fifth_house_and_lord`
+    - [jupiter and putrakaraka](topics/children/indicators/jupiter_and_putrakaraka.md) — 161 passages; path: `children/indicators/jupiter_and_putrakaraka`
+    - [sapthamsa](topics/children/indicators/sapthamsa.md) — 12 passages; path: `children/indicators/sapthamsa`
+    - [upapada](topics/children/indicators/upapada.md) — 9 passages; path: `children/indicators/upapada`
+  - [number and multiple births](topics/children/number_and_multiple_births.md) — 42 passages; path: `children/number_and_multiple_births`
+    - [twins](topics/children/number_and_multiple_births/twins.md) — 2 passages; path: `children/number_and_multiple_births/twins`
+  - [parentage](topics/children/parentage.md) — 4 passages; path: `children/parentage`
+  - [relationship character and happiness](topics/children/relationship_character_and_happiness.md) — 256 passages; path: `children/relationship_character_and_happiness`
+  - [remedies and curses](topics/children/remedies_and_curses.md) — 62 passages; path: `children/remedies_and_curses`
+    - [brother](topics/children/remedies_and_curses/brother.md) — 3 passages; path: `children/remedies_and_curses/brother`
+    - [departed souls](topics/children/remedies_and_curses/departed_souls.md) — 3 passages; path: `children/remedies_and_curses/departed_souls`
+    - [father](topics/children/remedies_and_curses/father.md) — 5 passages; path: `children/remedies_and_curses/father`
+    - [maternal uncle](topics/children/remedies_and_curses/maternal_uncle.md) — 3 passages; path: `children/remedies_and_curses/maternal_uncle`
+    - [mother](topics/children/remedies_and_curses/mother.md) — 4 passages; path: `children/remedies_and_curses/mother`
+    - [previous birth](topics/children/remedies_and_curses/previous_birth.md) — 21 passages; path: `children/remedies_and_curses/previous_birth`
+    - [serpent](topics/children/remedies_and_curses/serpent.md) — 2 passages; path: `children/remedies_and_curses/serpent`
+    - [wife](topics/children/remedies_and_curses/wife.md) — 4 passages; path: `children/remedies_and_curses/wife`
+  - [sons and daughters](topics/children/sons_and_daughters.md) — 185 passages; path: `children/sons_and_daughters`
+    - [daughters](topics/children/sons_and_daughters/daughters.md) — 26 passages; path: `children/sons_and_daughters/daughters`
+    - [sons](topics/children/sons_and_daughters/sons.md) — 179 passages; path: `children/sons_and_daughters/sons`
+  - [timing](topics/children/timing.md) — 278 passages; path: `children/timing`
+    - [age of parent](topics/children/timing/age_of_parent.md) — 68 passages; path: `children/timing/age_of_parent`
+    - [dasha and subperiods](topics/children/timing/dasha_and_subperiods.md) — 237 passages; path: `children/timing/dasha_and_subperiods`
+    - [transits](topics/children/timing/transits.md) — 5 passages; path: `children/timing/transits`
+- [conflict enemies and confinement](topics/conflict_enemies_and_confinement.md) — 328 passages; path: `conflict_enemies_and_confinement`
+- [education and knowledge](topics/education_and_knowledge.md) — 270 passages; path: `education_and_knowledge`
+  - [arts and speech](topics/education_and_knowledge/arts_and_speech.md) — 62 passages; path: `education_and_knowledge/arts_and_speech`
+- [family](topics/family.md) — 388 passages; path: `family`
+  - [father](topics/family/father.md) — 119 passages; path: `family/father`
+  - [in laws](topics/family/in_laws.md) — 6 passages; path: `family/in_laws`
+  - [maternal uncle](topics/family/maternal_uncle.md) — 12 passages; path: `family/maternal_uncle`
+  - [mother](topics/family/mother.md) — 101 passages; path: `family/mother`
+  - [parents](topics/family/parents.md) — 48 passages; path: `family/parents`
+  - [relatives and lineage](topics/family/relatives_and_lineage.md) — 205 passages; path: `family/relatives_and_lineage`
+  - [siblings](topics/family/siblings.md) — 86 passages; path: `family/siblings`
+    - [elder](topics/family/siblings/elder.md) — 16 passages; path: `family/siblings/elder`
+    - [younger](topics/family/siblings/younger.md) — 13 passages; path: `family/siblings/younger`
+- [female horoscopy](topics/female_horoscopy.md) — 31 passages; path: `female_horoscopy`
+- [foundations](topics/foundations.md) — 126 passages; path: `foundations`
+  - [cosmology and creation](topics/foundations/cosmology_and_creation.md) — 9 passages; path: `foundations/cosmology_and_creation`
+  - [five elements](topics/foundations/five_elements.md) — 18 passages; path: `foundations/five_elements`
+  - [incarnations](topics/foundations/incarnations.md) — 6 passages; path: `foundations/incarnations`
+  - [planetary characters](topics/foundations/planetary_characters.md) — 49 passages; path: `foundations/planetary_characters`
+  - [three gunas](topics/foundations/three_gunas.md) — 20 passages; path: `foundations/three_gunas`
+  - [zodiac](topics/foundations/zodiac.md) — 24 passages; path: `foundations/zodiac`
+- [health and body](topics/health_and_body.md) — 714 passages; path: `health_and_body`
+  - [appearance and physique](topics/health_and_body/appearance_and_physique.md) — 174 passages; path: `health_and_body/appearance_and_physique`
+  - [ears and hearing](topics/health_and_body/ears_and_hearing.md) — 16 passages; path: `health_and_body/ears_and_hearing`
+  - [eyes and vision](topics/health_and_body/eyes_and_vision.md) — 68 passages; path: `health_and_body/eyes_and_vision`
+  - [injury and accidents](topics/health_and_body/injury_and_accidents.md) — 160 passages; path: `health_and_body/injury_and_accidents`
+  - [mental conditions](topics/health_and_body/mental_conditions.md) — 265 passages; path: `health_and_body/mental_conditions`
+  - [physiognomy](topics/health_and_body/physiognomy.md) — 62 passages; path: `health_and_body/physiognomy`
+    - [moles marks and signs](topics/health_and_body/physiognomy/moles_marks_and_signs.md) — 11 passages; path: `health_and_body/physiognomy/moles_marks_and_signs`
+    - [women](topics/health_and_body/physiognomy/women.md) — 51 passages; path: `health_and_body/physiognomy/women`
+  - [speech and mouth](topics/health_and_body/speech_and_mouth.md) — 45 passages; path: `health_and_body/speech_and_mouth`
+  - [tissues and humours](topics/health_and_body/tissues_and_humours.md) — 78 passages; path: `health_and_body/tissues_and_humours`
+- [houses](topics/houses.md) — 535 passages; path: `houses`
+  - [01](topics/houses/01.md) — 22 passages; path: `houses/01`
+  - [02](topics/houses/02.md) — 68 passages; path: `houses/02`
+  - [03](topics/houses/03.md) — 49 passages; path: `houses/03`
+  - [04](topics/houses/04.md) — 54 passages; path: `houses/04`
+  - [05](topics/houses/05.md) — 85 passages; path: `houses/05`
+  - [06](topics/houses/06.md) — 58 passages; path: `houses/06`
+  - [07](topics/houses/07.md) — 104 passages; path: `houses/07`
+  - [08](topics/houses/08.md) — 77 passages; path: `houses/08`
+  - [09](topics/houses/09.md) — 87 passages; path: `houses/09`
+  - [10](topics/houses/10.md) — 80 passages; path: `houses/10`
+  - [11](topics/houses/11.md) — 68 passages; path: `houses/11`
+  - [12](topics/houses/12.md) — 60 passages; path: `houses/12`
+  - [judgement principles](topics/houses/judgement_principles.md) — 16 passages; path: `houses/judgement_principles`
+  - [lords in houses](topics/houses/lords_in_houses.md) — 156 passages; path: `houses/lords_in_houses`
+- [longevity and death](topics/longevity_and_death.md) — 384 passages; path: `longevity_and_death`
+  - [afterlife and rebirth](topics/longevity_and_death/afterlife_and_rebirth.md) — 36 passages; path: `longevity_and_death/afterlife_and_rebirth`
+  - [maraka and fatal periods](topics/longevity_and_death/maraka_and_fatal_periods.md) — 56 passages; path: `longevity_and_death/maraka_and_fatal_periods`
+- [marriage and relationships](topics/marriage_and_relationships.md) — 391 passages; path: `marriage_and_relationships`
+  - [loss separation and widowhood](topics/marriage_and_relationships/loss_separation_and_widowhood.md) — 50 passages; path: `marriage_and_relationships/loss_separation_and_widowhood`
+  - [multiple marriages](topics/marriage_and_relationships/multiple_marriages.md) — 33 passages; path: `marriage_and_relationships/multiple_marriages`
+  - [sexuality and intimacy](topics/marriage_and_relationships/sexuality_and_intimacy.md) — 67 passages; path: `marriage_and_relationships/sexuality_and_intimacy`
+  - [timing](topics/marriage_and_relationships/timing.md) — 19 passages; path: `marriage_and_relationships/timing`
+- [planets](topics/planets.md) — 1930 passages; path: `planets`
+  - [astronomical conditions](topics/planets/astronomical_conditions.md) — 59 passages; path: `planets/astronomical_conditions`
+  - [benefic and malefic nature](topics/planets/benefic_and_malefic_nature.md) — 601 passages; path: `planets/benefic_and_malefic_nature`
+  - [dignities](topics/planets/dignities.md) — 400 passages; path: `planets/dignities`
+  - [jupiter](topics/planets/jupiter.md) — 629 passages; path: `planets/jupiter`
+  - [ketu](topics/planets/ketu.md) — 336 passages; path: `planets/ketu`
+  - [mars](topics/planets/mars.md) — 592 passages; path: `planets/mars`
+  - [mercury](topics/planets/mercury.md) — 564 passages; path: `planets/mercury`
+  - [moon](topics/planets/moon.md) — 638 passages; path: `planets/moon`
+  - [rahu](topics/planets/rahu.md) — 391 passages; path: `planets/rahu`
+  - [relationships](topics/planets/relationships.md) — 298 passages; path: `planets/relationships`
+  - [saturn](topics/planets/saturn.md) — 613 passages; path: `planets/saturn`
+  - [sun](topics/planets/sun.md) — 605 passages; path: `planets/sun`
+  - [venus](topics/planets/venus.md) — 588 passages; path: `planets/venus`
+- [property home and vehicles](topics/property_home_and_vehicles.md) — 255 passages; path: `property_home_and_vehicles`
+  - [conveyances](topics/property_home_and_vehicles/conveyances.md) — 106 passages; path: `property_home_and_vehicles/conveyances`
+  - [land and buildings](topics/property_home_and_vehicles/land_and_buildings.md) — 169 passages; path: `property_home_and_vehicles/land_and_buildings`
+- [remedies](topics/remedies.md) — 272 passages; path: `remedies`
+  - [antidotes for birth evils](topics/remedies/antidotes_for_birth_evils.md) — 10 passages; path: `remedies/antidotes_for_birth_evils`
+  - [birth conditions](topics/remedies/birth_conditions.md) — 45 passages; path: `remedies/birth_conditions`
+    - [abhukta moola](topics/remedies/birth_conditions/abhukta_moola.md) — 6 passages; path: `remedies/birth_conditions/abhukta_moola`
+    - [amavasya](topics/remedies/birth_conditions/amavasya.md) — 2 passages; path: `remedies/birth_conditions/amavasya`
+    - [bhadra and inauspicious yogas](topics/remedies/birth_conditions/bhadra_and_inauspicious_yogas.md) — 2 passages; path: `remedies/birth_conditions/bhadra_and_inauspicious_yogas`
+    - [daughter after three sons](topics/remedies/birth_conditions/daughter_after_three_sons.md) — 3 passages; path: `remedies/birth_conditions/daughter_after_three_sons`
+    - [eclipses](topics/remedies/birth_conditions/eclipses.md) — 2 passages; path: `remedies/birth_conditions/eclipses`
+    - [gandanta](topics/remedies/birth_conditions/gandanta.md) — 8 passages; path: `remedies/birth_conditions/gandanta`
+    - [jyeshtha gandanta](topics/remedies/birth_conditions/jyeshtha_gandanta.md) — 7 passages; path: `remedies/birth_conditions/jyeshtha_gandanta`
+    - [krishna chaturdashi](topics/remedies/birth_conditions/krishna_chaturdashi.md) — 4 passages; path: `remedies/birth_conditions/krishna_chaturdashi`
+    - [nakshatra birth](topics/remedies/birth_conditions/nakshatra_birth.md) — 2 passages; path: `remedies/birth_conditions/nakshatra_birth`
+    - [sankranti](topics/remedies/birth_conditions/sankranti.md) — 4 passages; path: `remedies/birth_conditions/sankranti`
+    - [unusual delivery](topics/remedies/birth_conditions/unusual_delivery.md) — 5 passages; path: `remedies/birth_conditions/unusual_delivery`
+  - [charity and donations](topics/remedies/charity_and_donations.md) — 105 passages; path: `remedies/charity_and_donations`
+  - [planetary](topics/remedies/planetary.md) — 20 passages; path: `remedies/planetary`
+  - [previous birth curses](topics/remedies/previous_birth_curses.md) — 20 passages; path: `remedies/previous_birth_curses`
+  - [worship mantras and rituals](topics/remedies/worship_mantras_and_rituals.md) — 114 passages; path: `remedies/worship_mantras_and_rituals`
+- [source](topics/source.md) — 1393 passages; path: `source`
+  - [commentary and alternative readings](topics/source/commentary_and_alternative_readings.md) — 606 passages; path: `source/commentary_and_alternative_readings`
+  - [conclusion](topics/source/conclusion.md) — 6 passages; path: `source/conclusion`
+  - [contents](topics/source/contents.md) — 6 passages; path: `source/contents`
+  - [conversion annotations](topics/source/conversion_annotations.md) — 5 passages; path: `source/conversion_annotations`
+  - [errata](topics/source/errata.md) — 3 passages; path: `source/errata`
+  - [examples and calculation tables](topics/source/examples_and_calculation_tables.md) — 352 passages; path: `source/examples_and_calculation_tables`
+  - [front matter](topics/source/front_matter.md) — 15 passages; path: `source/front_matter`
+  - [page markers](topics/source/page_markers.md) — 843 passages; path: `source/page_markers`
+  - [prefaces](topics/source/prefaces.md) — 6 passages; path: `source/prefaces`
+  - [tables](topics/source/tables.md) — 450 passages; path: `source/tables`
+- [spirituality and religion](topics/spirituality_and_religion.md) — 343 passages; path: `spirituality_and_religion`
+  - [asceticism](topics/spirituality_and_religion/asceticism.md) — 28 passages; path: `spirituality_and_religion/asceticism`
+  - [liberation and afterlife](topics/spirituality_and_religion/liberation_and_afterlife.md) — 14 passages; path: `spirituality_and_religion/liberation_and_afterlife`
+- [techniques](topics/techniques.md) — 2219 passages; path: `techniques`
+  - [argala](topics/techniques/argala.md) — 13 passages; path: `techniques/argala`
+  - [arudha and padas](topics/techniques/arudha_and_padas.md) — 63 passages; path: `techniques/arudha_and_padas`
+    - [upapada](topics/techniques/arudha_and_padas/upapada.md) — 24 passages; path: `techniques/arudha_and_padas/upapada`
+  - [ashtakavarga](topics/techniques/ashtakavarga.md) — 141 passages; path: `techniques/ashtakavarga`
+    - [aggregational](topics/techniques/ashtakavarga/aggregational.md) — 10 passages; path: `techniques/ashtakavarga/aggregational`
+    - [construction](topics/techniques/ashtakavarga/construction.md) — 69 passages; path: `techniques/ashtakavarga/construction`
+    - [effects](topics/techniques/ashtakavarga/effects.md) — 28 passages; path: `techniques/ashtakavarga/effects`
+    - [ekadhipatya shodhana](topics/techniques/ashtakavarga/ekadhipatya_shodhana.md) — 4 passages; path: `techniques/ashtakavarga/ekadhipatya_shodhana`
+    - [longevity](topics/techniques/ashtakavarga/longevity.md) — 4 passages; path: `techniques/ashtakavarga/longevity`
+    - [pinda sadhana](topics/techniques/ashtakavarga/pinda_sadhana.md) — 7 passages; path: `techniques/ashtakavarga/pinda_sadhana`
+    - [trikona shodhana](topics/techniques/ashtakavarga/trikona_shodhana.md) — 14 passages; path: `techniques/ashtakavarga/trikona_shodhana`
+  - [aspects](topics/techniques/aspects.md) — 166 passages; path: `techniques/aspects`
+  - [avasthas](topics/techniques/avasthas.md) — 38 passages; path: `techniques/avasthas`
+  - [conception and birth time](topics/techniques/conception_and_birth_time.md) — 8 passages; path: `techniques/conception_and_birth_time`
+  - [divisions](topics/techniques/divisions.md) — 647 passages; path: `techniques/divisions`
+    - [akshavedamsa](topics/techniques/divisions/akshavedamsa.md) — 6 passages; path: `techniques/divisions/akshavedamsa`
+    - [bhamsa](topics/techniques/divisions/bhamsa.md) — 6 passages; path: `techniques/divisions/bhamsa`
+    - [chaturthamsa](topics/techniques/divisions/chaturthamsa.md) — 15 passages; path: `techniques/divisions/chaturthamsa`
+    - [chatvarimsamsa](topics/techniques/divisions/chatvarimsamsa.md) — 6 passages; path: `techniques/divisions/chatvarimsamsa`
+    - [dashamsa](topics/techniques/divisions/dashamsa.md) — 9 passages; path: `techniques/divisions/dashamsa`
+    - [decanate](topics/techniques/divisions/decanate.md) — 41 passages; path: `techniques/divisions/decanate`
+    - [dvadashamsa](topics/techniques/divisions/dvadashamsa.md) — 26 passages; path: `techniques/divisions/dvadashamsa`
+    - [hora](topics/techniques/divisions/hora.md) — 66 passages; path: `techniques/divisions/hora`
+    - [navamsha](topics/techniques/divisions/navamsha.md) — 133 passages; path: `techniques/divisions/navamsha`
+    - [rashi](topics/techniques/divisions/rashi.md) — 354 passages; path: `techniques/divisions/rashi`
+    - [sapthamsa](topics/techniques/divisions/sapthamsa.md) — 12 passages; path: `techniques/divisions/sapthamsa`
+    - [shashtiamsa](topics/techniques/divisions/shashtiamsa.md) — 13 passages; path: `techniques/divisions/shashtiamsa`
+    - [shodashamsa](topics/techniques/divisions/shodashamsa.md) — 13 passages; path: `techniques/divisions/shodashamsa`
+    - [siddhamsa](topics/techniques/divisions/siddhamsa.md) — 18 passages; path: `techniques/divisions/siddhamsa`
+    - [trimsamsa](topics/techniques/divisions/trimsamsa.md) — 19 passages; path: `techniques/divisions/trimsamsa`
+    - [vimsamsa](topics/techniques/divisions/vimsamsa.md) — 6 passages; path: `techniques/divisions/vimsamsa`
+  - [karakamsa](topics/techniques/karakamsa.md) — 41 passages; path: `techniques/karakamsa`
+  - [karakas](topics/techniques/karakas.md) — 131 passages; path: `techniques/karakas`
+  - [lost horoscopy and rectification](topics/techniques/lost_horoscopy_and_rectification.md) — 14 passages; path: `techniques/lost_horoscopy_and_rectification`
+  - [periods](topics/techniques/periods.md) — 1286 passages; path: `techniques/periods`
+    - [antardasa](topics/techniques/periods/antardasa.md) — 314 passages; path: `techniques/periods/antardasa`
+      - [jupiter major period](topics/techniques/periods/antardasa/jupiter_major_period.md) — 39 passages; path: `techniques/periods/antardasa/jupiter_major_period`
+      - [ketu major period](topics/techniques/periods/antardasa/ketu_major_period.md) — 36 passages; path: `techniques/periods/antardasa/ketu_major_period`
+      - [mars major period](topics/techniques/periods/antardasa/mars_major_period.md) — 32 passages; path: `techniques/periods/antardasa/mars_major_period`
+      - [mercury major period](topics/techniques/periods/antardasa/mercury_major_period.md) — 33 passages; path: `techniques/periods/antardasa/mercury_major_period`
+      - [moon major period](topics/techniques/periods/antardasa/moon_major_period.md) — 32 passages; path: `techniques/periods/antardasa/moon_major_period`
+      - [rahu major period](topics/techniques/periods/antardasa/rahu_major_period.md) — 39 passages; path: `techniques/periods/antardasa/rahu_major_period`
+      - [saturn major period](topics/techniques/periods/antardasa/saturn_major_period.md) — 39 passages; path: `techniques/periods/antardasa/saturn_major_period`
+      - [sun major period](topics/techniques/periods/antardasa/sun_major_period.md) — 29 passages; path: `techniques/periods/antardasa/sun_major_period`
+      - [venus major period](topics/techniques/periods/antardasa/venus_major_period.md) — 35 passages; path: `techniques/periods/antardasa/venus_major_period`
+    - [calculation](topics/techniques/periods/calculation.md) — 215 passages; path: `techniques/periods/calculation`
+    - [kalachakra antardasa](topics/techniques/periods/kalachakra_antardasa.md) — 208 passages; path: `techniques/periods/kalachakra_antardasa`
+    - [major period effects](topics/techniques/periods/major_period_effects.md) — 100 passages; path: `techniques/periods/major_period_effects`
+    - [prana](topics/techniques/periods/prana.md) — 86 passages; path: `techniques/periods/prana`
+    - [pratyantar](topics/techniques/periods/pratyantar.md) — 328 passages; path: `techniques/periods/pratyantar`
+    - [sookshma](topics/techniques/periods/sookshma.md) — 172 passages; path: `techniques/periods/sookshma`
+    - [systems](topics/techniques/periods/systems.md) — 199 passages; path: `techniques/periods/systems`
+      - [ashtakavarga](topics/techniques/periods/systems/ashtakavarga.md) — 1 passages; path: `techniques/periods/systems/ashtakavarga`
+      - [astottari](topics/techniques/periods/systems/astottari.md) — 12 passages; path: `techniques/periods/systems/astottari`
+      - [chakra](topics/techniques/periods/systems/chakra.md) — 35 passages; path: `techniques/periods/systems/chakra`
+      - [chara](topics/techniques/periods/systems/chara.md) — 12 passages; path: `techniques/periods/systems/chara`
+      - [chaturashiti sama](topics/techniques/periods/systems/chaturashiti_sama.md) — 6 passages; path: `techniques/periods/systems/chaturashiti_sama`
+      - [drig](topics/techniques/periods/systems/drig.md) — 4 passages; path: `techniques/periods/systems/drig`
+      - [dwadashottari](topics/techniques/periods/systems/dwadashottari.md) — 4 passages; path: `techniques/periods/systems/dwadashottari`
+      - [dwisaptati sama](topics/techniques/periods/systems/dwisaptati_sama.md) — 12 passages; path: `techniques/periods/systems/dwisaptati_sama`
+      - [kala](topics/techniques/periods/systems/kala.md) — 5 passages; path: `techniques/periods/systems/kala`
+      - [kalachakra](topics/techniques/periods/systems/kalachakra.md) — 28 passages; path: `techniques/periods/systems/kalachakra`
+      - [kendra](topics/techniques/periods/systems/kendra.md) — 2 passages; path: `techniques/periods/systems/kendra`
+      - [lagnadi rashi](topics/techniques/periods/systems/lagnadi_rashi.md) — 4 passages; path: `techniques/periods/systems/lagnadi_rashi`
+      - [mandooka](topics/techniques/periods/systems/mandooka.md) — 3 passages; path: `techniques/periods/systems/mandooka`
+      - [naisargika](topics/techniques/periods/systems/naisargika.md) — 1 passages; path: `techniques/periods/systems/naisargika`
+      - [pachaka](topics/techniques/periods/systems/pachaka.md) — 6 passages; path: `techniques/periods/systems/pachaka`
+      - [panchottari](topics/techniques/periods/systems/panchottari.md) — 9 passages; path: `techniques/periods/systems/panchottari`
+      - [panchswara](topics/techniques/periods/systems/panchswara.md) — 6 passages; path: `techniques/periods/systems/panchswara`
+      - [pinda](topics/techniques/periods/systems/pinda.md) — 3 passages; path: `techniques/periods/systems/pinda`
+      - [sandhya](topics/techniques/periods/systems/sandhya.md) — 7 passages; path: `techniques/periods/systems/sandhya`
+      - [shastihayani](topics/techniques/periods/systems/shastihayani.md) — 6 passages; path: `techniques/periods/systems/shastihayani`
+      - [shat trimsat sama](topics/techniques/periods/systems/shat_trimsat_sama.md) — 4 passages; path: `techniques/periods/systems/shat_trimsat_sama`
+      - [shatabdika](topics/techniques/periods/systems/shatabdika.md) — 6 passages; path: `techniques/periods/systems/shatabdika`
+      - [shodasottari](topics/techniques/periods/systems/shodasottari.md) — 1 passages; path: `techniques/periods/systems/shodasottari`
+      - [shoola](topics/techniques/periods/systems/shoola.md) — 3 passages; path: `techniques/periods/systems/shoola`
+      - [sthira](topics/techniques/periods/systems/sthira.md) — 13 passages; path: `techniques/periods/systems/sthira`
+      - [tara](topics/techniques/periods/systems/tara.md) — 5 passages; path: `techniques/periods/systems/tara`
+      - [trikona](topics/techniques/periods/systems/trikona.md) — 7 passages; path: `techniques/periods/systems/trikona`
+      - [vimshottari](topics/techniques/periods/systems/vimshottari.md) — 70 passages; path: `techniques/periods/systems/vimshottari`
+      - [yogardha](topics/techniques/periods/systems/yogardha.md) — 5 passages; path: `techniques/periods/systems/yogardha`
+      - [yogini](topics/techniques/periods/systems/yogini.md) — 9 passages; path: `techniques/periods/systems/yogini`
+  - [special ascendants](topics/techniques/special_ascendants.md) — 19 passages; path: `techniques/special_ascendants`
+  - [strengths](topics/techniques/strengths.md) — 245 passages; path: `techniques/strengths`
+    - [ayana bala](topics/techniques/strengths/ayana_bala.md) — 30 passages; path: `techniques/strengths/ayana_bala`
+    - [cheshta bala](topics/techniques/strengths/cheshta_bala.md) — 5 passages; path: `techniques/strengths/cheshta_bala`
+    - [dig bala](topics/techniques/strengths/dig_bala.md) — 1 passages; path: `techniques/strengths/dig_bala`
+    - [drig bala](topics/techniques/strengths/drig_bala.md) — 1 passages; path: `techniques/strengths/drig_bala`
+    - [ishta and kashta](topics/techniques/strengths/ishta_and_kashta.md) — 21 passages; path: `techniques/strengths/ishta_and_kashta`
+    - [kala bala](topics/techniques/strengths/kala_bala.md) — 3 passages; path: `techniques/strengths/kala_bala`
+    - [kendra bala](topics/techniques/strengths/kendra_bala.md) — 3 passages; path: `techniques/strengths/kendra_bala`
+    - [naisargika bala](topics/techniques/strengths/naisargika_bala.md) — 10 passages; path: `techniques/strengths/naisargika_bala`
+    - [ojhayugma bala](topics/techniques/strengths/ojhayugma_bala.md) — 3 passages; path: `techniques/strengths/ojhayugma_bala`
+    - [paksha bala](topics/techniques/strengths/paksha_bala.md) — 4 passages; path: `techniques/strengths/paksha_bala`
+    - [rays](topics/techniques/strengths/rays.md) — 25 passages; path: `techniques/strengths/rays`
+    - [saptavargaja bala](topics/techniques/strengths/saptavargaja_bala.md) — 4 passages; path: `techniques/strengths/saptavargaja_bala`
+    - [sthana bala](topics/techniques/strengths/sthana_bala.md) — 2 passages; path: `techniques/strengths/sthana_bala`
+    - [tribhaga bala](topics/techniques/strengths/tribhaga_bala.md) — 2 passages; path: `techniques/strengths/tribhaga_bala`
+  - [subplanets and pranapada](topics/techniques/subplanets_and_pranapada.md) — 126 passages; path: `techniques/subplanets_and_pranapada`
+    - [gulika mandi](topics/techniques/subplanets_and_pranapada/gulika_mandi.md) — 40 passages; path: `techniques/subplanets_and_pranapada/gulika_mandi`
+    - [pranapada](topics/techniques/subplanets_and_pranapada/pranapada.md) — 16 passages; path: `techniques/subplanets_and_pranapada/pranapada`
+  - [sudarshana chakra](topics/techniques/sudarshana_chakra.md) — 25 passages; path: `techniques/sudarshana_chakra`
+  - [transits](topics/techniques/transits.md) — 31 passages; path: `techniques/transits`
+  - [yogas](topics/techniques/yogas.md) — 327 passages; path: `techniques/yogas`
+    - [asceticism](topics/techniques/yogas/asceticism.md) — 15 passages; path: `techniques/yogas/asceticism`
+    - [lunar](topics/techniques/yogas/lunar.md) — 7 passages; path: `techniques/yogas/lunar`
+    - [nabhasa](topics/techniques/yogas/nabhasa.md) — 44 passages; path: `techniques/yogas/nabhasa`
+    - [other named yogas](topics/techniques/yogas/other_named_yogas.md) — 29 passages; path: `techniques/yogas/other_named_yogas`
+    - [panchamahapurusha](topics/techniques/yogas/panchamahapurusha.md) — 7 passages; path: `techniques/yogas/panchamahapurusha`
+    - [poverty](topics/techniques/yogas/poverty.md) — 17 passages; path: `techniques/yogas/poverty`
+    - [raja](topics/techniques/yogas/raja.md) — 39 passages; path: `techniques/yogas/raja`
+    - [royal association](topics/techniques/yogas/royal_association.md) — 16 passages; path: `techniques/yogas/royal_association`
+    - [solar](topics/techniques/yogas/solar.md) — 3 passages; path: `techniques/yogas/solar`
+    - [wealth](topics/techniques/yogas/wealth.md) — 24 passages; path: `techniques/yogas/wealth`
+    - [yoga karakas](topics/techniques/yogas/yoga_karakas.md) — 30 passages; path: `techniques/yogas/yoga_karakas`
+- [travel and residence](topics/travel_and_residence.md) — 114 passages; path: `travel_and_residence`
+  - [foreign lands](topics/travel_and_residence/foreign_lands.md) — 62 passages; path: `travel_and_residence/foreign_lands`
+- [wealth and finances](topics/wealth_and_finances.md) — 797 passages; path: `wealth_and_finances`
+  - [debts](topics/wealth_and_finances/debts.md) — 2 passages; path: `wealth_and_finances/debts`
+  - [expenses and charity](topics/wealth_and_finances/expenses_and_charity.md) — 135 passages; path: `wealth_and_finances/expenses_and_charity`
+  - [income and gains](topics/wealth_and_finances/income_and_gains.md) — 236 passages; path: `wealth_and_finances/income_and_gains`
+  - [inheritance](topics/wealth_and_finances/inheritance.md) — 5 passages; path: `wealth_and_finances/inheritance`
+  - [poverty and loss](topics/wealth_and_finances/poverty_and_loss.md) — 175 passages; path: `wealth_and_finances/poverty_and_loss`
+- [zodiac](topics/zodiac.md) — 659 passages; path: `zodiac`
+  - [nakshatras](topics/zodiac/nakshatras.md) — 87 passages; path: `zodiac/nakshatras`
+  - [sign classifications](topics/zodiac/sign_classifications.md) — 71 passages; path: `zodiac/sign_classifications`
+  - [signs](topics/zodiac/signs.md) — 573 passages; path: `zodiac/signs`
+    - [aquarius](topics/zodiac/signs/aquarius.md) — 172 passages; path: `zodiac/signs/aquarius`
+    - [aries](topics/zodiac/signs/aries.md) — 249 passages; path: `zodiac/signs/aries`
+    - [cancer](topics/zodiac/signs/cancer.md) — 177 passages; path: `zodiac/signs/cancer`
+    - [capricorn](topics/zodiac/signs/capricorn.md) — 148 passages; path: `zodiac/signs/capricorn`
+    - [gemini](topics/zodiac/signs/gemini.md) — 160 passages; path: `zodiac/signs/gemini`
+    - [leo](topics/zodiac/signs/leo.md) — 226 passages; path: `zodiac/signs/leo`
+    - [libra](topics/zodiac/signs/libra.md) — 181 passages; path: `zodiac/signs/libra`
+    - [pisces](topics/zodiac/signs/pisces.md) — 165 passages; path: `zodiac/signs/pisces`
+    - [sagittarius](topics/zodiac/signs/sagittarius.md) — 164 passages; path: `zodiac/signs/sagittarius`
+    - [scorpio](topics/zodiac/signs/scorpio.md) — 175 passages; path: `zodiac/signs/scorpio`
+    - [taurus](topics/zodiac/signs/taurus.md) — 175 passages; path: `zodiac/signs/taurus`
+    - [virgo](topics/zodiac/signs/virgo.md) — 200 passages; path: `zodiac/signs/virgo`
+
+## Complete book in source order
+
+- [Volume I — title, contents and prefaces](chapters/volume-1-front-matter.md) — lines 1–382; 7 passages
+- [Chapter 1. The Creation](chapters/chapter-001.md) — lines 383–491; 9 passages
+- [Chapter 2. Great Incarnations (of the Lord)](chapters/chapter-002.md) — lines 492–547; 6 passages
+- [Chapter 3. Planetary Characters and Description](chapters/chapter-003.md) — lines 548–1455; 49 passages
+- [Chapter 4. Zodiacal Signs Described](chapters/chapter-004.md) — lines 1456–1889; 24 passages
+- [Chapter 5. Special Ascendants](chapters/chapter-005.md) — lines 1890–2038; 10 passages
+- [Chapter 6. The Sixteen Divisions of a Sign](chapters/chapter-006.md) — lines 2039–4129; 44 passages
+- [Chapter 7. Divisional Consideration](chapters/chapter-007.md) — lines 4130–4821; 20 passages
+- [Chapter 8. Aspects of the Signs](chapters/chapter-008.md) — lines 4822–4982; 7 passages
+- [Chapter 9. Evils at Birth](chapters/chapter-009.md) — lines 4983–5270; 36 passages
+- [Chapter 10. Antidotes for Evils](chapters/chapter-010.md) — lines 5271–5334; 10 passages
+- [Chapter 11. Judgement of Houses](chapters/chapter-011.md) — lines 5335–5515; 16 passages
+- [Chapter 12. Effects of First House](chapters/chapter-012.md) — lines 5516–5718; 14 passages
+- [Chapter 13. Effects of Second House](chapters/chapter-013.md) — lines 5719–5822; 12 passages
+- [Chapter 14. Effects of the Third House](chapters/chapter-014.md) — lines 5823–5931; 10 passages
+- [Chapter 15. Effects of the Fourth House](chapters/chapter-015.md) — lines 5932–6014; 11 passages
+- [Chapter 16. Effects of the Fifth House](chapters/chapter-016.md) — lines 6015–6208; 23 passages
+- [Chapter 17. Effects of the Sixth House](chapters/chapter-017.md) — lines 6209–6420; 13 passages
+- [Chapter 18. Effects of the Seventh House](chapters/chapter-018.md) — lines 6421–6683; 30 passages
+- [Chapter 19. Effects of the Eighth House](chapters/chapter-019.md) — lines 6684–6790; 7 passages
+- [Chapter 20. Effects of the Ninth House](chapters/chapter-020.md) — lines 6791–6936; 18 passages
+- [Chapter 21. Effects of the Tenth House](chapters/chapter-021.md) — lines 6937–7082; 18 passages
+- [Chapter 22. Effects of the Eleventh House](chapters/chapter-022.md) — lines 7083–7157; 12 passages
+- [Chapter 23. Effects of the Twelfth House](chapters/chapter-023.md) — lines 7158–7250; 11 passages
+- [Chapter 24. Effects of the Bhava Lords](chapters/chapter-024.md) — lines 7251–8720; 156 passages
+- [Chapter 25. Effects of Non-Luminous Planets](chapters/chapter-025.md) — lines 8721–9277; 87 passages
+- [Chapter 26. Evaluation of Planetary Aspects](chapters/chapter-026.md) — lines 9278–10746; 15 passages
+- [Chapter 27. Evaluation of Strengths](chapters/chapter-027.md) — lines 10747–13640; 59 passages
+- [Chapter 28. Ishta and Kashta Bala](chapters/chapter-028.md) — lines 13641–13727; 10 passages
+- [Chapter 29. Bhava Padas](chapters/chapter-029.md) — lines 13728–14131; 26 passages
+- [Chapter 30. Upa Pada](chapters/chapter-030.md) — lines 14132–14334; 20 passages
+- [Chapter 31. Argala or Planetary Intervention](chapters/chapter-031.md) — lines 14335–14493; 8 passages
+- [Chapter 32. Planetary Karakatwa (Indications)](chapters/chapter-032.md) — lines 14494–14924; 15 passages
+- [Chapter 33. Effects of Karakamsa](chapters/chapter-033.md) — lines 14925–15271; 27 passages
+- [Chapter 34. Yoga Karakas](chapters/chapter-034.md) — lines 15272–15607; 23 passages
+- [Chapter 35. Nabhasa Yogas](chapters/chapter-035.md) — lines 15608–15881; 44 passages
+- [Chapter 36. Many Other Yogas](chapters/chapter-036.md) — lines 15882–16404; 29 passages
+- [Chapter 37. Lunar Yogas](chapters/chapter-037.md) — lines 16405–16461; 7 passages
+- [Chapter 38. Solar Yogas](chapters/chapter-038.md) — lines 16462–16486; 3 passages
+- [Chapter 39. Raja Yogas](chapters/chapter-039.md) — lines 16487–16808; 39 passages
+- [Chapter 40. Yogas for Royal Association](chapters/chapter-040.md) — lines 16809–16909; 16 passages
+- [Chapter 41. Combinations for Wealth](chapters/chapter-041.md) — lines 16910–17198; 24 passages
+- [Chapter 42. Combinations for Penury](chapters/chapter-042.md) — lines 17199–17307; 17 passages
+- [Chapter 43. Longevity](chapters/chapter-043.md) — lines 17308–17994; 46 passages
+- [Chapter 44. Maraka (Killer) Planets](chapters/chapter-044.md) — lines 17995–18254; 22 passages
+- [Chapter 45. Avasthas of Planets](chapters/chapter-045.md) — lines 18255–18932; 30 passages
+- [Volume I — errata](chapters/volume-1-errata.md) — lines 18933–19089; 2 passages
+- [Volume II — title, contents and preface](chapters/volume-2-front-matter.md) — lines 19090–19336; 6 passages
+- [Chapter 46. Dasha (Periods) of Planets](chapters/chapter-046.md) — lines 19337–24765; 182 passages
+- [Chapter 47. Effects of Dasha](chapters/chapter-047.md) — lines 24766–25110; 32 passages
+- [Chapter 48. Distinctive Effects of Nakshatra Dasha or of Vimshottari Dasha lords of various houses](chapters/chapter-048.md) — lines 25111–25207; 6 passages
+- [Chapter 49. Effects of the Kalachakra Dasha](chapters/chapter-049.md) — lines 25208–25386; 19 passages
+- [Chapter 50. Effects of the Chara etc. Dasha](chapters/chapter-050.md) — lines 25387–25716; 29 passages
+- [Chapter 51. Working out of Antardasa (sub periods) of planet & Rashi in Vimshottari etc. Dasha systems](chapters/chapter-051.md) — lines 25717–26403; 21 passages
+- [Chapter 52. Effects of the Antardasa of Sun according to Vimshottari Dasha System](chapters/chapter-052.md) — lines 26404–26685; 29 passages
+- [Chapter 53. Effects of the Antardasa of the Moon](chapters/chapter-053.md) — lines 26686–26979; 32 passages
+- [Chapter 54. Effects of Antardasa in the Dasha of Mars](chapters/chapter-054.md) — lines 26980–27300; 32 passages
+- [Chapter 55. Effects of Antardasa in the Dasha of Rahu](chapters/chapter-055.md) — lines 27301–27658; 39 passages
+- [Chapter 56. Effects of the Antardasa in the Dasha of Jupiter](chapters/chapter-056.md) — lines 27659–27993; 39 passages
+- [Chapter 57. Effects of the Antardasa of Saturn](chapters/chapter-057.md) — lines 27994–28340; 39 passages
+- [Chapter 58. Effects of the Antardasa in the Dasha of Mercury](chapters/chapter-058.md) — lines 28341–28661; 33 passages
+- [Chapter 59. Effects of the Antardasa in the Dasha of Ketu](chapters/chapter-059.md) — lines 28662–28998; 36 passages
+- [Chapter 60. Effects of the Antardasa in the Dasha of Venus](chapters/chapter-060.md) — lines 28999–29336; 35 passages
+- [Chapter 61. Effects of Pratyantar Dasha in the Antardasa of Planets](chapters/chapter-061.md) — lines 29337–34928; 220 passages
+- [Chapter 62. Effects of the Sookshma-Antardasa in the Pratyantar Dasha of the Various Planets](chapters/chapter-062.md) — lines 34929–35441; 85 passages
+- [Chapter 63. Effects of Prana Dasha in the Sookshma Dasha of the various planets](chapters/chapter-063.md) — lines 35442–35971; 85 passages
+- [Chapter 64. Effects of Antardasa in the Kalachakra Dasha](chapters/chapter-064.md) — lines 35972–46200; 208 passages
+- [Chapter 65. Effects of Dasha of Rashi in Aries Amsa](chapters/chapter-065.md) — lines 46201–46558; 14 passages
+- [Chapter 66. Ashtaka Varga](chapters/chapter-066.md) — lines 46559–50385; 69 passages
+- [Chapter 67. Trikona Shodhana (rectification) in the Ashtaka Varga Scheme](chapters/chapter-067.md) — lines 50386–50772; 14 passages
+- [Chapter 68. Ekadhipatya Shodhana in the Ashtaka Varga Scheme](chapters/chapter-068.md) — lines 50773–50894; 4 passages
+- [Chapter 69. Pinda Sadhana in the Ashtaka Varga Scheme](chapters/chapter-069.md) — lines 50895–51061; 7 passages
+- [Chapter 70. Effects of the Ashtaka Varga](chapters/chapter-070.md) — lines 51062–51838; 28 passages
+- [Chapter 71. Determination of Longevity through the Ashtaka Varga](chapters/chapter-071.md) — lines 51839–52029; 4 passages
+- [Chapter 72. Aggregational Ashtaka Varga](chapters/chapter-072.md) — lines 52030–52252; 10 passages
+- [Chapter 73. Effects of the Rays of the Planets](chapters/chapter-073.md) — lines 52253–52512; 11 passages
+- [Chapter 74. Effects of the Sudarshana Chakra](chapters/chapter-074.md) — lines 52513–53306; 24 passages
+- [Chapter 75. Characteristic Features of Panchamabapurushas](chapters/chapter-075.md) — lines 53307–53386; 7 passages
+- [Chapter 76. Effects of the Five Elements--Earth, Air, Water, Fire, and Ether](chapters/chapter-076.md) — lines 53387–53488; 18 passages
+- [Chapter 77. Effects of the Satwa Guna etc.](chapters/chapter-077.md) — lines 53489–53604; 20 passages
+- [Chapter 78. Lost Horoscopy](chapters/chapter-078.md) — lines 53605–53768; 12 passages
+- [Chapter 79. Yogas Leading to Ascetism](chapters/chapter-079.md) — lines 53769–53865; 15 passages
+- [Chapter 80. Female Horoscopy](chapters/chapter-080.md) — lines 53866–54156; 31 passages
+- [Chapter 81. Effects of the Characteristic Features of the Various Parts of Woman's body](chapters/chapter-081.md) — lines 54157–54636; 51 passages
+- [Chapter 82. Effects of Moles, Marks, Signs etc., for Men and Women](chapters/chapter-082.md) — lines 54637–54712; 11 passages
+- [Chapter 83. Effects of curses in the previous birth](chapters/chapter-083.md) — lines 54713–55286; 20 passages
+- [Chapter 84. Remedial Measures to Obtain Relief from the Malevolence of the Planets](chapters/chapter-084.md) — lines 55287–55474; 20 passages
+- [Chapter 85. Inauspicious Births](chapters/chapter-085.md) — lines 55475–55491; 2 passages
+- [Chapter 86. Remedial Measures for Birth on Amavasya](chapters/chapter-086.md) — lines 55492–55526; 2 passages
+- [Chapter 87. Remedies from the Evil Effects of birth on Krishna Chaturdashi](chapters/chapter-087.md) — lines 55527–55585; 4 passages
+- [Chapter 88. Remedies from evil Effects of birth in Bhadra and Inauspicious Yogas](chapters/chapter-088.md) — lines 55586–55623; 2 passages
+- [Chapter 89. Remedies from Nakshatra Birth](chapters/chapter-089.md) — lines 55624–55664; 2 passages
+- [Chapter 90. Remedies from Sankranti Birth](chapters/chapter-090.md) — lines 55665–55752; 4 passages
+- [Chapter 91. Remedies from Birth in Eclipses](chapters/chapter-091.md) — lines 55753–55844; 2 passages
+- [Chapter 92. Remedies from Birth in Gandanta](chapters/chapter-092.md) — lines 55845–55913; 8 passages
+- [Chapter 93. Remedies from Birth in Abhukta Moola](chapters/chapter-093.md) — lines 55914–56002; 6 passages
+- [Chapter 94. Remedies from Effects of Birth in Jyeshtha Gandanta](chapters/chapter-094.md) — lines 56003–56068; 7 passages
+- [Chapter 95. Remedies from Effects of Birth of a Daughter after 3 sons](chapters/chapter-095.md) — lines 56069–56116; 3 passages
+- [Chapter 96. Remedies from Evil Effects of Unusual Delivery](chapters/chapter-096.md) — lines 56117–56163; 5 passages
+- [Chapter 97. Conclusion](chapters/chapter-097.md) — lines 56164–56239; 6 passages
+
+## Files and commands
+
+- `catalog.json`: nested topic paths, chapter pointers, counts and source hash.
+- `passage-index.json`: lightweight passage metadata and neighboring IDs.
+- `passages.jsonl`: all exact text and metadata; concatenate `text` in order to reproduce the original bytes.
+- `chapters/`: exact chapter text.
+- `passages/`: exact individual passage text.
+- `topics/`: nested topic files containing the original passages.
+- `npm run book:verify`: independent byte, line, chapter, topic, and passage coverage verification.
+- `npm run book:search -- children adoption`: full-text and topic search.
+- `npm run book:search -- --topic children --text`: all passages under children, with original wording.
+
+No source passages are excluded based on their subject. The index organizes what this edition says, including contradictions and transcription artifacts; it does not invent missing calculations or silently correct the source.

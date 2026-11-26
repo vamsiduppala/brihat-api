@@ -1,0 +1,69 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>Satur<br/>n</th>
+        <th>Mercur<br/>y</th>
+        <th>Ket<br/>u</th>
+        <th>Venu<br/>s</th>
+        <th>Su<br/>n</th>
+        <th>Moo<br/>n</th>
+        <th>Mar<br/>s</th>
+        <th>Rah<br/>u</th>
+        <th>Jupite<br/>r</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Month</td>
+        <td>5</td>
+        <td>5</td>
+        <td>2</td>
+        <td>6</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>5</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+        <td>3</td>
+        <td>12</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>Ghatik<br/>a</td>
+        <td>28</td>
+        <td>25</td>
+        <td>10</td>
+        <td>30</td>
+        <td>9</td>
+        <td>15</td>
+        <td>10</td>
+        <td>27</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>30</td>
+        <td>30</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Pratyantar Dasha in the Antardasa of the Mercury
+

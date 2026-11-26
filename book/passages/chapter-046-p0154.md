@@ -1,0 +1,43 @@
+<table>
+  <thead>
+    <tr>
+        <th>Sign</th>
+        <th>Aquarius</th>
+        <th>Gemini</th>
+        <th>Libra</th>
+        <th>Pisces</th>
+        <th>Cancer</th>
+        <th>Scorpio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Dasha Years</td>
+        <td>8</td>
+        <td>8</td>
+        <td>4</td>
+        <td>11</td>
+        <td>1</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <th>Sign</th>
+        <th>Aries</th>
+        <th>Leo</th>
+        <th>Sagittarius</th>
+        <th>Taurus</th>
+        <th>Virgo</th>
+        <th>Capricorn</th>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>1</td>
+        <td>6</td>
+        <td>10</td>
+        <td>9</td>
+        <td>7</td>
+        <td>2</td>
+    </tr>
+  </tbody>
+</table>
+

@@ -1,0 +1,10 @@
+{
+  "name": "@vim/tokens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Stand-in for the design-token package the original repo imports but does not ship: dasha office labels and planet display names.",
+  "type": "module",
+  "main": "./index.js",
+  "types": "./index.d.ts",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.js" } }
+}

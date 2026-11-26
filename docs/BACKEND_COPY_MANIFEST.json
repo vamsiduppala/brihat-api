@@ -1,0 +1,1269 @@
+{
+  "source": "C:\\Users\\vamsi\\Documents\\proj\\cosmicmentor\\standalone",
+  "destination": "C:\\Users\\vamsi\\Documents\\proj\\cosmicmentor\\brihat-backend",
+  "excluded": [
+    "frontend",
+    "node_modules",
+    "build outputs",
+    "local secrets",
+    "runtime databases"
+  ],
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "bb1f3cbf512824356223143935497e479555ecf5f6461c64358e607763610e5d"
+    },
+    {
+      "path": "apps/api/.env.example",
+      "sha256": "6793c52988380676674ff5e72b5e81a8cab94c10bcb8ee863946788f026eb9d7"
+    },
+    {
+      "path": "apps/api/.models/Xenova/all-MiniLM-L6-v2/config.json",
+      "sha256": "7135149f7cffa1a573466c6e4d8423ed73b62fd2332c575bf738a0d033f70df7"
+    },
+    {
+      "path": "apps/api/.models/Xenova/all-MiniLM-L6-v2/onnx/model_quantized.onnx",
+      "sha256": "afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1"
+    },
+    {
+      "path": "apps/api/.models/Xenova/all-MiniLM-L6-v2/tokenizer.json",
+      "sha256": "da0e79933b9ed51798a3ae27893d3c5fa4a201126cef75586296df9b4d2c62a0"
+    },
+    {
+      "path": "apps/api/.models/Xenova/all-MiniLM-L6-v2/tokenizer_config.json",
+      "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+    },
+    {
+      "path": "apps/api/package.json",
+      "sha256": "d5ca3be4e9b3c34d5701a6167e109dcd32ab2556949c471d95462085e8f2c5d7"
+    },
+    {
+      "path": "apps/api/src/ai/capabilities.ts",
+      "sha256": "d0ee84495563d10f84aa6447698abcb4db5868b62b36305f706a9c82a1e004f1"
+    },
+    {
+      "path": "apps/api/src/ai/conversation.ts",
+      "sha256": "606525e50970449770248ba8bcff578922c2219712b6059df5f61dc5638b40c0"
+    },
+    {
+      "path": "apps/api/src/ai/planner.ts",
+      "sha256": "bdc8d5259654186568744fda63bb1a29dbd5711069cbb8da6ddfe71f5dd141a5"
+    },
+    {
+      "path": "apps/api/src/ai/router.ts",
+      "sha256": "5241cb6f71d3d111eabe3a25fdee00954f49d982509c6db28b0f449b44be4d3c"
+    },
+    {
+      "path": "apps/api/src/ai/shape.ts",
+      "sha256": "f6ae0cf72c21b661848d9a4b2026a0682557e5af935ab657fe6ce332aa6f6faa"
+    },
+    {
+      "path": "apps/api/src/auth.ts",
+      "sha256": "0f648a058c1c878eaa52e2410f51a9faf664f41e5f2218da14974173a4d163e8"
+    },
+    {
+      "path": "apps/api/src/chatBuffer.ts",
+      "sha256": "5bfbbe7ef776eab586fa47577a51b9d6933d3edb44a96f20dca65ebf6ff69cf5"
+    },
+    {
+      "path": "apps/api/src/db.ts",
+      "sha256": "59efafb4ec5baa120531bd7131b5ad3b264bf9232c73cf2850e3722a7456c0eb"
+    },
+    {
+      "path": "apps/api/src/geminiPipeline.ts",
+      "sha256": "38671ecb3c5f543dcaa39e9ee58e7537ac368e199c84ef8de47fb9c4dddf2f0b"
+    },
+    {
+      "path": "apps/api/src/geocode.ts",
+      "sha256": "79b98e1960baf610f310ea0c3a45cd3699aa4813fbf550add756ad8427d920e4"
+    },
+    {
+      "path": "apps/api/src/mentor/chat.ts",
+      "sha256": "2e904becd36b8926b6d2ee024c03e4f2e98d3d723c5557216add7cf0087f7989"
+    },
+    {
+      "path": "apps/api/src/mentor/gemini.ts",
+      "sha256": "4654627f41d112035bffec753816b661c1c6a7e9756f0503413c6c90bdc0828e"
+    },
+    {
+      "path": "apps/api/src/mentor/policy.ts",
+      "sha256": "7064cbd6eba15a109b656fb93afe870fda7b1c63aa3b59e838a28aba29baac56"
+    },
+    {
+      "path": "apps/api/src/mentor/prompt.ts",
+      "sha256": "65110eb3a4736c4b40ae5df4b494487419466de3eff308dc0b302c4028519266"
+    },
+    {
+      "path": "apps/api/src/mentor/tools.ts",
+      "sha256": "fd27f3f4877229c70022275348092434c3532d9bcc82e9dbc4358f37fcf21d81"
+    },
+    {
+      "path": "apps/api/src/mentor/validate.ts",
+      "sha256": "451fb2ac4377e3b16ba4af0dd146a4748f66854a5dae6d51caecf56670004a4b"
+    },
+    {
+      "path": "apps/api/src/quota.ts",
+      "sha256": "bde9d3e6d9b06ae87a7847098c722f103a267429e6af32af9a8a9942de5b555a"
+    },
+    {
+      "path": "apps/api/src/report/aspects.ts",
+      "sha256": "f72a9da0c4f8d97960aadc189c1583c3e44513979f18014f8daa1ad62f44e1ac"
+    },
+    {
+      "path": "apps/api/src/report/facts.ts",
+      "sha256": "905dca8f926b1d3e30b9ced96a727002b60d019f7804da88b6e6212edd7c0113"
+    },
+    {
+      "path": "apps/api/src/report/findings.ts",
+      "sha256": "098338deb1b86a2d090035f8296b06dd4572f81c7331a2c90786130c3569e5d9"
+    },
+    {
+      "path": "apps/api/src/report/index.ts",
+      "sha256": "2b539d183b7742108278117f8c9cf0528a411d9b212f1dfeada39691a0662fa1"
+    },
+    {
+      "path": "apps/api/src/report/natal.ts",
+      "sha256": "8a1e9509765250bbb727f2a6c915df930153edec14ec933f2898a78cc68ce6c0"
+    },
+    {
+      "path": "apps/api/src/report/pointers.ts",
+      "sha256": "3606aa677b2e2ad30917dc0775b68e50598362290c9f77987fb74c9eddda3e94"
+    },
+    {
+      "path": "apps/api/src/report/render.ts",
+      "sha256": "4cd91cec3597e962a0777065450d50a5b4248ec2783443e07653a109dbc78aba"
+    },
+    {
+      "path": "apps/api/src/report/timeline.ts",
+      "sha256": "782cc6b91fa79b6dbf3fa784eff6a017f96c626e73f059ba868383bee6d9cbd6"
+    },
+    {
+      "path": "apps/api/src/routes/bphs.ts",
+      "sha256": "5d422f0cc5abf624708a5152ce1792c8ab69e5b980a67ff81d1f23580dddfb6a"
+    },
+    {
+      "path": "apps/api/src/server.ts",
+      "sha256": "012d5210df3f81e87db3839c8c1ccf5fb5d462a7577504bef6ce02b3fe16b64d"
+    },
+    {
+      "path": "apps/api/src/types/tz-lookup.d.ts",
+      "sha256": "c13e456e49cafa3c79a6a72d0a95c3207d37dd41b48528e0683944c14b77fe0f"
+    },
+    {
+      "path": "apps/api/test/ashtakavarga-parity.test.ts",
+      "sha256": "9b8e658c257cab305dbbf3313cbc784ba122f448b73380e063d7a15ee19e0df4"
+    },
+    {
+      "path": "apps/api/test/auth.test.ts",
+      "sha256": "ab0ecf72349181e0b6d2c90c4216870efab5e30404dfc8c77891c539909dfaac"
+    },
+    {
+      "path": "apps/api/test/bphs-ch32-routes.test.ts",
+      "sha256": "0ab64ceb2a152685cac836d15b367eea55036a09783a599bb665b682647881a6"
+    },
+    {
+      "path": "apps/api/test/bphs-ch33-routes.test.ts",
+      "sha256": "9e5b6079ead8467e7a95a6f16915b2a12fe055223fb1c0656dcdd0f9fd18e964"
+    },
+    {
+      "path": "apps/api/test/bphs-ch34-35-routes.test.ts",
+      "sha256": "2e8f8212d2b7ab1391b537b51ffbe528da4cad897c7443012d4cd8139f026d18"
+    },
+    {
+      "path": "apps/api/test/bphs-ch36-routes.test.ts",
+      "sha256": "c77f546f5b03ce8812cfb8fd762641c50c512d138fa4e1d76cea5a1cc942dddd"
+    },
+    {
+      "path": "apps/api/test/bphs-ch37-40-routes.test.ts",
+      "sha256": "8db8c0015ba6ccff519f8e0ed0675becf576ffbc72320dc2eff3c356beab8b21"
+    },
+    {
+      "path": "apps/api/test/gemini-pipeline.test.ts",
+      "sha256": "881c0d09cc3cc542d369a6b4c00edf9b25aec3ff34fe68d3db72438bd985411b"
+    },
+    {
+      "path": "apps/api/test/geocode.test.ts",
+      "sha256": "98c34d2d0afdb1a2595410631829cf561ce4f6857acafdb3bd8bb57225e996e4"
+    },
+    {
+      "path": "apps/api/test/mentor-validate.test.ts",
+      "sha256": "405a36f2a68f99d6d0ecfd36943d253762a564b4eb15cd6b71b4ec2408118e78"
+    },
+    {
+      "path": "apps/api/test/quota.test.ts",
+      "sha256": "a959992406b92f4fec6d65930758eaac990143849b8cb495da3b8fb00206ac27"
+    },
+    {
+      "path": "apps/api/test/refusals.test.ts",
+      "sha256": "b589ef75e870fce6f8522d99b51512875899428e95d57779f6a23e3cd3071799"
+    },
+    {
+      "path": "apps/api/test/report.test.ts",
+      "sha256": "b9fa35f4e5259b3c9118bea95736aae5faf1dfdb137f62901491743ce55dfc0c"
+    },
+    {
+      "path": "apps/api/test/shadbala-complete.test.ts",
+      "sha256": "ff428b6e75375fee0f1de33d8eca324404149a286f4f739416b5af1e5cdfd1f2"
+    },
+    {
+      "path": "apps/api/test/shape.test.ts",
+      "sha256": "fe58e25e8a5cbe79d04ac7086f5994cf6eb277601fe327b57ef2845c38725b6e"
+    },
+    {
+      "path": "apps/api/test/sunrise-unlock.test.ts",
+      "sha256": "cce8fbd111ab8b361999847fdc69382318242461376a44f7f39eed784aea3e61"
+    },
+    {
+      "path": "apps/api/tsconfig.json",
+      "sha256": "2f1b08cff5894b57517512aa0e119dd1bdf488350676127f029ae1b8fe84576e"
+    },
+    {
+      "path": "apps/api/vitest.config.ts",
+      "sha256": "314c484a011354d8df2d5b5f621ca7afe7cb2a5dd13ee1403a5ba64d72e82c33"
+    },
+    {
+      "path": "brihat.md",
+      "sha256": "3f79edfae83b29bcc7f1cb6c03bcf924a5d6792c4bae1d0a29fa78270c75038f"
+    },
+    {
+      "path": "docs/BPHS_PROGRAMME.md",
+      "sha256": "beb54437c1abcf32af7a46a78672f7930af94391e0ff8991ff9926f923590022"
+    },
+    {
+      "path": "docs/BPHS_STATE.md",
+      "sha256": "2a24b9dd2b471feb2df644f4b9673c37f345307ec8d6884dec544b305bee0ed8"
+    },
+    {
+      "path": "docs/FRONTEND_PLAN.md",
+      "sha256": "c4e73ab25770d2e1c31d7f88eeeb186c0d3091efd2b4ba8445dc1060fdd881e1"
+    },
+    {
+      "path": "docs/KNOWLEDGE_PROGRESS.md",
+      "sha256": "ac3d9fc8b3df9512e95ef55688c6b50d8453cc63f0dd509da077b9347b7920e0"
+    },
+    {
+      "path": "docs/PREDICTION_POINTERS.md",
+      "sha256": "561510b010505e227506a6f3855809d202dc3fc3f91414f3b6e5e619d596b74f"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "0889cc13aa54eaf133b3c4ae83b48d1c6834e63f8c2137a27d2ba199c0e7cb10"
+    },
+    {
+      "path": "packages/engine/package.json",
+      "sha256": "ec6d1e9c37a15f1b6176e0d1bd473bb802de1ebedf396d22e90ee7b886f30ea4"
+    },
+    {
+      "path": "packages/engine/src/astro/angles.ts",
+      "sha256": "24fc005c792364204edc9096f15dc35fa719099652a724792dd389a8e005ed74"
+    },
+    {
+      "path": "packages/engine/src/astro/ascendant.ts",
+      "sha256": "9cd1644b5b6cf404a63ef263c478f45d5108b3485c718001f5cd38caf217fee5"
+    },
+    {
+      "path": "packages/engine/src/astro/astronomia.d.ts",
+      "sha256": "361b8b98eeedc92fe8f36b02a491df7acf574ef6436c64e7f2c26599090b2990"
+    },
+    {
+      "path": "packages/engine/src/astro/ayanamsa.ts",
+      "sha256": "4dbe492f9b2d5c27bb3f7f72c1faf7bd98cf623bef9e5a1ead8b0790af185d93"
+    },
+    {
+      "path": "packages/engine/src/astro/cheshta.ts",
+      "sha256": "0ebd1fa99f8ffe37dbe07f267d7794bf7571bd364de730832dfcc70476665ccc"
+    },
+    {
+      "path": "packages/engine/src/astro/ephemeris.ts",
+      "sha256": "d9c547bbb046d3a8117c2965f2ddee76885699186cf1ad0fd4967934fc776423"
+    },
+    {
+      "path": "packages/engine/src/astro/julian.ts",
+      "sha256": "f569cd18a9e6c6cf948ad0f01ba71f4870f1af4e05f66fef9a9406d935cfef2e"
+    },
+    {
+      "path": "packages/engine/src/astro/solar-ingress.ts",
+      "sha256": "54abb749c5dfd7a7cb901a5dbb4cd31b7f19b47bf79f7166c9e1a46fd97c8b2a"
+    },
+    {
+      "path": "packages/engine/src/astro/sunrise-facts.ts",
+      "sha256": "d46089082d9cdb8cca8bfad633262372758d8d69d188370fb21d42d3c3574cd0"
+    },
+    {
+      "path": "packages/engine/src/astro/sunrise.ts",
+      "sha256": "0e1a39107e821500f11c9c7d50ecb35a9b869c49f3d0a2a9e409b78f58fca0b2"
+    },
+    {
+      "path": "packages/engine/src/aura.ts",
+      "sha256": "923c53bf1350fb715b268417bbe1df3215f2c51d4229b0ca666cf4f64d53d81d"
+    },
+    {
+      "path": "packages/engine/src/chart/ashtakavarga.ts",
+      "sha256": "a26e77fcb3c85f666248acfd3f8a407f9d23f6285cea72b6aad8a8025740886a"
+    },
+    {
+      "path": "packages/engine/src/chart/aspects.ts",
+      "sha256": "cc85bad862700d690c92ee5bd23b60dc156461c34c07a32f430d2e17cee98c13"
+    },
+    {
+      "path": "packages/engine/src/chart/chart.ts",
+      "sha256": "eb9a594ecf61995a50ce1d53c10faec7613adfc3d294a71124081e53214fb80a"
+    },
+    {
+      "path": "packages/engine/src/chart/shadbala.ts",
+      "sha256": "d65aebd1fa554b861e71ce17ea0c08b3415c2af152ce085df99c887459c4acdc"
+    },
+    {
+      "path": "packages/engine/src/chart/strength.ts",
+      "sha256": "8b4e6af2c876a909ed0464f94aa631ceea7e3c420457813645c47257df31b880"
+    },
+    {
+      "path": "packages/engine/src/chart/varga.ts",
+      "sha256": "cd315240c25fc5c95aea24627baf7cf3118b3fc759594d71ca1911b4ab645b26"
+    },
+    {
+      "path": "packages/engine/src/chart/yogas.ts",
+      "sha256": "ec74a180ac206c6654cdfc9ef637947121f84d11e5fc61f55e12c4ef9fcef77f"
+    },
+    {
+      "path": "packages/engine/src/constants.ts",
+      "sha256": "7f393933d86f3221087ee61a9385323311824137dbede988c1fe84acefe4911a"
+    },
+    {
+      "path": "packages/engine/src/content/polish.ts",
+      "sha256": "d0f91c52ef4393f0b973121ae2c1eb5a26dabc26d07efb7f7b8e65f3c349d753"
+    },
+    {
+      "path": "packages/engine/src/content/templates.ts",
+      "sha256": "a72a6460dee2b1d89e42540e167aa3f29c09bea654015462b19b2f363128a318"
+    },
+    {
+      "path": "packages/engine/src/dasha/uncertainty.ts",
+      "sha256": "4ccce2bba398bbc67507549d9874fa54ea29e0f44318c18d37069b14d2e94120"
+    },
+    {
+      "path": "packages/engine/src/dasha/vimshottari.ts",
+      "sha256": "eebda35b0c774c04ff0d245df16eadea72afa38177c3e798477c8b11da146af0"
+    },
+    {
+      "path": "packages/engine/src/dasha/visibility.ts",
+      "sha256": "6bbea44be8d730ed57170b2bd2f5d0b8be4e206da85b600a1d7f328cdf92341e"
+    },
+    {
+      "path": "packages/engine/src/engine.ts",
+      "sha256": "dfb47a328dd8065cb87df6e6dda4d7e44810f31624cc0abc1175afae6093f358"
+    },
+    {
+      "path": "packages/engine/src/index.ts",
+      "sha256": "df8681e08fefeee87fa1d51571b96fa4849e4dc0f54c76d1762313b65fdfeed9"
+    },
+    {
+      "path": "packages/engine/src/lattice/compute.ts",
+      "sha256": "c5915cc9aac86f33d6ebd7f13596468917c820b5dda1c4c3a20d51ce3dbd1792"
+    },
+    {
+      "path": "packages/engine/src/mentor/prompt.ts",
+      "sha256": "54ebd0f2d439262671a58a68f97910306bf18d0e741d9e9222b8c2ae67c040e9"
+    },
+    {
+      "path": "packages/engine/src/mentor/query.ts",
+      "sha256": "e75e6f764966f747a8bd046aac324b280e88caf9875437d56127b3084c100afd"
+    },
+    {
+      "path": "packages/engine/src/safety/guardrails.ts",
+      "sha256": "870e2c5f5f86ae9ed726477ea4a707da5f03b7af741894c407e6f114a6bef646"
+    },
+    {
+      "path": "packages/engine/src/synthesis/blueprint.ts",
+      "sha256": "6c38818afdec403df7d1155e1391ae137d39f9aff1390cef6010501b6088e8b7"
+    },
+    {
+      "path": "packages/engine/src/synthesis/forecast.ts",
+      "sha256": "751450f4c3aee69ba17991ae5154f156a6b9b1606a3a052debd95dd1ea21e6a4"
+    },
+    {
+      "path": "packages/engine/src/synthesis/reading.ts",
+      "sha256": "977ab0744b02cab3f2600fd26d2582823f34195dcf998255f2c4d6d1a8627295"
+    },
+    {
+      "path": "packages/engine/src/synthesis/retrospective.ts",
+      "sha256": "03d755d01e28371a88b4d51e9b096fe7765cc2f61ca6cb7d8a03e499429c6ab6"
+    },
+    {
+      "path": "packages/engine/src/synthesis/varshaphal.ts",
+      "sha256": "e80fe8cd1ea3362208ce85a3f2525f40493d19c79396e34439b91a0016c1b072"
+    },
+    {
+      "path": "packages/engine/src/timing/elect.ts",
+      "sha256": "f4f6ca409a20795b5186469c0d73e50e9d92f209a531f0336738925bd9e56656"
+    },
+    {
+      "path": "packages/engine/src/timing/windows.ts",
+      "sha256": "1f669026cf791852c531942d6efff3e8862fa8078e3d56a3105ded1432595ed0"
+    },
+    {
+      "path": "packages/engine/src/transit/gochara.ts",
+      "sha256": "2829e380edd6465bc9cd63701f3ead9edac9f5db4044ca4bd4ac50bf68ace4cc"
+    },
+    {
+      "path": "packages/engine/src/transit/ingress.ts",
+      "sha256": "e3d96edad6c87ed3780d71544d0e580a47058696127112ae338a7cb40c59b1a6"
+    },
+    {
+      "path": "packages/engine/src/types.ts",
+      "sha256": "a33bdbe25d81d46da733c1f6c5008a4201b4b3e3b52619b16bd4c59882a8ccfc"
+    },
+    {
+      "path": "packages/engine/test/ascendant-reference.test.ts",
+      "sha256": "a535945da6e6f93d83fd34ca3ea02444f173a853e2d19fbb1af1ecf5b6e81697"
+    },
+    {
+      "path": "packages/engine/test/ascendant.test.ts",
+      "sha256": "f4237bd62844b3ab02dfd2ae0514d2f25776a31c6dc74a93e85747bc9b0d7ebf"
+    },
+    {
+      "path": "packages/engine/test/ashtakavarga.test.ts",
+      "sha256": "6b6e616f0f1a0ad524e602ada680a6259b8b85db3b49e0ceefe93b153eb35907"
+    },
+    {
+      "path": "packages/engine/test/chart.test.ts",
+      "sha256": "171d5a441c1e0466efaa438fd7749c260eabf4b78f37f965a68a092f26e797b2"
+    },
+    {
+      "path": "packages/engine/test/cheshta.test.ts",
+      "sha256": "6f96818c2f683d5785c4b0b1e69ca77e55a0fe6b04ce80b23b617cd3511d68ca"
+    },
+    {
+      "path": "packages/engine/test/dasha-invariants.test.ts",
+      "sha256": "63017502524bcdac576f8d79e7a6de53743f6e98f76bc26de95fa13760f8838e"
+    },
+    {
+      "path": "packages/engine/test/dasha.test.ts",
+      "sha256": "a4bcf1c8014f019d13f55f402954037abcf7f29eb98070563e5d0bb56c57d6a7"
+    },
+    {
+      "path": "packages/engine/test/edge-cases.test.ts",
+      "sha256": "cc05231d8ec3322549370b479f9c9d777fa139ef3b49bdaba80b0c32aed827b4"
+    },
+    {
+      "path": "packages/engine/test/elect-spread.test.ts",
+      "sha256": "c66d3629c4fbfb43ee3f5d68c75dc7d33a3fcfa8cc93a7b1413aa973d7d88fd7"
+    },
+    {
+      "path": "packages/engine/test/horizons-accuracy.test.ts",
+      "sha256": "26ce61712291e1bdd73a7744b99a09cf32d99d944ab02b3230f27594b5a25cbe"
+    },
+    {
+      "path": "packages/engine/test/ingress.test.ts",
+      "sha256": "d448295fc3c04c0a21728d8ba2854e5a541f3f013df151cf49ed969dd17e8fd6"
+    },
+    {
+      "path": "packages/engine/test/mahapurusha-placement-rate.test.ts",
+      "sha256": "7848bc9dc53cb746c4ca39ef3d9e0d1d1a9db057e5cb5313f2e93b8602de1ccd"
+    },
+    {
+      "path": "packages/engine/test/mentor.test.ts",
+      "sha256": "1cbcb13605ac8c95b69bc2befb24ed2980230982d624099adebb3da4a05da8a9"
+    },
+    {
+      "path": "packages/engine/test/no-jargon.test.ts",
+      "sha256": "5d8489903b1709e5e6936b5385e5341e49099bab3648bb225d8556b4572d8774"
+    },
+    {
+      "path": "packages/engine/test/phase-windows.test.ts",
+      "sha256": "fb1616c51e0fba03ba7b5a60bc1a72ebc5663f02bb073b4b5b714fdf742132d9"
+    },
+    {
+      "path": "packages/engine/test/polish.test.ts",
+      "sha256": "f32a6f50a16c26b19b2d638a76e38f164bea7578556d067db0384a2b7d7eb741"
+    },
+    {
+      "path": "packages/engine/test/retrospective.test.ts",
+      "sha256": "0d975455ea14577227e7641965630ff6609082c4b210856b5060010d625bea45"
+    },
+    {
+      "path": "packages/engine/test/safety.test.ts",
+      "sha256": "6d39a80a4e220219de46a15d8cf896a31034a3bae48d8d424ef61b8f118241c6"
+    },
+    {
+      "path": "packages/engine/test/series.test.ts",
+      "sha256": "770964f1de0a14019ecb33c0d7366c4e722f06ff00b30a3209690e452557f795"
+    },
+    {
+      "path": "packages/engine/test/solar-ingress.test.ts",
+      "sha256": "2b82dd3fbf6dcc56b51c7ef13f6c43cfb48316f94aa2ffebdd6e1488a9d13e2e"
+    },
+    {
+      "path": "packages/engine/test/sunrise.test.ts",
+      "sha256": "6dde1a2c9b49f57ceef52155f734191b8214e324349be272c77d813dd94f43c1"
+    },
+    {
+      "path": "packages/engine/test/synthesis-snapshot.test.ts",
+      "sha256": "780d3f55bcfccf69cb36b1cedfdcddabc81ccc698b1a105039275f1e0c11d79c"
+    },
+    {
+      "path": "packages/engine/test/synthesis.test.ts",
+      "sha256": "25b9f543b89294c6be12bd0acd5d1878006fd18e521d223a904996363d390ce7"
+    },
+    {
+      "path": "packages/engine/test/timing-no-jargon.test.ts",
+      "sha256": "107c886cb24d698e3eb1a1ab4db7b5f1277e20ae6c90ffa46de71ddf23dda06f"
+    },
+    {
+      "path": "packages/engine/test/transit.test.ts",
+      "sha256": "b9d48399a5e9838b7e5f0d5128e91ea9df72e56a59cf2adad6e1bc15d0840732"
+    },
+    {
+      "path": "packages/engine/test/uncertainty.test.ts",
+      "sha256": "02081ff2d75513a69f689026adb2181ac95eb46067d26ced31746cd5c460197d"
+    },
+    {
+      "path": "packages/engine/test/varga.test.ts",
+      "sha256": "bba3d918c99f180d4ac5b698f29f96f9d147d7476fe2964d1140313b16d7649b"
+    },
+    {
+      "path": "packages/engine/test/varshaphal.test.ts",
+      "sha256": "cfb4103f90a1b2a1163d898490336b759cf7cc5da63f6cf160acb66aeb09edf6"
+    },
+    {
+      "path": "packages/engine/test/vectors.test.ts",
+      "sha256": "c7eee80c38f1031cf1f453e92cf7e1a0635e64a808a715e58e964acda6677a73"
+    },
+    {
+      "path": "packages/engine/test/yogas.test.ts",
+      "sha256": "077aba17ed5d66e17add4780336f7153614c598a95f2c563bf5a5e46a5e9db10"
+    },
+    {
+      "path": "packages/engine/tsconfig.build.json",
+      "sha256": "e26543d5169b975f4b78f3e6c60285daa196337e58706afee8cafd126efc3ab6"
+    },
+    {
+      "path": "packages/engine/tsconfig.json",
+      "sha256": "6ca96527e54225ef287c5e5874f5fe23810408229a3cc244256fb99a5c80fea7"
+    },
+    {
+      "path": "packages/engine/vitest.config.ts",
+      "sha256": "2a0292f5fbd7ca239402d69e9f0dc058f247d1aff0adc858372f25f69ac580bc"
+    },
+    {
+      "path": "packages/knowledge/package.json",
+      "sha256": "0e5b790cb8863bf8aa5ef6fc30d1ac9188787b75de2cf0eec66e51cb330edf49"
+    },
+    {
+      "path": "packages/knowledge/src/index.ts",
+      "sha256": "09bef0c1b44011fa4d3cadcbf367f93743a9d933cbbd485c6f9ae82d400e8f87"
+    },
+    {
+      "path": "packages/knowledge/src/interpret.ts",
+      "sha256": "dd6949356301d763ea007aa784fe3e62e7b2b88b14d13fdb656705838ae4c58f"
+    },
+    {
+      "path": "packages/knowledge/src/query.ts",
+      "sha256": "eb2fc28d8fe3ed496fca44760cf38ea9f378e18ea868c3fef27ad8779c103228"
+    },
+    {
+      "path": "packages/knowledge/src/rules/arbitrate.ts",
+      "sha256": "76a5e919a375789db4de2431ef408b51da0ba5205a7ec2d9f3749dbea71c7496"
+    },
+    {
+      "path": "packages/knowledge/src/rules/predicate.ts",
+      "sha256": "882c4bc956bfa2084a587e6ea49351260ace1c3dec1db23820baed5f841d559f"
+    },
+    {
+      "path": "packages/knowledge/src/rules/registry.ts",
+      "sha256": "559bdf2c4647b37bee95be5b9c1a9e79ac2e946f7689c0bca0c0ebb109f33bf1"
+    },
+    {
+      "path": "packages/knowledge/src/rules/rule.ts",
+      "sha256": "776078e14c35c9698064c5ee2670e455bfe8691163544dac4c4b7f832339c3ec"
+    },
+    {
+      "path": "packages/knowledge/src/types.ts",
+      "sha256": "03b2dc212c12c77672caa6eea054b1a2b5a2ffad672383dfb52c8f4a2d162aea"
+    },
+    {
+      "path": "packages/knowledge/test/atmakaraka-adverse.test.ts",
+      "sha256": "fdf0117402cfd23a5da6f09f55947675ded40885ea37d8f49fb45ed4c20db870"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-arbitrate.test.ts",
+      "sha256": "b2e84059259cc6e881485b3858be05966fabec62be1d408d574dad4ec9fa73dd"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-calibration.test.ts",
+      "sha256": "2a65e90d864dc61afa316bbc95d24f6d8c2bbf213a7107737b6710f4c7945c24"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch03.test.ts",
+      "sha256": "7e3b0cecc0d250ab045e2c88550abec0f295d6d086f5370947bdde39bdb698a7"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch04-05.test.ts",
+      "sha256": "670921bf60b7e93e4413906212b9912b278ceceae8165cabca46c930248c9a77"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch06a.test.ts",
+      "sha256": "58978cfaffa3cbd9335168d3065dcdb65f6c35f043996c64983e1c12e8d65a81"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch06b.test.ts",
+      "sha256": "c2e59e358efa5b7dc577e168a399f4b701e817c02675460575246e609e854000"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch07.test.ts",
+      "sha256": "5ad9920926bac632eddb1f8872801315649f898cbc59271eea578c9bdf3f3f9e"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch08-11.test.ts",
+      "sha256": "5ac330b10931272bb4d59a1935dfa6a1d70accb053beffaab7a72386006fc580"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch12-13.test.ts",
+      "sha256": "223bcf1d62cde368715da44ecb2e80977efe39c1c6ea2ed7ce289249fd258cc6"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch14-16.test.ts",
+      "sha256": "e7eebafd7f25c7989ab6afc4c3341c9970f6802a68a214e92ed72e8407f30d41"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch17-18.test.ts",
+      "sha256": "474d220afb1a9e332c015459c4170234c3be68ed9949f606cc7524e00d6e4dcd"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch19-21.test.ts",
+      "sha256": "1b80019235179479f584b96d3e69ab2f39fd45b1d9216a7085fd3b5088c102fc"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch22-23.test.ts",
+      "sha256": "36b80a76af99ae1c374b4734f0fa07f02777e95cddfe94ffa69187b21c411d04"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch24a.test.ts",
+      "sha256": "06c1a02855414ec2ba4dabb87574981fb73351ccc44d4e886f829ac8a5cc5888"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch24b.test.ts",
+      "sha256": "de69a6e1522bfb10d1020c16da3b48167455b83aa4d96fb180ea65b3f84a15b5"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch25.test.ts",
+      "sha256": "22106a239b2ea0d23610747daab454ad68804215096a155bf87b58005278c97a"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch26a.test.ts",
+      "sha256": "e3d4f52cf414c1049256303ee15c0947ed17107761e1c3ebe105d567b8b2c6d8"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch26b.test.ts",
+      "sha256": "6e2f8af2acd11ee6293324e76b59e053accae0a0f21f2aec504f8fbec3267937"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch27a.test.ts",
+      "sha256": "edc4a3fb812ee8a245420ff9680a0ba7874db963c70e302f286c7ebed6201294"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch27b.test.ts",
+      "sha256": "d51ad8d18705ce485ca35543e87b030b1768d2ba15c8e82b2f51682a42d9aeed"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch27c.test.ts",
+      "sha256": "1bea37e295f7a0f8482e23c885b0496b7544bf27323d5fe12038c472b3333b52"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch28.test.ts",
+      "sha256": "e52008e56d49c275380c9b62ad2094aadb5db8d7c1038d6f160a2b6850137b96"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch29-31.test.ts",
+      "sha256": "39f4e9f4b0eb3b96c4e689032cad769a64c3afc05e8888f0b3eced262f394f4d"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch32.test.ts",
+      "sha256": "ade2dae87eb03c68f37bff3b29ef0c5fedbf0f6e19f3e0672e5ba13acaf54669"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch33.test.ts",
+      "sha256": "de4080ee06f9ea0d5f240dd23c2f6c3b777016c6a7aa9b44443e2bb4222d7bb9"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch34-35.test.ts",
+      "sha256": "0b28a8e65250ffa4fa5847650bb166cd462c4dd155e04501097f9c6b4c07cf99"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch36.test.ts",
+      "sha256": "8a6323db7f58597baeff24cbc0a364a33042f068acf3daa2a8b85e588a3b2aab"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch37-40.test.ts",
+      "sha256": "f64a16b1de6de17ccc315e5bea5cf72922d123bbae42484895b489810b2d36fe"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch41-42.test.ts",
+      "sha256": "6a9b3df7749282cc781f804489b58b7b74bf3ee0d99a2c523f162f9be97bc29b"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch46a.test.ts",
+      "sha256": "51f84eeaf0f32185148aef178ae9b48d370c912655b286c083d934e8bdb2a0ec"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch46b.test.ts",
+      "sha256": "ab9804c4af27e8a3f1a748bcbf6a6d73d1c4616c7638095399a21088c6b12412"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch46c.test.ts",
+      "sha256": "267f10513c02c0eb80690dbef68e545a4b501eeaedfb3190923bad9d739aaf31"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch46d.test.ts",
+      "sha256": "27f3779a0625e9593cca12cb06144e8ffed425f0b3cf7fe26decae15d549d684"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch47-50.test.ts",
+      "sha256": "9c300a5061f5ad374fe2e39c7fc652f559a051846b571a6b797986c8564fa8b9"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch51.test.ts",
+      "sha256": "b798bf9d42bdbd504e186f5f441d9000f6b348424bc4a663f52388814fb0dff6"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch52-56.test.ts",
+      "sha256": "d772ebf36e1f2fa0074f15bc31543f6ce0a7eb82da08393aef86cd844d174ed8"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch57-60.test.ts",
+      "sha256": "de22c45ad58ac9cdb2d64de3aee585a3d725428e8217a864fde7aa1f9e14fe69"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch61.test.ts",
+      "sha256": "7d70188704ebf38c50c815e0faf29b8dbb44f2e92d0acb55ff76bce23dffa438"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch62-63.test.ts",
+      "sha256": "df956d1e6a7c632a964a9408da0ba9afb6f7c45af92e19a9868a8220f75664ef"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch64.test.ts",
+      "sha256": "f188e4db22892bfb48d0530eff83a818e51d0fb2c180644cf4caa55d88a17d09"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch65.test.ts",
+      "sha256": "48a3f59fb45fbf0f1b8725b03b466c552491265a47e3baee7ed14ec903e86f4b"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch66a.test.ts",
+      "sha256": "14eb1c38251cdeb1c803d1d9f1a932694e322d8dad55864a8a170e29988e0c1e"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch66b.test.ts",
+      "sha256": "2f0d4be21d655b786a2326237a6f87fd75ad8357de7c38e7bc4b3421e10a216c"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch66c.test.ts",
+      "sha256": "5ec8d71968284d1078d65aa64cfcc0d5f46af023e1b3cce340eb07be5549d0ab"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch67-69.test.ts",
+      "sha256": "9e395ad2f128d9c027b225fe8317f97066c793c51c7cf03d2430e4d6404b87d0"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch70.test.ts",
+      "sha256": "a6215c9e83315bd4a203f1c58a7f37fd5a583f34277c9e039f6af4bb02eefcc5"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch72-74.test.ts",
+      "sha256": "61c79414cefd39fd111ac25d751f5c32bea8899a9b910afe343d2367b23aedde"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch75-77.test.ts",
+      "sha256": "b05e3d4543cbdcf6f8d2c59ff5f0f4664199569f74090e9ca96bb7ad8fb75fd4"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch78-79.test.ts",
+      "sha256": "5df5ef810ae030d0be8b9d77d68a77e3de6d504994762c4deb154b0b9d4e0ff1"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch80-82.test.ts",
+      "sha256": "32023f5c643f1721e1842597d723c393b1520d8e33f2c6455a6e285febe65c2a"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch83.test.ts",
+      "sha256": "ec50a1cf708f44f54f28527e42fb0a9ca5a0b24dfb5d47e91b7861bc179a7f3b"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-ch84-96.test.ts",
+      "sha256": "8b64736afeff5b5132666b64459064baefe1986db68cddeacd9788a70e28ca26"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-invariants.test.ts",
+      "sha256": "9caad72c619ff7829247f22b635153ff964cae651a329c6c02bd10c627406d7e"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-part51.test.ts",
+      "sha256": "106da4d038363e2db851b06295a86a5c644b477c805d206e5d9aa38e70811b09"
+    },
+    {
+      "path": "packages/knowledge/test/bphs-protocol.test.ts",
+      "sha256": "2e840a6cca53eab200ca9a9cc654fc8a05436a0404baa56889f7071591bc8f09"
+    },
+    {
+      "path": "packages/knowledge/test/dsl-gaps.test.ts",
+      "sha256": "4f4286e95a81187ede13b49a89ee9d716e3b2970ac7f4ca8cd0e130125acf6c0"
+    },
+    {
+      "path": "packages/knowledge/test/knowledge.test.ts",
+      "sha256": "f9ce0648338dce919f886e230bab116ea669b6b19c2c102e36c59058a35daa1b"
+    },
+    {
+      "path": "packages/knowledge/test/mahapurusha-grade.test.ts",
+      "sha256": "d5c5be1ddbd1e244c54ac5c2bad36af51c4f295c4def95393ace1ad2614d0392"
+    },
+    {
+      "path": "packages/knowledge/test/no-jargon.test.ts",
+      "sha256": "3b66a7eeeb48008129fe4efac717bb14a89df1f2a35e8debbcfad23f5be76007"
+    },
+    {
+      "path": "packages/knowledge/test/shadbala-inputs.test.ts",
+      "sha256": "10fe38dfcf199636d7984407f92d817cd59223988627775aee9bbca11c8fdfa7"
+    },
+    {
+      "path": "packages/knowledge/test/shadbala-pinda.test.ts",
+      "sha256": "140c107e8eec11338f16700a28ff72d532785f4b4f6c97bbe7713a3d7bc811b8"
+    },
+    {
+      "path": "packages/knowledge/tsconfig.json",
+      "sha256": "6ca96527e54225ef287c5e5874f5fe23810408229a3cc244256fb99a5c80fea7"
+    },
+    {
+      "path": "packages/knowledge/vitest.config.ts",
+      "sha256": "2ce91f667942137a52767faa0ff1bf6060e8b14961dc0222ab0108adf0d36e29"
+    },
+    {
+      "path": "packages/vectors/generate.ts",
+      "sha256": "84a21990dbaa053ae7aea7e73073d5cb941fcc997b2c28a4f5b49ef8f77f27fe"
+    },
+    {
+      "path": "packages/vectors/horizons-positions.json",
+      "sha256": "319c660695f11160e45fc21b007fa3eeef6b721876925cbcc029d3598a802880"
+    },
+    {
+      "path": "packages/vectors/package.json",
+      "sha256": "33697693b726b9c3ffd4af444cd0e99d446e0f742ccfabde253f77b3708c8c22"
+    },
+    {
+      "path": "packages/vectors/README.md",
+      "sha256": "d09a8a451f4dc2c6d29633e233c66a532165e284487ec7794bf7edaaa103f8f7"
+    },
+    {
+      "path": "packages/vectors/reference-ascendants.json",
+      "sha256": "2a2a515552d7af67def53178fd583ddfc9cf2fd244e7971dfbaa70163eff31a9"
+    },
+    {
+      "path": "packages/vectors/vectors.json",
+      "sha256": "30d8b2e3872bf678a0607ac290cf7310415985a1d3fdf2b07546e3fb7d7d1e06"
+    },
+    {
+      "path": "parasarahora.md",
+      "sha256": "3f79edfae83b29bcc7f1cb6c03bcf924a5d6792c4bae1d0a29fa78270c75038f"
+    },
+    {
+      "path": "tsconfig.base.json",
+      "sha256": "2ea29520b75aaceade8770bf2dc61936669ac5b7602b4410cc1998cf0b044d6f"
+    },
+    {
+      "path": "packages/knowledge/src/data/annualdasha.ts",
+      "sha256": "899cb0fa52960c62eb5dea82517e42b66932dadaae1e1da878fc7716f8c6e20b"
+    },
+    {
+      "path": "packages/knowledge/src/data/arudhas.ts",
+      "sha256": "4d339e818ff6b7e134d613496ce884f9499de4c047a9e37312c4c1b74ae96960"
+    },
+    {
+      "path": "packages/knowledge/src/data/ashtakavarga.ts",
+      "sha256": "8698ee2bb2168627fd9d86dd8f8d20436c6520ea747ca6c384e4a9108c730d24"
+    },
+    {
+      "path": "packages/knowledge/src/data/ashtottari.ts",
+      "sha256": "66181c6686f6aec95517b50f27fcafa6fd566a654711b0c50561d619cb36de47"
+    },
+    {
+      "path": "packages/knowledge/src/data/aspects.ts",
+      "sha256": "785ba6a76c470612706cc7e2151b5ce3db4ffc57083093b1da8549a531d4c3f4"
+    },
+    {
+      "path": "packages/knowledge/src/data/atmakaraka-adverse.ts",
+      "sha256": "84c1eec557c159ff68d84b38846b7bfc3d1414889a6662a70288be2ba93df941"
+    },
+    {
+      "path": "packages/knowledge/src/data/avasthas.ts",
+      "sha256": "cfd933e5fa0ef3edd5bc3712620ce0340a83e2c05dac9a2ed30b04ed207700a1"
+    },
+    {
+      "path": "packages/knowledge/src/data/bhava.ts",
+      "sha256": "0d664caeb0ff4c0b62ca2507ffe66041fc82e945b4b3ccb1fe0036f606239b4c"
+    },
+    {
+      "path": "packages/knowledge/src/data/bhavas.ts",
+      "sha256": "eb4eac5c26b93986eae6cfe313a867da1075ce8169e225c59b0ff9c06e0e4eae"
+    },
+    {
+      "path": "packages/knowledge/src/data/dignities.ts",
+      "sha256": "a9b4a27f196bc73a0946cd87ade4f2f2c6df2b3db5fddfd48c610131e67b0174"
+    },
+    {
+      "path": "packages/knowledge/src/data/divisionals.ts",
+      "sha256": "3eb0602048c8a529d19d7415889b88509e608b81d6978523262be2415b781ce0"
+    },
+    {
+      "path": "packages/knowledge/src/data/functional.ts",
+      "sha256": "0d3de525c051846357560bf679cf562156ab39a84abd83bcb96683e3770d0397"
+    },
+    {
+      "path": "packages/knowledge/src/data/grahas.ts",
+      "sha256": "a981e6044d4f2fed795803598e61cf85cb3841cc421181f7f31f0ec64e6ebd7f"
+    },
+    {
+      "path": "packages/knowledge/src/data/kalachakra.ts",
+      "sha256": "e276a2630f7dd5cf5cd36b9ec9c23e81975da0135810fe6dee571fd88c127862"
+    },
+    {
+      "path": "packages/knowledge/src/data/karakas.ts",
+      "sha256": "9ad753665268866e56fb3e0d9a7df1396ca96f5370f2809d5d90f4b13197705b"
+    },
+    {
+      "path": "packages/knowledge/src/data/lagnas.ts",
+      "sha256": "c63b63ea282be8357094be6bd1437e618a4fd03b09411875c82a4a65649f10b2"
+    },
+    {
+      "path": "packages/knowledge/src/data/longevity.ts",
+      "sha256": "4d02000f5671793f7588895cfc7083c02aca6eeae5b770648885521305e18201"
+    },
+    {
+      "path": "packages/knowledge/src/data/mahapurusha-grade.ts",
+      "sha256": "bd3265e878260e1d704984c6e069d9bb7677e656b9f198a862bc3bae12d73cb5"
+    },
+    {
+      "path": "packages/knowledge/src/data/muhurta.ts",
+      "sha256": "22f5bf60bd00a11575b69a3cb1d930c783eb520a0458252160909a7349d0e3fc"
+    },
+    {
+      "path": "packages/knowledge/src/data/naabhasa.ts",
+      "sha256": "619417c0e66ef22ef479473be7d01998ac43b3242bd585fb60284050efe802e8"
+    },
+    {
+      "path": "packages/knowledge/src/data/nakshatras.ts",
+      "sha256": "b38e6261b139f11a48f8fa00535650f5c2d90596b8ebdc1dc5461ed31b1eee21"
+    },
+    {
+      "path": "packages/knowledge/src/data/narayana.ts",
+      "sha256": "a9ca92d29207e67b5fc38e09be4277a00a79c6119328374410493b8a1738ed3a"
+    },
+    {
+      "path": "packages/knowledge/src/data/panchanga.ts",
+      "sha256": "aed0776a0819619a5328391b8b5ccd5f9929fdeb7a42f267efd6e4bc8fc7c9b7"
+    },
+    {
+      "path": "packages/knowledge/src/data/pointers.ts",
+      "sha256": "b0f534863e0ee83b8bc2759622d66ea4b5c8897ec01468d2e91037906c30811b"
+    },
+    {
+      "path": "packages/knowledge/src/data/rajayoga.ts",
+      "sha256": "17590d15f678d693500b0d4013c11a09f3974a3c1f2de629d4df72a82796a1ab"
+    },
+    {
+      "path": "packages/knowledge/src/data/rasidasha.ts",
+      "sha256": "f17df60d7aee0977828668fc3eb28e3651c31fbcf680ab8fc8db93c96744b3a8"
+    },
+    {
+      "path": "packages/knowledge/src/data/rasis.ts",
+      "sha256": "64e86528678509bd22f7ecb4625d998182e88781a07a005cbff85ab570d2bae8"
+    },
+    {
+      "path": "packages/knowledge/src/data/reference.ts",
+      "sha256": "c82d1da31ae9f928adc7aea2ff9297c0f348f81888ed7f015ba926d36535d785"
+    },
+    {
+      "path": "packages/knowledge/src/data/relationships.ts",
+      "sha256": "4a19c80f1686c17cbc906bd307df6b4dcc48fa5ceaffee12e958af4ee1e815f0"
+    },
+    {
+      "path": "packages/knowledge/src/data/remedies.ts",
+      "sha256": "f138a4a27acccc523452b70da3d58a4625ff768937aff41d83e868e71b8d86a1"
+    },
+    {
+      "path": "packages/knowledge/src/data/sahams.ts",
+      "sha256": "249999541d50c3f4908c17cbe9f547770c40b45464948d989e9bae05502265b9"
+    },
+    {
+      "path": "packages/knowledge/src/data/shadbala-inputs.ts",
+      "sha256": "b0a6bec51ff79d34edca683c1d498514de032731bdef929a05dc67fe77068b73"
+    },
+    {
+      "path": "packages/knowledge/src/data/shadbala-pinda.ts",
+      "sha256": "8cb2050dde40cdf454a7b41aba870ad400e605b3a22925c8d20daf8329da5195"
+    },
+    {
+      "path": "packages/knowledge/src/data/sudarsana.ts",
+      "sha256": "ae8644af60490df2d0f7f0a98860cf92f72517da9205ebd76c278889462ac811"
+    },
+    {
+      "path": "packages/knowledge/src/data/tajaka.ts",
+      "sha256": "c82d743f04a6d1951b66d1e44ab001d03a8f9d89e14d7c9b978f62ce8f1ab002"
+    },
+    {
+      "path": "packages/knowledge/src/data/tajakayoga.ts",
+      "sha256": "067d6d013b4d5e9604faec43634c5b0b5de4f3696ec5aeb5c28a158e617cdca8"
+    },
+    {
+      "path": "packages/knowledge/src/data/taras.ts",
+      "sha256": "9b4906d0737cdf937dff0521dcb0c8cc001bb0e74c8d1e7e6d49f72edcffc649"
+    },
+    {
+      "path": "packages/knowledge/src/data/transits.ts",
+      "sha256": "7f3eaf9eece1d298cde627df134f8f578dc13ff3da424ce225d26ccfb68b6cd4"
+    },
+    {
+      "path": "packages/knowledge/src/data/upagrahas.ts",
+      "sha256": "cd4bf4e0ee54da679c7ecd6da8d1e239db34d0cccab0c7ab46341a0dad8003a8"
+    },
+    {
+      "path": "packages/knowledge/src/data/varga.ts",
+      "sha256": "f1d925a408fb439d9202768170497def83ede6c0e0618e6157cb83012dba0673"
+    },
+    {
+      "path": "packages/knowledge/src/data/vimshottari.ts",
+      "sha256": "4ea4bc139ad5e6183dda0ef0003dd58fbdf0c0080d02a68a88139b6089334ff2"
+    },
+    {
+      "path": "packages/knowledge/src/data/yogas.ts",
+      "sha256": "09dd7b47700c743a95219110010061cd328d5ecf9a36c8203547efc3dc70b570"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch03.ts",
+      "sha256": "c324ce5696413fe25b3b9399f1f3fe20cbaeeb49cf9a4c1424e7c921b66fa651"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch04.ts",
+      "sha256": "c755a8c45c5837ec0ba01f5a5794da6829690db637a43d4d8daa723aa32df416"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch05.ts",
+      "sha256": "4a177803785ac87c1810438c51140c435ae9398239695ce1f7fe3fcdede18f89"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch06a.ts",
+      "sha256": "7dcc21ee3462d25d68f2bba7b1b48c3d906724556c6c683a671481e593b4cf86"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch06b.ts",
+      "sha256": "02847839a37ae4192f54beebb385bcf64f2470ab3a5ecd4c11a1cf0185930167"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch07.ts",
+      "sha256": "ab548513b947d2ad5afe7a08d6f09cf23f331ef679bfe66de04a80307bad6d47"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch08-11.ts",
+      "sha256": "be1db3c966c93f33f09b2c9cc3f28295f983c031bd563b7851dda173ba5d9ec1"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch09-10-43-44-71.ts",
+      "sha256": "6052a59ae9e170fb16411c8457469f71691c8608cfc661f9f8630dd5bc50a160"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch12-13.ts",
+      "sha256": "5ba777b44477a8958f20ab13b0b8ca283cdd8a3827267884a92421a3f98551c6"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch14-16.ts",
+      "sha256": "db4549a095958a9b072866bc7cf6f05b427697ce6918fa5018ccb7ee9ad0c60e"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch17-18.ts",
+      "sha256": "2ddf6065a0ee8bb13e088ac6ad5ccf6825445667b7decb17a4e7a3951646c094"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch19-21.ts",
+      "sha256": "96c3e7fecb86574f0549c173457f5c7eb5b26ad5b842b0d206ef9fd0c8dcef10"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch22-23.ts",
+      "sha256": "ebfbc7391a4cc6136818b96dfba93547139d1419130c01c65f62b200be0b9a86"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch24a.ts",
+      "sha256": "7dce8ccfe2bfee1c651aa3eacfefdb86ff2acd060cf34c6ce3ba072488a8e6a4"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch24b.ts",
+      "sha256": "48a1b20e010ab8966aca5a270b54defc54bac3b7b506c32e0f376f34a90b0c4c"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch25.ts",
+      "sha256": "c70edaad826f66f92c45c10291c138dbfd82b11febbe2de1a1b8b34e67f6a9ac"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch26a.ts",
+      "sha256": "7f1f6958fec017df7b2b09373a5a4e4fbcbd3e06a588aaf7691b4085afad7154"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch26b.ts",
+      "sha256": "f3cf9b3779699d3e1b0a23b1235f4a0cb597631b03053e3d4c145b6476a6104e"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch27a.ts",
+      "sha256": "e5cbe96fc3e85f5c8b8aea44aeee12e2eb07246a268d09da012b387c9a02511c"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch27b.ts",
+      "sha256": "58d232b685ff253204e092dc01b4277a0da4008a40e5b259269d5ca7607479f6"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch27c.ts",
+      "sha256": "8e3f36ba849d7ea131bcf5e88a6caadde4b601e38623afcce87d1205c22c3d39"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch28.ts",
+      "sha256": "7f72906cc322ad1c4ee38f34a78c7df1288e6582c6d12bf683b595a15ba54b48"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch29-31.ts",
+      "sha256": "956a4688e8bf006770d38be1ff4eb5677aa056338ee38b855929a10d9bfd27a2"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch32.ts",
+      "sha256": "dfb41154e74cc518bd352387dfa8cc55f6445c23570271d18dbb1a5a3f4ae7b5"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch33.ts",
+      "sha256": "4ac4a5621cbff6f0cac6145f76fdf503eec9b35c598c4ed852b4c6b296e6dbc1"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch34.ts",
+      "sha256": "7158d9333b02e428933812d40a6d54a38edcaa39656b4e26a69437186fbc58ee"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch35.ts",
+      "sha256": "8e1e23ad5abf46545f955458f8e2b3329ee77c2a593b69e4d67c50c76e690625"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch36.ts",
+      "sha256": "3415103ebb231f0094e398d0b79b0dfd9b293c6772a54e1f66bed044223bcf12"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch37-38.ts",
+      "sha256": "c31e5c5a4d1069122feb2cbf521f212017306293299bf11fa05562e74e8f89f4"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch39-40.ts",
+      "sha256": "59fbe5ab265f02dff2a12af11d4b35116e3c0baf1038de585b08a58f1db03c92"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch41.ts",
+      "sha256": "687fb66e20db4edf8af482759c56412ca6180f39d63a57b4132c8e9578b38d79"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch42.ts",
+      "sha256": "5ba8edcb651701dcffd8004a39d28b254a7ae4e06081297d1203ed4e136732a0"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch46a.ts",
+      "sha256": "b9f4ac22245d79fc09c45b4055826529a9c237393f58cfaf4b4e576ad2963f15"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch46b.ts",
+      "sha256": "5524278f001614f1552418313229499bc0c6f7356e9560f57873ba4ae15a842e"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch46c.ts",
+      "sha256": "ce11b27f21e931833eccf32cd0f18771083018cb7462f3b3ba8a5d8ba5974682"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch46d.ts",
+      "sha256": "764bf7fab504a2c0f167ab84162a6334da6dcbdc7950611d6d4c4487d10d42ca"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch47-48.ts",
+      "sha256": "1cd5fbce0d6670aa9ed7311d4780bf20dd691d422323473424e13ef0fee02ff0"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch49-50.ts",
+      "sha256": "ed719d6899dfd4240fe3f3e38e215e8e837ebc7cd3516afffa81a6ca4e161116"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch51.ts",
+      "sha256": "a3eb93b7346e9540414e18f304001ded0191bb9915144c105f8c19f3aeecff56"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch52-56.ts",
+      "sha256": "5e1e6e220c2c70f4851a16307671c281bfdb48a8d742811a9349f5fe769d6489"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch57-60.ts",
+      "sha256": "e005d32145c0057c709ea0ceeb33b2dec8577ca0b7ebc0b55afcb3b622868489"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch61.ts",
+      "sha256": "a7737807321afeb07a966c421c300a8ea2b37db05912956f29e0a702640c3447"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch62-63.ts",
+      "sha256": "cbff325df470899a72ea44b1419b4d66f7902eeb2cffaca90b98ba5746306491"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch64.ts",
+      "sha256": "f3d6b56a83c6cc3fc0453358eab6652514a838347741dbf08c81df71d6d12b0d"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch65.ts",
+      "sha256": "da1dceaffcc11d682cedeb6e05b97d6c4146eb926ce05a700fb8a28e1442e101"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch66a.ts",
+      "sha256": "4fb33b34450a813a055864a316740642d5f43c38f5433caacb56289293c5d67b"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch66b.ts",
+      "sha256": "d33f4684a49f7da308af3dc1fb48aa7820ed7cd5cd04cf80de14c437935cfb49"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch66c.ts",
+      "sha256": "4eda4d75a34a00fdf5a49bf26e7c26c579e6fef29cc586e18cc9fbb192ad54f8"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch67-69.ts",
+      "sha256": "f327ce6e925c7003d17bb06448e4362ca9204840739d3c779c9d74860463f6d3"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch70.ts",
+      "sha256": "9d91a753fe38357794b89e41c587591af2ffd360a54c9c7f7b4905dcdc591367"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch72-74.ts",
+      "sha256": "379e6be74ba4ad5b6906e12d769e5ffc8160c39f8a7f24f187f5f44f638ff1ba"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch75-77.ts",
+      "sha256": "4d2eaa3e54b8152b463dbc45b5a448a05843d057cb7375da30dd3f86c649a02d"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch78-79.ts",
+      "sha256": "6d906d498aea8d5d6718f53512f70bb3f0de3842c7b38bd5a5295ed5bb879aaf"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch80-82.ts",
+      "sha256": "86c51ee69c12ab53923ba2872ebe439d7b870d096739be1653b11b3dcdd0146b"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch83.ts",
+      "sha256": "d8fbb91fd08c7b028f2967bd5aeaa89eee529824e112aeca5f42a3ff9e1d8459"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/ch84-96.ts",
+      "sha256": "405f460c15cfc6b6285b55209f3d8df88fa5000b9d4658743cb38474ae3b4ae7"
+    },
+    {
+      "path": "packages/knowledge/src/data/bphs/compose.ts",
+      "sha256": "2daac8d9195cee1f986271a5239b526f222fcafa124709513e3731c86ca6ad59"
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Lord Ganesha icon
+

@@ -1,0 +1,87 @@
+<table>
+  <thead>
+    <tr>
+        <th>SN</th>
+        <th>MN</th>
+        <th>MRS</th>
+        <th>MCY</th>
+        <th>JUP</th>
+        <th>VEN</th>
+        <th>SAT</th>
+        <th>ASC</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>1</td>
+        <td>1</td>
+        <td> </td>
+        <td>1</td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>2</td>
+        <td>2</td>
+        <td>3</td>
+        <td>6</td>
+        <td>2</td>
+        <td>2</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>6</td>
+        <td>7</td>
+        <td>6</td>
+        <td>11</td>
+        <td>4</td>
+        <td>7</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>11</td>
+        <td>8</td>
+        <td>8</td>
+        <td>9</td>
+        <td>12</td>
+        <td>5</td>
+        <td>8</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>12</td>
+        <td>10</td>
+        <td>9</td>
+        <td>10</td>
+        <td>0</td>
+        <td>8</td>
+        <td>9</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>11</td>
+        <td>10</td>
+        <td>11</td>
+        <td>0</td>
+        <td>9</td>
+        <td>10</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>11</td>
+        <td>12</td>
+        <td>0</td>
+        <td>11</td>
+        <td>11</td>
+        <td>11</td>
+    </tr>
+  </tbody>
+</table>
+

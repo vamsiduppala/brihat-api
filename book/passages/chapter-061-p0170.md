@@ -1,0 +1,29 @@
+<table>
+  <tbody>
+    <tr>
+        <td>Ghatik a</td>
+        <td>34</td>
+        <td>30</td>
+        <td>31</td>
+        <td>15</td>
+        <td>38</td>
+        <td>3</td>
+        <td>36</td>
+        <td>16</td>
+        <td>49</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+        <td>30</td>
+    </tr>
+  </tbody>
+</table>
+

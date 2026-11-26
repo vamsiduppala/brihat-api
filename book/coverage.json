@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "sourceSha256": "3f79edfae83b29bcc7f1cb6c03bcf924a5d6792c4bae1d0a29fa78270c75038f",
+  "sourceBytes": 2748621,
+  "sourceLines": 56239,
+  "chapters": 97,
+  "passages": 2792,
+  "topics": 400,
+  "uncoveredBytes": 0,
+  "uncoveredLines": 0,
+  "duplicateCanonicalPassages": 0,
+  "checks": [
+    "byte-for-byte reconstruction from passages and chapters",
+    "contiguous line and byte ranges",
+    "all 97 chapters",
+    "unique passage IDs",
+    "exact individual passage files",
+    "every passage classified",
+    "every topic contains its full original passages",
+    "bidirectional topic membership",
+    "previous/next context links"
+  ]
+}

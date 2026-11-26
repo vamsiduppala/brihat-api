@@ -1,0 +1,67 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>Venu</th>
+        <th>Su</th>
+        <th>Moo</th>
+        <th>Mar</th>
+        <th>Rah</th>
+        <th>Jupite</th>
+        <th>Satur</th>
+        <th>Mercur</th>
+        <th>Ket</th>
+    </tr>
+    <tr>
+        <th> </th>
+        <th>s</th>
+        <th>n</th>
+        <th>n</th>
+        <th>s</th>
+        <th>u</th>
+        <th>r</th>
+        <th>n</th>
+        <th>y</th>
+        <th>u</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Month</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>10</td>
+        <td>21</td>
+        <td>5</td>
+        <td>24</td>
+        <td>3</td>
+        <td>26</td>
+        <td>3</td>
+        <td>29</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>Ghatik a</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+        <td>30</td>
+        <td>30</td>
+    </tr>
+  </tbody>
+</table>
+

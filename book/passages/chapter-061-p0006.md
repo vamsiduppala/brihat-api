@@ -1,0 +1,57 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>MN</th>
+        <th>MRS</th>
+        <th>RH</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>MCY</th>
+        <th>KT</th>
+        <th>VEN</th>
+        <th>SN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Month</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>15</td>
+        <td>10</td>
+        <td>27</td>
+        <td>24</td>
+        <td>28</td>
+        <td>25</td>
+        <td>10</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Ghatika</td>
+        <td>0</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+        <td>30</td>
+        <td>30</td>
+        <td>0</td>
+        <td>-</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 589</page_number>
+

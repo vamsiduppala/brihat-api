@@ -1,0 +1,28 @@
+<table>
+  <thead>
+    <tr>
+        <th>Days</th>
+        <th>26</th>
+        <th>20</th>
+        <th>29</th>
+        <th>23</th>
+        <th>22</th>
+        <th>3</th>
+        <th>18</th>
+        <th>1</th>
+        <th>22</th>
+    </tr>
+    <tr>
+        <th>Ghatika</th>
+        <th>42</th>
+        <th>24</th>
+        <th>51</th>
+        <th>33</th>
+        <th>3</th>
+        <th>6</th>
+        <th>54</th>
+        <th>30</th>
+        <th>3</th>
+    </tr>
+  </thead>
+</table>

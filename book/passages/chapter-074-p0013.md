@@ -1,0 +1,2 @@
+### SaptaVarga of Bhavas (houses)
+

@@ -1,0 +1,5429 @@
+# अथ दशाध्यायः ॥४६॥
+
+# Chapter 46. Dasha (Periods) of Planets
+
+सर्वज्ञोऽसि महर्षे त्वं कृपया दीनवत्सल ।
+दशाः कतिविधाः सन्ति तन्मे कथय तत्त्वतः ॥१॥
+
+1 Maitreya said - O Venerable Sage! You are omniscient. There is no subject with which you are not conversant. Therefore, now please favour me with guidance about the different kinds of Dasha (Periods) of the various planets.
+
+साधु पृष्टं त्वया विप्र लोकानुग्रहकारिणा ।
+कथयामि तवाग्रेऽहं दशभेदाननेकशः ॥२॥
+दशाबहुविधास्तासु मुख्या विंशोत्तरी मता ।
+कैश्चिदष्टोत्तरी कैश्चित् कथिता षोडशोत्तरी ॥३॥
+द्वादशाब्दोत्तरी विप्र दशा पञ्चोत्तरी तथा ।
+दशा शतसमा तद्वत् चतुरशीतिवत्सरा ॥४॥
+द्विसप्ततिसमा षष्टिसमा षट्त्रिंशद्वत्सरा ।
+नक्षत्राधारिकाश्चैताः कथिताः पूर्वसूरिभिः ॥५॥
+
+2-5. The Sage replied: O Brahmin! Dasha (periods) are of many kinds. Amongst them Vimshottari is the most appropriate for the general populace. But for other Dasha followed in special cases are Astottari (अष्टोत्तरी), Shodsottari (षोडशोत्तरी), Dwadasottari (व्दादशोत्तरी), Panchottari (पंचोत्तरी), Satabdika, (शताब्दिका), Chaturashiti-sama (चतुराशीति-समा), Dwisaptati-sama (द्विसप्तति-समा), Shastihayani (षष्टिहायनी), Shatvimsa-sama (षट्त्रिंश-समा). Our ancients have described these different kinds of Dasha based on Nakshatras (constellations).
+
+अथा कालदशा चक्रदशा प्रोक्ता मुनीश्वरैः ।
+
+<page_number>Page 400</page_number>
+
+कालचक्रदशा चाऽया मान्यासर्वदशासु या ॥६॥
+दशाऽथ चरपर्याया स्थिराख्या च दशा द्विज ।
+केन्द्राद्य च दशा ज्ञेया कारकादिग्रहोद्भवा ॥७॥
+ब्रह्मग्रहाश्रितर्क्षाद्या दशा प्रोक्ता तु केनचित् ।
+माण्डूकी च दशा नाम तथा स्थूलदशा स्मृता ॥८॥
+योगार्धजदशा विप्र दृग्दशा च ततः परम् ।
+त्रिकोणाख्या दशा नाम तथा राशिदशा स्मृता ॥९॥
+पञ्चस्वरदशा विप्र विज्ञेया योगिनीदशा ।
+दशा पैण्डी तथांशी च नैसर्गिकदशा तथा ॥१०॥
+अष्टवर्गदश सन्ध्यादसा पाचकसंज्ञिका ।
+अन्यास्तारादशाद्याश्च न स्वर्गाः सर्वसम्मताः ॥११॥
+
+6-11. O Brahmin! Some sages have made a mention of Kala Dasha and Chakra Dasha; but they have recognised the Kalachakra Dasha as supreme. The other kinds of Dasha propagated by the learned, are Chara Dasha (चर दशा), Sthira Dasha (स्थिर दशा), Kendra Dasha (केन्द्र दशा), Karaka Dasha (कारक दशा), Brahmagraha Dasha (ब्रहम्ग्रह दशा), Mandook Dasha (मण्डूक दशा), Shool Dasha (शूल दशा), Yogardha Dasha (योगार्ध दशा), Drig Dasha (दृग दशा), Trikona Dasha (त्रिकोण दशा), Rashi Dasha (राशि दशा), Panchswara Dasha (पंचस्वरा दशा), Yogini Dasha (योगिनी दशा), Pinda Dasha (पिण्ड दशा), Naisargika Dasha (नैसर्गिक दशा), AshtaVarga Dasha (अष्टवर्ग दशा), Sandhya Dasha(संध्या दशा), Pachaka Dasha, (पाचक दशा), Tara Dasha (तारा दशा) etc. But in our view all these Dasha are not appropriate (for the purpose for which they are meant).
+
+Notes: According to conception of Dasha in the Hindu system of Astrology the planets produce their effects in accordance with their dignities or indignities and benevolence or malevolence in their major periods (Dasha), sub-periods (Antardasa) or sub-sub-periods (Pratyantar Dasha) etc. This matter will be dealt with in detail in later Chapters and the readers will be able to study and understand the importance and significance of Dasha for the purpose of timing the events.
+
+## Vimshottari Dasha
+
+कृत्तिकातः समारभ्य त्रिरावृत्य दशाधिपाः ।
+आचंकु रागुशबुकेशुपूर्वा विहगाः क्रमात् ॥१२॥
+वह्निभाज्जन्मभं यावद् या संख्या नवतष्टिता ।
+शेषाद्दशाधिपो ज्ञेयस्तमारभ्य दशां नयेत् ॥१३॥
+विंशोत्तरशतं पूर्णमायुः पूर्वमुदाहृतम् ।
+
+<page_number>Page 401</page_number>
+
+कलै विंशोत्तरी तस्माद् दशा मुख्या द्विजोत्तम ॥१४॥
+
+12-14. Beginning from Krittika the lords of Dasha (periods) are the Sun, the Moon, Mars, Rahu, Jupiter, Saturn, Mercury, Ketu and Venus in that order, thus if the Nakshatras from Krittika to the Janma Nakshatra (natal constellation) are divided by nine, the remainder will signify the lord of the commencing Dasha. The remaining Dasha will be of the planets in the order given above.
+
+In Kaliyuga the natural life span of a human being is generally taken as 120 years. Therefore, Vimshottari Dasha is considered to be the most appropriate and the best of all Dasha.
+
+दशासमाः क्रमादेषां षड् दशाऽश्वा गजेन्दवः ।
+
+नृपाला नवचन्द्राश्च नवचन्द्रा नगा नखाः ॥१५॥
+
+15. The period, of Dasha of the Sun, the Moon, Mars, Rahu, Jupiter, Saturn, Mercury. Ketu and Venus are 6, 10, 7, 18, 16, 19, 17, 7 and 20 in that order. This will be clear from the table on next Page-
+
+Table of Dasha
+
+<table>
+  <thead>
+    <tr>
+        <th>Constellations</th>
+        <th>Dasha Lord</th>
+        <th>Years</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Krittika, Uttarphalguni, and Urtarasirada</td>
+        <td>Sun</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>Rohini, Hasta and Sravana</td>
+        <td>Moon</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Mrigasira, Chirra and Dhanista</td>
+        <td>Mars</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Aridra, Srvati and Satabhisa</td>
+        <td>Rahu</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td>Punarvasu, Visakha and Poorvabhadra</td>
+        <td>Jupiter</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Pushyaml, Anuradha and Uttarabhadra</td>
+        <td>Saturn</td>
+        <td>19</td>
+    </tr>
+    <tr>
+        <td>Aslesha, Jyeshtha and Revti</td>
+        <td>Mercury</td>
+        <td>17</td>
+    </tr>
+    <tr>
+        <td>Makha, Moola and Ashwini</td>
+        <td>Ketu</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Poorvaphaiguni, Poorvashacia and Bharani</td>
+        <td>Venus</td>
+        <td>20</td>
+    </tr>
+  </tbody>
+</table>
+
+दशामनां भयात्घ्नं भभोगेन हतं फलम् ।
+दशाया भुक्तवर्षाद्य भोग्यं मानाद् विशोधितम् ॥१६॥
+
+16. To find out the remainder of the Dasha operating at the time of birth, first find out the expired portion of the Dasha of the concerned planet. This is done as follows. Multiply the Dasha period of the planet concerned by the period of the stay of the Moon in the Janma Nakshatra that has expired and divide it, by the total period of the stay of the Moon in that Nakshatra. The figure in years, months etc. so arrived at will be the expired period of the Dasha If this figure is deducted from the total period of the Dasha, we will get the balance of Dasha at the time of birth:
+
+Example: Suppose the birth has taken place in Mrigasira Nakshatra. The lord of the Dasha operating at birth will, therefore, be Mars. The expired period (भयात) of Mrigasira is 58/15 (58 Ghatikas and 15 Palas) or 3415 Palas. The total period (भभोग) of Mrigasira is 59/31 (59 Ghatikas and 31 palas) or 3571 palas. 3415 multiplied by 7
+
+Page 402
+
+years (Dasha period of Mars) comes to 24435. This divided by 3571 will give the expired period of Dasha as 6/10/6/22/5 (6 years, 10 months, 6 day, 22 Ghatikas and 5 palas). By deducting from the 7 years, we will get the balance of Dasha at birth as 0/1/23/37/55 (1 month, 23 days, 37 Ghatikas and 55 palas).
+
+**Notes:** The above method is based on Panchanga. Modern researchers in Astrology have devised a much simpler method to calculate the balance of Dasha at birth based on the longitude of the Moon and to know the Janma Nakshatras. For this purpose, it is imperative to give detailed information about Nakshatras (Constellations) first, even at the cost of occupation of valuable space.
+
+As has already been mentioned in Vol. I of this book, there are 27 Nakshatras. One Nakshatra measures 13°-20' of arc and consists of four Padas (quarters) of 3°-20' each. 9 Padas (2¼ Constellations) comprise a rashi (Sign). The rāśhis and Nakshatras are both reckoned from the same point, namely the, zero degree of Aries, the first sign of Zodiac.
+
+Like the signs, the constellations are owned by the various planets. Here even Rahu and Ketu have ownership over certain constellations. The longitudinal span of a Rashi or sign being 30° and of a Nakshatra 13°-20', the Nakshatras are accommodated under the twelve Rāśhis as shown in the following table-
+
+<table>
+  <thead>
+    <tr>
+        <th>Rāśhis</th>
+        <th>Nakshatras</th>
+        <th colspan="3">Span in Degrees and Minutes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>Ashwini (1,2,3,4)</td><td>0°</td><td>To</td><td>13°-20'</td></tr>
+    <tr><td>Bharani (1,2,3,4)</td><td>13°-20'</td><td>To</td><td>26°-40'</td></tr>
+    <tr><td>Krittika (1)</td><td>26°-40'</td><td>To</td><td>30°-00'</td></tr>
+    <tr><td>Krittika (2,3,4)</td><td>0°</td><td>To</td><td>10°-00'</td></tr>
+    <tr><td>Rohini (1,2,3,4)</td><td>10°-00'</td><td>To</td><td>23°-20'</td></tr>
+    <tr><td>Mrigasira (1,2)</td><td>23°-20'</td><td>To</td><td>30°-00'</td></tr>
+    <tr><td>Mrigasira (3,4)</td><td>0°</td><td>To</td><td>6°-40'</td></tr>
+    <tr><td>Aridra (1,2,3,4)</td><td>6°40'</td><td>To</td><td>20°-00'</td></tr>
+    <tr><td>Punarvasu (1,2,3)</td><td>20°-00'</td><td>To</td><td>30°-00'</td></tr>
+    <tr><td>Punarvasu (4)</td><td>0°</td><td>To</td><td>3°-20'</td></tr>
+    <tr><td>Pushyami (1,2,3,4)</td><td>3°-20'</td><td>To</td><td>16°-41'</td></tr>
+    <tr><td>Aslesha (1,2,3,4)</td><td>16°-40'</td><td>To</td><td>30°-00'</td></tr>
+  </tbody>
+</table>
+
+Page 403
+
+<table>
+  <tbody>
+    <tr>
+        <td rowspan="3">5</td>
+        <td rowspan="3">Leo</td>
+        <td>Makha (1,2,3,4)</td>
+        <td>0°</td>
+        <td>13°-20'</td>
+    </tr>
+    <tr>
+        <td>Poorvaphalguni (1,2,3,4)</td>
+        <td>13°-20'</td>
+        <td>26°-40'</td>
+    </tr>
+    <tr>
+        <td>Uttarphalguni (1)</td>
+        <td>26°-40'</td>
+        <td>30°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Uttarphalguni (2,3,4)</td>
+        <td>0°</td>
+        <td>10°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Hasta (1,2,3,4)</td>
+        <td>10°-00'</td>
+        <td>23°-20'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Chittra (1,2)</td>
+        <td>23°-20'</td>
+        <td>30°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Chittra (3,4)</td>
+        <td>0°</td>
+        <td>6°-40'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Swati (1,2,3,4)</td>
+        <td>6°-40'</td>
+        <td>20°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Visakha (1,2,3)</td>
+        <td>20°-00'</td>
+        <td>30°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Visakha (4)</td>
+        <td>0°</td>
+        <td>3°-20'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Anuradha (1,2,3,4)</td>
+        <td>3°-20'</td>
+        <td>16°-40'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Jyestha (1,2,3,4))</td>
+        <td>16°-40'</td>
+        <td>30°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Moola (1,2,3,4)</td>
+        <td>0°</td>
+        <td>13°-20'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Poorvashada (1,2,3,4)</td>
+        <td>13°-20'</td>
+        <td>26°-40'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Uttarashada(l)</td>
+        <td>26°-40'</td>
+        <td>30°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Uttarashada (2,3,4)</td>
+        <td>0°</td>
+        <td>10°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Sravana (1,2,3,4)</td>
+        <td>10°-00'</td>
+        <td>23°-20'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Dhanista (1,2)</td>
+        <td>23°-20'</td>
+        <td>30°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Dhanista (3,4)</td>
+        <td>0°</td>
+        <td>6°-40'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Satabhisha (1,2,3,4)</td>
+        <td>6°-40'</td>
+        <td>20°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Poorvabhadra (1,2,32)</td>
+        <td>20°-00'</td>
+        <td>30°-00'</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Poorvabhadra (4)</td>
+        <td>0°</td>
+        <td>3°-20'</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 404
+
+<table>
+  <thead><tr><th>Uttarabhadra (1,2,3,4)</th><th>3°- 20'</th><th rowspan="2">To</th><th>16°- 40'</th></tr><tr><th>Revti (1,2,3,4)</th><th>16°- 40'</th><th>30°- 00'</th></tr></thead>
+</table>
+
+The figures 1,2,3,4 indicate the Padas (quarters) of a Nakshatra. We will now illustrate how the above information is to be utilised. A person was born on 23rd November, 1930 at 2.15 P.M. We want to know his Janma Nakshatra and the planet presiding over the Dasha at the time of birth. The Longitude of the Moon is 8°-13'-0" (Sagittarius 13°). From the above table, it will be seen the Janma Nakshatra will be Moola 4th Pada. The lord of Moola is Ketu. So, the Dasha of Ketu will be operating at the time of birth. But this is not enough. We have to find out the balance of Ketu Dasha at the time of birth. For this we will have to take assistance from the following table taken from Lahari's Ephemeris.
+
+### Balance of Vimshottari Dasha by Longitude of Moon
+
+<table>
+  <thead>
+    <tr>
+        <th colspan="2">Long. of Moon</th>
+        <th colspan="3">Moon in Aries, Leo, Sagittarius</th>
+        <th colspan="3">Moon in Taurus, Virgo, Cap.</th>
+        <th colspan="3">Moon in Gemini, Libra, Aquarius</th>
+        <th colspan="3">Moon in Cancer, Scorpio, Pisces</th>
+    </tr>
+    <tr>
+        <th>°</th>
+        <th>'</th>
+        <th>Y</th>
+        <th>M</th>
+        <th>D</th>
+        <th>Y</th>
+        <th>M</th>
+        <th>D</th>
+        <th>Y</th>
+        <th>M</th>
+        <th>D</th>
+        <th>Y</th>
+        <th>M</th>
+        <th>D</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>6</td>
+        <td>0</td>
+        <td>4</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>20</td>
+        <td>6</td>
+        <td>9</td>
+        <td>27</td>
+        <td>4</td>
+        <td>4</td>
+        <td>6</td>
+        <td>3</td>
+        <td>3</td>
+        <td>27</td>
+        <td>3</td>
+        <td>7</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>40</td>
+        <td>6</td>
+        <td>7</td>
+        <td>24</td>
+        <td>4</td>
+        <td>2</td>
+        <td>12</td>
+        <td>3</td>
+        <td>1</td>
+        <td>24</td>
+        <td>3</td>
+        <td>2</td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>0</td>
+        <td>6</td>
+        <td>5</td>
+        <td>21</td>
+        <td>4</td>
+        <td>0</td>
+        <td>18</td>
+        <td>2</td>
+        <td>11</td>
+        <td>21</td>
+        <td>2</td>
+        <td>9</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>20</td>
+        <td>6</td>
+        <td>3</td>
+        <td>18</td>
+        <td>3</td>
+        <td>10</td>
+        <td>24</td>
+        <td>2</td>
+        <td>9</td>
+        <td>18</td>
+        <td>2</td>
+        <td>4</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>1</td>
+        <td>40</td>
+        <td>6</td>
+        <td>1</td>
+        <td>15</td>
+        <td>3</td>
+        <td>9</td>
+        <td>0</td>
+        <td>2</td>
+        <td>7</td>
+        <td>15</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>0</td>
+        <td>5</td>
+        <td>11</td>
+        <td>12</td>
+        <td>3</td>
+        <td>7</td>
+        <td>6</td>
+        <td>2</td>
+        <td>5</td>
+        <td>12</td>
+        <td>1</td>
+        <td>7</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>20</td>
+        <td>5</td>
+        <td>9</td>
+        <td>9</td>
+        <td>3</td>
+        <td>5</td>
+        <td>12</td>
+        <td>2</td>
+        <td>3</td>
+        <td>9</td>
+        <td>1</td>
+        <td>2</td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>40</td>
+        <td>5</td>
+        <td>7</td>
+        <td>6</td>
+        <td>3</td>
+        <td>3</td>
+        <td>18</td>
+        <td>2</td>
+        <td>1</td>
+        <td>6</td>
+        <td>0</td>
+        <td>9</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>3</td>
+        <td>3</td>
+        <td>1</td>
+        <td>24</td>
+        <td>1</td>
+        <td>11</td>
+        <td>3</td>
+        <td>0</td>
+        <td>4</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>20</td>
+        <td>5</td>
+        <td>3</td>
+        <td>0</td>
+        <td>3</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+        <td>0</td>
+        <td>19</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>40</td>
+        <td>5</td>
+        <td>0</td>
+        <td>27</td>
+        <td>2</td>
+        <td>10</td>
+        <td>6</td>
+        <td>1</td>
+        <td>6</td>
+        <td>27</td>
+        <td>18</td>
+        <td>6</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>0</td>
+        <td>4</td>
+        <td>10</td>
+        <td>24</td>
+        <td>2</td>
+        <td>8</td>
+        <td>12</td>
+        <td>1</td>
+        <td>4</td>
+        <td>24</td>
+        <td>18</td>
+        <td>0</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>20</td>
+        <td>4</td>
+        <td>8</td>
+        <td>21</td>
+        <td>2</td>
+        <td>6</td>
+        <td>18</td>
+        <td>1</td>
+        <td>2</td>
+        <td>21</td>
+        <td>17</td>
+        <td>6</td>
+        <td>27</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>40</td>
+        <td>4</td>
+        <td>6</td>
+        <td>18</td>
+        <td>2</td>
+        <td>4</td>
+        <td>24</td>
+        <td>1</td>
+        <td>0</td>
+        <td>18</td>
+        <td>17</td>
+        <td>1</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>0</td>
+        <td>4</td>
+        <td>4</td>
+        <td>15</td>
+        <td>2</td>
+        <td>3</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>15</td>
+        <td>16</td>
+        <td>7</td>
+        <td>15</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>20</td>
+        <td>4</td>
+        <td>2</td>
+        <td>12</td>
+        <td>2</td>
+        <td>1</td>
+        <td>6</td>
+        <td>8</td>
+        <td>8</td>
+        <td>12</td>
+        <td>16</td>
+        <td>1</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>40</td>
+        <td>4</td>
+        <td>0</td>
+        <td>9</td>
+        <td>1</td>
+        <td>11</td>
+        <td>12</td>
+        <td>0</td>
+        <td>6</td>
+        <td>9</td>
+        <td>15</td>
+        <td>8</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>10</td>
+        <td>6</td>
+        <td>1</td>
+        <td>9</td>
+        <td>18</td>
+        <td>0</td>
+        <td>4</td>
+        <td>6</td>
+        <td>15</td>
+        <td>2</td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>20</td>
+        <td>3</td>
+        <td>8</td>
+        <td>3</td>
+        <td>1</td>
+        <td>7</td>
+        <td>24</td>
+        <td>0</td>
+        <td>2</td>
+        <td>3</td>
+        <td>14</td>
+        <td>8</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>40</td>
+        <td>3</td>
+        <td>6</td>
+        <td>0</td>
+        <td>1</td>
+        <td>6</td>
+        <td>0</td>
+        <td>18</td>
+        <td>0</td>
+        <td>0</td>
+        <td>14</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>0</td>
+        <td>3</td>
+        <td>3</td>
+        <td>27</td>
+        <td>1</td>
+        <td>4</td>
+        <td>6</td>
+        <td>17</td>
+        <td>6</td>
+        <td>18</td>
+        <td>13</td>
+        <td>9</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>20</td>
+        <td>3</td>
+        <td>1</td>
+        <td>24</td>
+        <td>1</td>
+        <td>2</td>
+        <td>12</td>
+        <td>17</td>
+        <td>1</td>
+        <td>6</td>
+        <td>13</td>
+        <td>3</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>40</td>
+        <td>2</td>
+        <td>11</td>
+        <td>21</td>
+        <td>1</td>
+        <td>0</td>
+        <td>18</td>
+        <td>16</td>
+        <td>7</td>
+        <td>24</td>
+        <td>12</td>
+        <td>9</td>
+        <td>27</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 405</page_number>
+
+<table>
+  <tbody>
+    <tr>
+        <td>0</td>
+        <td>2</td>
+        <td>9</td>
+        <td>18</td>
+        <td>0</td>
+        <td>10</td>
+        <td>24</td>
+        <td>16</td>
+        <td>2</td>
+        <td>12</td>
+        <td>12</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>2</td>
+        <td>7</td>
+        <td>15</td>
+        <td>0</td>
+        <td>9</td>
+        <td>0</td>
+        <td>15</td>
+        <td>9</td>
+        <td>0</td>
+        <td>11</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>2</td>
+        <td>5</td>
+        <td>12</td>
+        <td>0</td>
+        <td>7</td>
+        <td>6</td>
+        <td>15</td>
+        <td>3</td>
+        <td>18</td>
+        <td>11</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>2</td>
+        <td>3</td>
+        <td>9</td>
+        <td>0</td>
+        <td>5</td>
+        <td>12</td>
+        <td>14</td>
+        <td>10</td>
+        <td>6</td>
+        <td>10</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>2</td>
+        <td>1</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>18</td>
+        <td>14</td>
+        <td>4</td>
+        <td>24</td>
+        <td>10</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>1</td>
+        <td>11</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>24</td>
+        <td>13</td>
+        <td>11</td>
+        <td>12</td>
+        <td>9</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+        <td>0</td>
+        <td>10</td>
+        <td>0</td>
+        <td>0</td>
+        <td>13</td>
+        <td>6</td>
+        <td>0</td>
+        <td>9</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>1</td>
+        <td>6</td>
+        <td>27</td>
+        <td>9</td>
+        <td>9</td>
+        <td>0</td>
+        <td>13</td>
+        <td>0</td>
+        <td>18</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>1</td>
+        <td>4</td>
+        <td>24</td>
+        <td>9</td>
+        <td>6</td>
+        <td>0</td>
+        <td>12</td>
+        <td>7</td>
+        <td>6</td>
+        <td>8</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>21</td>
+        <td>9</td>
+        <td>3</td>
+        <td>0</td>
+        <td>12</td>
+        <td>1</td>
+        <td>24</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>1</td>
+        <td>0</td>
+        <td>18</td>
+        <td>9</td>
+        <td>0</td>
+        <td>0</td>
+        <td>11</td>
+        <td>8</td>
+        <td>12</td>
+        <td>7</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>0</td>
+        <td>10</td>
+        <td>15</td>
+        <td>8</td>
+        <td>9</td>
+        <td>0</td>
+        <td>11</td>
+        <td>3</td>
+        <td>0</td>
+        <td>7</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>8</td>
+        <td>12</td>
+        <td>8</td>
+        <td>6</td>
+        <td>0</td>
+        <td>10</td>
+        <td>9</td>
+        <td>18</td>
+        <td>6</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>0</td>
+        <td>6</td>
+        <td>9</td>
+        <td>8</td>
+        <td>3</td>
+        <td>0</td>
+        <td>10</td>
+        <td>4</td>
+        <td>6</td>
+        <td>6</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>0</td>
+        <td>4</td>
+        <td>6</td>
+        <td>8</td>
+        <td>0</td>
+        <td>0</td>
+        <td>9</td>
+        <td>10</td>
+        <td>24</td>
+        <td>5</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>3</td>
+        <td>7</td>
+        <td>9</td>
+        <td>0</td>
+        <td>9</td>
+        <td>5</td>
+        <td>12</td>
+        <td>5</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>20</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+        <td>6</td>
+        <td>0</td>
+        <td>9</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>19</td>
+        <td>6</td>
+        <td>0</td>
+        <td>7</td>
+        <td>3</td>
+        <td>0</td>
+        <td>8</td>
+        <td>6</td>
+        <td>18</td>
+        <td>4</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>19</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+        <td>0</td>
+        <td>0</td>
+        <td>8</td>
+        <td>1</td>
+        <td>6</td>
+        <td>3</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>18</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>9</td>
+        <td>0</td>
+        <td>7</td>
+        <td>7</td>
+        <td>24</td>
+        <td>3</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>18</td>
+        <td>0</td>
+        <td>0</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+        <td>7</td>
+        <td>2</td>
+        <td>12</td>
+        <td>2</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>17</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>3</td>
+        <td>0</td>
+        <td>6</td>
+        <td>9</td>
+        <td>0</td>
+        <td>2</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>17</td>
+        <td>0</td>
+        <td>0</td>
+        <td>6</td>
+        <td>0</td>
+        <td>0</td>
+        <td>6</td>
+        <td>3</td>
+        <td>18</td>
+        <td>1</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>16</td>
+        <td>6</td>
+        <td>0</td>
+        <td>5</td>
+        <td>9</td>
+        <td>0</td>
+        <td>5</td>
+        <td>10</td>
+        <td>6</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>16</td>
+        <td>0</td>
+        <td>0</td>
+        <td>5</td>
+        <td>6</td>
+        <td>0</td>
+        <td>5</td>
+        <td>4</td>
+        <td>24</td>
+        <td>0</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>15</td>
+        <td>6</td>
+        <td>0</td>
+        <td>5</td>
+        <td>3</td>
+        <td>0</td>
+        <td>4</td>
+        <td>11</td>
+        <td>12</td>
+        <td>0</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>15</td>
+        <td>0</td>
+        <td>0</td>
+        <td>5</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+        <td>6</td>
+        <td>0</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>14</td>
+        <td>6</td>
+        <td>0</td>
+        <td>4</td>
+        <td>9</td>
+        <td>0</td>
+        <td>4</td>
+        <td>0</td>
+        <td>18</td>
+        <td>16</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>14</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>7</td>
+        <td>6</td>
+        <td>16</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>13</td>
+        <td>6</td>
+        <td>0</td>
+        <td>4</td>
+        <td>3</td>
+        <td>0</td>
+        <td>3</td>
+        <td>1</td>
+        <td>24</td>
+        <td>15</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>13</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>8</td>
+        <td>12</td>
+        <td>15</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>12</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>9</td>
+        <td>0</td>
+        <td>2</td>
+        <td>3</td>
+        <td>0</td>
+        <td>14</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>40</td>
+        <td>12</td>
+        <td>0</td>
+        <td>0</td>
+        <td>3</td>
+        <td>6</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+        <td>18</td>
+        <td>14</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>11</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>4</td>
+        <td>6</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Balance of Vimshottari Dasha – cont
+Long. Alt, on t"n Metia, Mnon Sn Vra. Moon ffl Mitbuna, Moon in Karka\
+Moon Bi rp.ba, DhanuB K11nyi, Makan Tu.la, Kumbba Vrlka, Mina
+d y "" d !"; " II m 6
+MERO. f, '0 II
+19 VENOS 1) 6 0 MOON 0 1 RAeu I
+19 20 11 0 0 3 0 0 0 10 2, 13 7 6
+
+Page 406
+
+19. 40 10 e 0
+
+<table>
+  <thead>
+    <tr>
+        <th>2</th>
+        <th>9</th>
+        <th>0</th>
+        <th>0</th>
+        <th>5</th>
+        <th>12</th>
+        <th>13</th>
+        <th>2</th>
+        <th colspan="7">s</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>20</td>
+        <td>0</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td colspan="6"></td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>u</td>
+        <td>0</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td colspan="6"></td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>6</td>
+        <td>u</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td colspan="6"></td>
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>16</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td colspan="6"></td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>0</td>
+        <td>12</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td colspan="6"></td>
+    </tr>
+    <tr>
+        <td>ij</td>
+        <td>0</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td colspan="6"></td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>'0</td>
+        <td>g</td>
+        <td>6</td>
+        <td>0</td>
+        <td>2</td>
+        <td>3</td>
+        <td>0</td>
+        <td>lo</td>
+        <td>7</td>
+        <td>6</td>
+        <td>12</td>
+        <td>3</td>
+        <td>27</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>40</td>
+        <td>g</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>15</td>
+        <td>2</td>
+        <td>12</td>
+        <td>i1</td>
+        <td>10</td>
+        <td>24</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td>0</td>
+        <td>B</td>
+        <td>6</td>
+        <td>0</td>
+        <td>I</td>
+        <td>g</td>
+        <td>0</td>
+        <td>H</td>
+        <td>9</td>
+        <td>18</td>
+        <td>II</td>
+        <td>5</td>
+        <td>21</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td>o</td>
+        <td>B</td>
+        <td>0</td>
+        <td>0</td>
+        <td>l</td>
+        <td>6</td>
+        <td>0</td>
+        <td>14</td>
+        <td>t</td>
+        <td>24</td>
+        <td>II</td>
+        <td>0</td>
+        <td>18</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td>',Q</td>
+        <td>7</td>
+        <td>6</td>
+        <td>0</td>
+        <td>l</td>
+        <td>3</td>
+        <td>0</td>
+        <td>H</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+        <td>7</td>
+        <td>15</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>22</td>
+        <td>0</td>
+        <td>7</td>
+        <td>0</td>
+        <td>0</td>
+        <td>l</td>
+        <td>0</td>
+        <td>0</td>
+        <td>13</td>
+        <td>7</td>
+        <td>6</td>
+        <td>10</td>
+        <td>2</td>
+        <td>12</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>22:?0</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+        <td>0</td>
+        <td>g</td>
+        <td>0</td>
+        <td>13</td>
+        <td>2</td>
+        <td>12</td>
+        <td>II</td>
+        <td>g</td>
+        <td>9</td>
+        <td colspan="2"></td>
+    </tr>
+    <tr>
+        <td>,2.!</td>
+        <td>40</td>
+        <td>6</td>
+        <td>u</td>
+        <td>0</td>
+        <td>0</td>
+        <td>6</td>
+        <td>0</td>
+        <td>12</td>
+        <td>Y</td>
+        <td>18</td>
+        <td>g</td>
+        <td>4</td>
+        <td>6</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>-2:-l-=O--</td>
+        <td>e-</td>
+        <td>55-"a</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>o:-i</td>
+        <td>0</td>
+        <td>-</td>
+        <td>It</td>
+        <td>4</td>
+        <td>24</td>
+        <td>8</td>
+        <td>11</td>
+        <td>3</td>
+        <td colspan="5"></td>
+    </tr>
+    <tr>
+        <td>2:</td>
+        <td>20</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td colspan="6"></td>
+    </tr>
+    <tr>
+        <td>0</td>
+        <td>M1:1ra</td>
+        <td>J</td>
+        <td>0</td>
+        <td>u</td>
+        <td>lil</td>
+        <td>u</td>
+        <td>u</td>
+        <td>b</td>
+        <td>u</td>
+        <td></td>
+        <td colspan="4"></td>
+    </tr>
+    <tr>
+        <td>2j</td>
+        <td>40</td>
+        <td>4</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>g</td>
+        <td>27</td>
+        <td>11</td>
+        <td>7</td>
+        <td>6</td>
+        <td>s</td>
+        <td>O</td>
+        <td>27</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>'.!4</td>
+        <td>0</td>
+        <td>4</td>
+        <td>0</td>
+        <td>0</td>
+        <td>6</td>
+        <td>7</td>
+        <td>21</td>
+        <td>11</td>
+        <td>2</td>
+        <td>12</td>
+        <td>7</td>
+        <td>7</td>
+        <td>2'</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td>20</td>
+        <td>3</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>5</td>
+        <td>21</td>
+        <td>10</td>
+        <td>9</td>
+        <td>18</td>
+        <td>7</td>
+        <td>2</td>
+        <td>21</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>24</td>
+        <td>40</td>
+        <td>3</td>
+        <td>0</td>
+        <td>0</td>
+        <td>6</td>
+        <td>3</td>
+        <td>18</td>
+        <td>10</td>
+        <td>4</td>
+        <td>24</td>
+        <td>fj</td>
+        <td>9</td>
+        <td>18</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>25</td>
+        <td>0</td>
+        <td>2</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>liii</td>
+        <td>10</td>
+        <td>0</td>
+        <td>0</td>
+        <td>6</td>
+        <td>4</td>
+        <td>15</td>
+        <td colspan="2"></td>
+    </tr>
+    <tr>
+        <td>25</td>
+        <td>20</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>5</td>
+        <td>11</td>
+        <td>12</td>
+        <td>9</td>
+        <td>7</td>
+        <td>6</td>
+        <td>5</td>
+        <td>11</td>
+        <td>12</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>25</td>
+        <td>40</td>
+        <td>1</td>
+        <td>6</td>
+        <td>0</td>
+        <td>5</td>
+        <td>g</td>
+        <td>9</td>
+        <td>II</td>
+        <td>2</td>
+        <td>U</td>
+        <td>5</td>
+        <td>0</td>
+        <td>g</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="15">s</td>
+    </tr>
+    <tr>
+        <td>2G</td>
+        <td>0</td>
+        <td>I</td>
+        <td>0</td>
+        <td>0</td>
+        <td>5</td>
+        <td>7</td>
+        <td>6</td>
+        <td>8</td>
+        <td>9</td>
+        <td>18</td>
+        <td>5</td>
+        <td>I</td>
+        <td>8</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>2i;</td>
+        <td>20</td>
+        <td>0</td>
+        <td>6</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>3</td>
+        <td>8</td>
+        <td>4</td>
+        <td>24</td>
+        <td>4</td>
+        <td>B</td>
+        <td colspan="2"></td>
+    </tr>
+    <tr>
+        <td>2ti</td>
+        <td>4.0</td>
+        <td>So</td>
+        <td>o</td>
+        <td>8</td>
+        <td>0</td>
+        <td>0:;</td>
+        <td>j</td>
+        <td>0</td>
+        <td>0</td>
+        <td>u</td>
+        <td>0</td>
+        <td>4</td>
+        <td>Ju</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>'</td>
+        <td>27</td>
+        <td>0</td>
+        <td>5</td>
+        <td>10</td>
+        <td>6</td>
+        <td>5</td>
+        <td>0</td>
+        <td>27</td>
+        <td>7</td>
+        <td>7</td>
+        <td>6</td>
+        <td>3</td>
+        <td>II</td>
+        <td>27</td>
+    </tr>
+    <tr>
+        <td>27</td>
+        <td>20</td>
+        <td>5</td>
+        <td>8</td>
+        <td>12</td>
+        <td>-1</td>
+        <td>10</td>
+        <td>24</td>
+        <td>7</td>
+        <td>2</td>
+        <td>12</td>
+        <td>3</td>
+        <td>':u.</td>
+        <td colspan="2"></td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td>40</td>
+        <td>5</td>
+        <td>6</td>
+        <td>IB</td>
+        <td>'</td>
+        <td>8</td>
+        <td>21</td>
+        <td>6</td>
+        <td>9</td>
+        <td>18</td>
+        <td>2</td>
+        <td>11</td>
+        <td>21</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>28</td>
+        <td>20</td>
+        <td>5</td>
+        <td>3</td>
+        <td>0</td>
+        <td>4</td>
+        <td>4</td>
+        <td>I."i</td>
+        <td>6</td>
+        <td>0</td>
+        <td>0</td>
+        <td>a</td>
+        <td>l</td>
+        <td>15</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>28</td>
+        <td>40</td>
+        <td>5</td>
+        <td>I</td>
+        <td>6</td>
+        <td>4</td>
+        <td>2</td>
+        <td>12</td>
+        <td>5</td>
+        <td>7</td>
+        <td>6</td>
+        <td>I</td>
+        <td>B</td>
+        <td>12</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>2\1</td>
+        <td>0</td>
+        <td>4</td>
+        <td>11</td>
+        <td>12</td>
+        <td>4</td>
+        <td>0</td>
+        <td>9</td>
+        <td>5</td>
+        <td>2</td>
+        <td>12</td>
+        <td>I</td>
+        <td>3</td>
+        <td>9</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>29</td>
+        <td>20</td>
+        <td>9</td>
+        <td>18</td>
+        <td>3</td>
+        <td>10</td>
+        <td>6</td>
+        <td>9</td>
+        <td>18</td>
+        <td>0</td>
+        <td>10</td>
+        <td>6</td>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <td>29</td>
+        <td>40</td>
+        <td>4</td>
+        <td>7</td>
+        <td>24</td>
+        <td>3</td>
+        <td>8</td>
+        <td>3</td>
+        <td>4</td>
+        <td>24</td>
+        <td>0</td>
+        <td>5</td>
+        <td>3</td>
+        <td colspan="2"></td>
+    </tr>
+    <tr>
+        <td>30</td>
+        <td>0</td>
+        <td>4</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>6</td>
+        <td>0</td>
+        <td>4</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td></td>
+    </tr>
+  </tbody>
+</table>
+
+# PROPORTIONAL PARTS FOR DASHA OF PLANETS
+
+(To be subtracted from the balance of Dasha for increase by minutes of the longitude of moon)
+
+Page 407
+<page_number>407</page_number>
+
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th colspan="2">Ketu (7 Y)</th>
+        <th colspan="2">Venus (20 Y)</th>
+        <th colspan="2">Sun (6 Y)</th>
+        <th colspan="2">Moon (10 Y)</th>
+        <th colspan="2">Mars (7 Y)</th>
+        <th colspan="2">Rahu (18 Y)</th>
+        <th colspan="2">Jupiter (16 Y)</th>
+        <th colspan="2">Saturn (19 Y)</th>
+        <th colspan="2">Merc. (17 Y)</th>
+    </tr>
+    <tr>
+        <th> </th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+        <th>m</th>
+        <th>d</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>1</td>
+        <td>0</td>
+        <td>3</td>
+        <td>0</td>
+        <td>9</td>
+        <td>0</td>
+        <td>3</td>
+        <td>0</td>
+        <td>5</td>
+        <td>0</td>
+        <td>3</td>
+        <td>0</td>
+        <td>8</td>
+        <td>0</td>
+        <td>7</td>
+        <td>0</td>
+        <td>9</td>
+        <td>0</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>0</td>
+        <td>6</td>
+        <td>0</td>
+        <td>18</td>
+        <td>0</td>
+        <td>5</td>
+        <td>0</td>
+        <td>9</td>
+        <td>0</td>
+        <td>6</td>
+        <td>0</td>
+        <td>16</td>
+        <td>0</td>
+        <td>14</td>
+        <td>0</td>
+        <td>17</td>
+        <td>0</td>
+        <td>15</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>0</td>
+        <td>9</td>
+        <td>0</td>
+        <td>27</td>
+        <td>0</td>
+        <td>8</td>
+        <td>0</td>
+        <td>14</td>
+        <td>0</td>
+        <td>9</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+        <td>22</td>
+        <td>0</td>
+        <td>26</td>
+        <td>0</td>
+        <td>23</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>0</td>
+        <td>13</td>
+        <td>1</td>
+        <td>6</td>
+        <td>0</td>
+        <td>11</td>
+        <td>0</td>
+        <td>18</td>
+        <td>0</td>
+        <td>13</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>29</td>
+        <td>1</td>
+        <td>4</td>
+        <td>1</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>5</td>
+        <td>0</td>
+        <td>16</td>
+        <td>1</td>
+        <td>15</td>
+        <td>0</td>
+        <td>14</td>
+        <td>0</td>
+        <td>23</td>
+        <td>0</td>
+        <td>16</td>
+        <td>1</td>
+        <td>11</td>
+        <td>1</td>
+        <td>6</td>
+        <td>1</td>
+        <td>13</td>
+        <td>1</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td>6</td>
+        <td>0</td>
+        <td>19</td>
+        <td>1</td>
+        <td>24</td>
+        <td>0</td>
+        <td>16</td>
+        <td>0</td>
+        <td>27</td>
+        <td>0</td>
+        <td>19</td>
+        <td>1</td>
+        <td>19</td>
+        <td>1</td>
+        <td>13</td>
+        <td>1</td>
+        <td>21</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>0</td>
+        <td>22</td>
+        <td>2</td>
+        <td>3</td>
+        <td>0</td>
+        <td>19</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>22</td>
+        <td>1</td>
+        <td>27</td>
+        <td>1</td>
+        <td>20</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>24</td>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>0</td>
+        <td>25</td>
+        <td>2</td>
+        <td>12</td>
+        <td>0</td>
+        <td>22</td>
+        <td>1</td>
+        <td>6</td>
+        <td>0</td>
+        <td>25</td>
+        <td>2</td>
+        <td>5</td>
+        <td>1</td>
+        <td>28</td>
+        <td>2</td>
+        <td>8</td>
+        <td>2</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>9</td>
+        <td>0</td>
+        <td>28</td>
+        <td>2</td>
+        <td>21</td>
+        <td>0</td>
+        <td>14</td>
+        <td>1</td>
+        <td>11</td>
+        <td>0</td>
+        <td>28</td>
+        <td>2</td>
+        <td>13</td>
+        <td>2</td>
+        <td>5</td>
+        <td>2</td>
+        <td>17</td>
+        <td>2</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>10</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>0</td>
+        <td>27</td>
+        <td>1</td>
+        <td>15</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>21</td>
+        <td>2</td>
+        <td>12</td>
+        <td>2</td>
+        <td>26</td>
+        <td>2</td>
+        <td>17</td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td>1</td>
+        <td>17</td>
+        <td>4</td>
+        <td>15</td>
+        <td>1</td>
+        <td>11</td>
+        <td>2</td>
+        <td>8</td>
+        <td>1</td>
+        <td>17</td>
+        <td>4</td>
+        <td>2</td>
+        <td>3</td>
+        <td>18</td>
+        <td>4</td>
+        <td>8</td>
+        <td>3</td>
+        <td>25</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>2</td>
+        <td>3</td>
+        <td>6</td>
+        <td>0</td>
+        <td>1</td>
+        <td>24</td>
+        <td>3</td>
+        <td>0</td>
+        <td>2</td>
+        <td>3</td>
+        <td>5</td>
+        <td>12</td>
+        <td>4</td>
+        <td>24</td>
+        <td>5</td>
+        <td>21</td>
+        <td>5</td>
+        <td>3</td>
+    </tr>
+  </tbody>
+</table>
+
+* **Mesha** - Aries
+* **Tula** - Libra
+* **Vrisha** - Taurus
+* **Vrischik** - Scorpio
+* **Mithun** - Gemini
+* **Dhanus** - Sagittarius
+* **Karkata** - Cancer
+* **Makara** - Capricorn
+* **Simha** - Leo
+* **Kumbha-** - Aquarius
+* **Kanya** - Virgo
+* **Mina** - Pisces
+
+We see from the above table 13° of Sagittarius the balance of Ketu Dasha is 2 months and 3 days at the time of birth of the native. All lengthy arithmetical calculations can be avoided by taking assistance from these tables.
+
+As has been described in sufficient detail, in the Vimshottari Dasha system, the various planets have been allotted specific number of years the total of which comes to 120 years which has been considered in Kaliyuga as the normal natural period of life by our sages. In other Dasha systems also various periods have been allotted to the different planets. From a scientific point of view, we cannot say with any sort of definiteness, upon what basis such allotment of periods has been made; but in actual practice the Dasha system, particularly the Vimshottari, system yields satisfactory results.
+
+**Astottari Dasha**
+
+Page 408
+
+लग्नेशात् केन्द्रकोणस्थे राहौ लग्नं विना स्थिते ।
+अष्टोत्तरी दशा विप्र विज्ञेया रौद्रभादितः ॥१७॥
+चतुष्कं त्रितयं तस्मात् चतुष्कं त्रितयं पुनः ।
+एवं स्वजन्मभं यावद् विगणय्य यथाक्रमम् ॥१८॥
+सूर्यश्चन्द्रः कुजः सौम्यः शनिर्जीवस्तमो भृगुः ।
+एते दशाधिपा विप्र ज्ञेयाः केतुं विना ग्रहाः ॥१९॥
+रसाः पञ्चेन्दवो नागाः सप्तचन्द्राश्च खेन्दवः ।
+गोऽब्जाः सूर्याः कुनेत्राश्च रव्यादीनां दशासमाः ॥२०॥
+
+17-20. The Sage said-O Brahmin, the learneds have recommended the adoption of Astottari Dasha, when Rahu not being in Lagna, in any other Kendra (quadrant) or Trikona (trine) to the lord of the Ascendant (Lagna). From 4 Nakshatras from Aridra commences the Dasha of the Sun, from 3 Nakshatras after that begins the Dasha of the Moon; 4 Nakshatras after that will bring the Dasha of Mars; 3 Nakshatras after that the lord of Dasha will be Mercury; 4 Nakshatras therefrom will have Saturn as the Dasha Lord; 3 Nakshatras thereafter the Dasha Lord will be Jupiter; Rahu will be the lord of Dasha 4 Nakshatras after that and then Sukra will take over the lordship of the Dasha 3 Nakshatras from the last one mentioned above. The lord of the Dasha at birth will be determined by counting in this order up to the Janma Nakshatra.
+
+The duration of Astottari Dasha for the Sun, the Moon, Mars, Mercury, Saturn, Jupiter, Rahu and Venus are 6, 15, 8, 17, 10, 19, 12 and 21, in that order. Thus, in this Dasha system only 8 planets play the role of Dasha lords, Ketu having beet, denied this privilege.
+
+दशाब्दांघ्रिश्च पापानां शुभानां त्र्यंश एव हि ।
+एकैकभे दशामानं विज्ञेयं द्विजसत्तम ॥२१॥
+ततस्तद्यातभोगाध्यां भुक्तं भोग्यं च साधयेत् ।
+विंशोत्तरीवदेवात्र ततस्तत्फलमादिशेत् ॥२२॥
+
+21-22. The Dasha of the various planets have been specified above. In the case of malefic planets, the Dasha span or one Nakshatra is 1/4<sup>th</sup> of the Dasha of the planet. It is 1/3<sup>rd</sup> in the case of benefices. Thus, the expired portion of the Dasha is calculated according the method followed for Vimshottari Dasha by multiplying the Bhayat (भयात - expired period of the stay of the Moon in the Janma Nakshatra) by the Dasha portion of the Janma Nakshatra and dividing it by Bhabhog (the total period of the stay of the Moon in the Janma Nakshatra). The balance of Dasha at birth can also be ascertained then.
+
+Special Note: If uttarashada be the Janma Nakshatra the duration of its first three Padas is taken as Bhabhog, and the Dasha calculations should be done accordingly the Dasha calculations for Abhijit Nakshatra are done by taking the 4<sup>th</sup>
+
+<page_number>Page 409</page_number>
+
+Pada of uttarashada plus the 15th part of the beginning of Sravan. For Sravan the Bhabhog would be the total of its duration in Ghatikas minus the aforesaid 1/15th part.
+
+## Astottari Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Dasha Lord</th>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Mercury</th>
+        <th>Saturn</th>
+        <th>Jupiter</th>
+        <th>Rahu</th>
+        <th>Ketu</th>
+    </tr>
+    <tr>
+        <th>Dasha Terms in Years</th>
+        <th>6</th>
+        <th>15</th>
+        <th>8</th>
+        <th>17</th>
+        <th>10</th>
+        <th>19</th>
+        <th>12</th>
+        <th>21</th>
+    </tr>
+    <tr>
+        <th>In Months</th>
+        <th>72</th>
+        <th>180</th>
+        <th>96</th>
+        <th>204</th>
+        <th>120</th>
+        <th>228</th>
+        <th>144</th>
+        <th>252</th>
+    </tr>
+    <tr>
+        <th>Nakshatras</th>
+        <th>Aridra</th>
+        <th>Makha</th>
+        <th>Hasta</th>
+        <th>Anuradha</th>
+        <th>Poorvashada</th>
+        <th>Dhanishta</th>
+        <th>Uttarabhadra</th>
+        <th>Krittika</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td>Punarvasu</td>
+        <td>Poorva Phalguni</td>
+        <td>Chittra</td>
+        <td>Jyestha</td>
+        <td>Uttarashada</td>
+        <td>Satabhisha</td>
+        <td>Revti</td>
+        <td>Rohini</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Pushyami</td>
+        <td>Uttara Phalguni</td>
+        <td>Swati</td>
+        <td>Moola</td>
+        <td>Abhijit</td>
+        <td>Poorvabhadra</td>
+        <td>Ashwini</td>
+        <td>Mrigasira</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Aslesha</td>
+        <td> </td>
+        <td>Visakha</td>
+        <td> </td>
+        <td>Sravan</td>
+        <td> </td>
+        <td>Bharini</td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+Example: The Bhabhog of uttarashada is 64/16 (64 Ghatikas 16 palas) and the Bhayat is 24/20 (24 Ghatikas and 20 palas). This indicates that the birth was in the 2nd Pada of uttarashada. Therefore, by deducting 16/4 i.e. 1/4 of the Bhabhog of uttarashada we get the actual Bhabhog as 48/12 and the Bhayat as 24/20. Uttarashada is the second Nakshatra of Saturn. Its Dasha span is 30 months as 10 years or 120 months are the total Dasha span of Sturn. By multiplying these 30 months by 24/20, that is 1460 palas, we get 43800. Dividing it by 48/12 (after converting it into palas), we get the expired period of the Dasha as 15 months, 21 days and 24 Ghatikas. The balance of Dasha at birth will then be arrived at by deducting the above period from 30 months. This will be 14 months, 25 days, 38 Ghatikas and 36 palas. To this be added the periods of Abhijit and Sravan viz. 30+30=60 months. The total will then be 74 months, 25 days, 38 Ghatikas and 36 palas, that is, 6 years, 2 months, 25 days, 38 Ghatikas and 36 palas. Thus, would be the total balance of the Dasha of Saturn at the time of birth.
+
+कृष्णपक्षे दिवा जन्म शुक्लपक्षे तथा निशि ।
+तदा ह्यष्टोत्तरी चिन्त्या फलार्थञ्च विशेषतः ॥२३॥
+
+Page 410
+
+23. It will be advisable to adopt the Astottari Dasha if the birth be in the day in Krishna Paksha (Dark half of the month) or at night in Shukla Paksha (Bright half of the month).
+
+Note 1: The full Bhabhog has to be taken into account barring the three Nakshatras uttarashada, Abhijit and Sravan. Abhijit Nakshatra is taken in to consideration only in the Astottari and Shastihayani Dasha.
+
+Note 2: If Mrigasira be the Janma Nakshatra (Natal Star), its lord will be Venus, a benefice. The Dasha of Venus is of 21 years. One third viz., 7 years will be the Dasha span of Mrigasira in the Dasha of Venus two Nakshatras Krittika and Rohini have already passed their Dasha. Therefore, by following the method explained earlier we should add the expired period of Mrigasira to 14 years—the expired period of Krittika and Rohini. This will give the total expired period of Venus Dasha,
+
+Deducting it from 21 years, we will get the balance of Venus Dasha at birth.
+
+**Shodsottari Dasha**
+
+चन्द्रहोरागते कृष्णे सूर्यहोरागते सिते ।
+लग्ने नृणां फलज्ञप्त्यै विचिन्त्या षोडशोत्तरी ॥२४॥
+पुष्यभाज्जन्मभं यावद् या संख्या गजतष्टिता ।
+रविर्भौमो गुरुर्मन्दः केतुश्चन्द्रो बुधो भृगुः ॥२५॥
+इति क्रमाद् दशाधीशाः ज्ञेया राहुं विना ग्रहाः ।
+रुद्राद्येकोत्तराः संख्या धृत्यन्तं वत्सराः क्रमात् ॥२६॥
+
+24-26. The Dasha may be adopted when the Ascendant (Lagna) is in the Hora of the Moon with birth in the Krishna Paksha (Dark half of the month) or when the Ascendant is in the of the Sun, with birth in the Shukla Paksha (Bright half of the month).
+
+Count the number of Nakshatras from Pushyami to the Janma Nakshatra. Divide this number by 8. The remainder will indicate the Dasha of the Sun, Mars, Jupiter, Saturn, Ketu, Moon, Mercury and Venus (Rahu has no Dasha in this system). The Dasha of the above planets are of 11, 12, 13, 14, 15, 16, 17 and 18 years in the aforesaid order.
+
+Example: The birth is in Shukla Paksha and the Ascendant is in the Hora of the Sun. For this native the Shodsottari Dasha will be useful. If the Janma Nakshatra be Rohini with Bhayat as 10/15 and Bhabhog as 65/20, the lord of the Dasha at birth will be Venus. Multiply 18 years the Dasha of Venus by Bhayat viz. 615 Palas. This will come to 11070. Divide this by Bhabhog viz. 3920. This calculation will give us the expired period, as 2 years, 9 months, 26 days, 19 Ghatikas and 29 Palas. Deducting this from 18 years, the balance of Venus Dasha at birth will come to 15 years, 2 months, 3 Days, 20 Ghatikas and 31 palas.
+
+**Shodsottari Dasha Table**
+
+<table>
+  <tbody>
+    <tr>
+        <td>Sun</td>
+        <td>Mars</td>
+        <td>Jupiter</td>
+        <td>Saturn</td>
+        <td>Ketu</td>
+        <td>Moon</td>
+        <td>Mercury</td>
+        <td>Venus</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 411
+
+<table>
+  <tbody>
+    <tr>
+        <td>Pushyami</td>
+        <td>Aslesha</td>
+        <td>Makha</td>
+        <td>P. Phalguni</td>
+        <td>U. Phalguni</td>
+        <td>Basta</td>
+        <td>Chittra</td>
+        <td>Swati</td>
+    </tr>
+    <tr>
+        <td>Visakha</td>
+        <td>Anuradha</td>
+        <td>Jyestha</td>
+        <td>Moola</td>
+        <td>P. Ashada</td>
+        <td>U. Ashada</td>
+        <td>Sravan</td>
+        <td>Dhanishta</td>
+    </tr>
+    <tr>
+        <td>Satabhisha</td>
+        <td>Poorva-bhadra</td>
+        <td>Uttara-bhadra</td>
+        <td>Revti</td>
+        <td>Aswini</td>
+        <td>Bharini</td>
+        <td>Krittika</td>
+        <td>Rohini</td>
+    </tr>
+    <tr>
+        <td>Mrigasira</td>
+        <td>Aridra</td>
+        <td>Punarvasu</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+11 years 12 years 13 years 14 years 15 years 16 years 18 Years 18 years
+
+## Dwadashottari Dasha
+
+शुक्रांशके प्रजातस्य विचिन्त्या द्वादशोत्तरी ।
+जन्मभात् पौष्णभं यावत् संख्या हि वसुतष्टिता ॥२७॥
+सूर्यो गुरुः शिखी ज्ञोऽगुः कुजो मन्दो निशाकरः ।
+विना शुक्रं दशाधीशा द्विचयात् सप्ततः समाः ॥२८॥
+
+27-28. This Dasha system will be appropriate for one whose Ascendant is in the Navamsha of Venus. Count from Janma Nakshatra to Revti. Divide this number by 8. The remainder will indicate the Dasha of the Planet concerned. The Dasha order is the Sun, Jupiter, Ketu, Mercury, Rahu, Mars, Saturn, Moon. Venus does not find a place in this Dasha system). The Dasha will be of 7, 9, 11, 13, 15, 17, 19 and 21 years of the planets in the order mentioned above. Note: The same method as has been given earlier for Vimshottari and other Dasha systems should be adopted for finding the balance of Dasha at birth by taking into account the Bhayat and Bhabhog of the Janma Nakshatra.
+
+## Panchottari Dasha
+
+अर्कांश कर्कलग्ने पञ्चोत्तरी मता ।
+मित्रर्क्षाज्जन्मभं यावत् संख्या सप्तविभाजिता ॥२९॥
+एकादिशेषे विज्ञयाः क्रमात्सप्तदशाधिपाः ।
+रविज्ञोऽर्कसुतो भौमः शुक्रश्चन्द्रो बृहस्पतिः ॥३०॥
+एकोत्तराच्च विज्ञेया द्वादशाद्याः क्रमात्समाः ।
+धृत्यन्ताः सप्तखेटानां राहुकेतू विना द्विज ॥३१॥
+
+29-31. This Dasha is considered suitable for those whose Ascendant is Cancer and also in the Cancer Dwadashamsa.
+
+Count from Anuradha up to the Janma Nakshatra and divide the number by 7. The remainder will indicate the Dasha. The order of the Dasha lords is the Sun,
+
+Page 412
+
+Mercury, Saturn, Mars, Venus, Moon and Jupiter (Rahu and Ketu do not find a place in this system). The Dasha of the planets are of 12,13,14,15,16,17 and 18 years in the aforesaid order.
+
+Example - The Janma Nakshatra is Mrigasira. Therefore, Mercury Dasha will be in force at the time of birth. Mercury Dasha is of 13 Years
+
+## Dwadashottari Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sun</th>
+        <th>Jupiter</th>
+        <th>Ketu</th>
+        <th>Mercury</th>
+        <th>Rahu</th>
+        <th>Mars</th>
+        <th>Saturn</th>
+        <th>Moon</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Revti</td>
+        <td>U. Bhadra</td>
+        <td>P. Bhadra</td>
+        <td>Satabhisha</td>
+        <td>Dhanishta</td>
+        <td>Sravan</td>
+        <td>U. Ashada</td>
+        <td>P. Ashada</td>
+    </tr>
+    <tr>
+        <td>Moala</td>
+        <td>Jyestha</td>
+        <td>Anuradha</td>
+        <td>Visakha</td>
+        <td>Swati</td>
+        <td>Chittra</td>
+        <td>Hasta</td>
+        <td>U. Phalguni</td>
+    </tr>
+    <tr>
+        <td>P. Phalguni</td>
+        <td>Makha</td>
+        <td>Aslesha</td>
+        <td>Punarvasu</td>
+        <td>Pushyami</td>
+        <td>Aridra</td>
+        <td>Mrigasira</td>
+        <td>Rohini</td>
+    </tr>
+    <tr>
+        <td>Krittika</td>
+        <td>Bharini</td>
+        <td>Aswini</td>
+        <td>11 Years</td>
+        <td>13 Years</td>
+        <td>15 Years</td>
+        <td>17 Years</td>
+        <td>19 Years</td>
+    </tr>
+    <tr>
+        <td>7 Years</td>
+        <td>9 Years</td>
+        <td>21 Years</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+## Panchottari Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sun</th>
+        <th>Mercury</th>
+        <th>Saturn</th>
+        <th>Mars</th>
+        <th>Venus</th>
+        <th>Moon</th>
+        <th>Jupiter</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Anuradha</td>
+        <td>Jyestha</td>
+        <td>Moala</td>
+        <td>P. Ashada</td>
+        <td>U. Ashada</td>
+        <td>Sravan</td>
+        <td>Dhanishta</td>
+    </tr>
+    <tr>
+        <td>Satabhisha</td>
+        <td>P. Bhadra</td>
+        <td>U. Bhadra</td>
+        <td>Revti</td>
+        <td>Ashwini</td>
+        <td>Bharini</td>
+        <td>Krittika</td>
+    </tr>
+    <tr>
+        <td>Rohini</td>
+        <td>Mrigasira</td>
+        <td>Aridra</td>
+        <td>Punarvasu</td>
+        <td>Pushyami</td>
+        <td>Ashlesh a</td>
+        <td>Makha</td>
+    </tr>
+    <tr>
+        <td>P. Phalguni</td>
+        <td>U. Phalguni</td>
+        <td>Hasta</td>
+        <td>Chittra</td>
+        <td>swati</td>
+        <td>Visakha</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>12 years</td>
+        <td>13 years</td>
+        <td>14 years</td>
+        <td>15 years</td>
+        <td>16. years</td>
+        <td>17 Years</td>
+        <td>18 Years</td>
+    </tr>
+  </tbody>
+</table>
+
+The balance of Dasha at birth is to be calculated after taking into account the Bhayat and Bhabhog of the Janma Nakshatra in the manner already explained earlier.
+
+Note: We may mention here for the benefit of the readers that Bhayat (the expired period of the stay of the Moon in the Janma Nakshatra) and Bhabhog (the total period of the stay of the Moon in the Janma Nakshatra) will be available in the Panchangas and Lahiri's annual Ephemeris. In the former it will be in Ghatikas and palas while in the latter it will be in hours, minutes and seconds. The process of the calculation will, however, be the same in both the case.
+
+Shatabdika Dasha
+
+<page_number>Page 413</page_number>
+
+वर्गोत्तमगते लग्ने दशा चिन्त्या शताब्दिका ।
+पौष्णभाज्जन्मपर्यन्तं गणयेत् सप्तभिर्भजेत् ॥३२॥
+शेषाङ्के रवितो ज्ञेया दशा शतसमाह्वया ।
+रविश्चन्द्रो भृगुज्ञश्च जीवो भौमः शनिस्तथा ॥३३॥
+क्रमदेते दशाधीशा बाणा बाणा दिशो दश ।
+नखा नखाः खरामाश्च समाज्ञेया द्विजोत्तम ॥३४॥
+
+32-34. This Dasha system has been considered appropriate, if the Ascendant is Vargottama (वर्गोत्तम). This happens when the Ascendant in the Rāśhi chart and the Navamsha Ascendant are in the same rāśhi (sign).
+
+Count from Revti to the Janma Nakshatra and divide this number by seven. The remainder will indicate the lords of Dasha in this order-the Sun, the Moon, Venus, Mercury, Jupiter, Mars, and Saturn. Their Dasha in the same order will be of 5,5,10,10,20,20 and 30 years. (Rahu and Ketu do not have a place in this Dasha system).
+
+Example-- Suppose the Janma Nakshatra is Mrigasira. Therefore, the birth was in the Dasha of Mars. The methods of calculation of the balance of Dasha at birth would be the same, as explained earlier by taking into account the Dasha span of the lord of Dasha, the Bhayat and Bhabhog of the Janma Nakshatra.
+
+## Shatabdika Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Venus</th>
+        <th>Mercury</th>
+        <th>Jupiter</th>
+        <th>Mars</th>
+        <th>Saturn</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Revti</td>
+        <td>Aswini</td>
+        <td>Bharini</td>
+        <td>Krittika</td>
+        <td>Robini</td>
+        <td>Mrigasira</td>
+        <td>Aridra</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Pushya</td>
+        <td>Ashlesh</td>
+        <td> </td>
+        <td>P. Phalguni</td>
+        <td>U. Phalguni</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Punarvasu</td>
+        <td>mi</td>
+        <td>a</td>
+        <td>Makha</td>
+        <td> </td>
+        <td> </td>
+        <td>Hasta</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td>Anuradh</td>
+        <td>Jyestha</td>
+        <td>Moola</td>
+        <td>P. Ashada</td>
+    </tr>
+    <tr>
+        <td>Chittra</td>
+        <td>Swati</td>
+        <td>Visakha</td>
+        <td>a</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Uttarashada</td>
+        <td> </td>
+        <td>Dhanista</td>
+        <td>Satabhisa</td>
+        <td>P. Bhadra</td>
+        <td>U. Bhadra</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Sravan</td>
+        <td>a</td>
+        <td>a</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>5 years</td>
+        <td>5 years</td>
+        <td>10 years</td>
+        <td>10 years</td>
+        <td>20 years</td>
+        <td>20 years</td>
+        <td>30 years</td>
+    </tr>
+  </tbody>
+</table>
+
+Chaturashiti sama Dasha
+
+कर्मेशे कर्मगे ज्ञेया चतुराशीतिका दशा ।
+पवनाज्जन्मभं यावद् या सङ्ख्या सप्तभाजिता ॥३५॥
+शेषे रवीन्दुभौमज्ञा गुरुशुक्रशनैश्चराः ।
+दशाधीशाः क्रमादेषां ज्ञेया द्वादशवत्सराः ॥३६॥
+
+35-36. Chaturashiti sama Dasha is considered appropriate in cases where the lord of the 10th house is posited in the 10th.
+
+Page 414
+
+Count from Swati to the Janma Nakshatra and divide this number by 7. The remainder will indicate the Dasha Lords in the following order.
+The Sun, The Moon, Mars, Mercury, Jupiter Venus and Saturn (Rahu and Ketu do not get a place in this system), The Dasha of each planet is of 12 years.
+
+Example - The Janma Nakshatra is Mrigasira. The lord of the first Dasha is of Mars. The expired and the balance of the Dasha have to be worked out according to Vimshottari system.
+
+## Dwisaptati sama Dasha
+
+मूलाज्जन्मर्क्षपर्यन्तं गणयेदष्टभिर्भजेत् ।
+शेषाद्दशाधीपा ज्ञे' एया अष्टौ रव्यादयः क्रमात् ॥३७॥
+नव वर्षाणि सर्वेषां विकेतूनां नभःसदाम् ।
+लग्नेशे सप्तमे यस्य लग्ने वा सप्तमाधिपे ॥३८॥
+चिन्तनीया दशा तस्य द्विसप्ततिसमाह्वया ।
+विंशोत्तरीवदत्राऽपि भुक्तं भोग्यं च साधयेत् ॥३९॥
+
+37-39.- This Dasha is Considered suitable in cases where the lord of the Ascendant is in the Ascendant or the 7th.
+
+Count from Moola to Janma Nakshatra and divide the number by 8. The remainder will determine the Dasha lords in the following order The Sun, he Moon, Mars, Mercury, Jupiter, Venus, Saturn and Rahu (Ketu has no Dasha). in this Dasha system all the eight planets, have Dasha of 9 years each.
+
+### Chaturashiti sama Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Mercury</th>
+        <th>Jupiter</th>
+        <th>Venus</th>
+        <th>Saturn</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td>P.<br/>Ashada</td>
+        <td>U.<br/>Ashada</td>
+    </tr>
+    <tr>
+        <td>Swati</td>
+        <td>Visakha</td>
+        <td>Anuradha</td>
+        <td>Jyestha</td>
+        <td>Moola</td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Dhanishta</td>
+        <td>Satabhisha</td>
+        <td> </td>
+        <td>U. Bhadra</td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Sravan</td>
+        <td> </td>
+        <td> </td>
+        <td>P. Bhadra</td>
+        <td> </td>
+        <td>Revti</td>
+        <td>Aswini</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td>Punarvasu</td>
+        <td>Pushyami</td>
+    </tr>
+    <tr>
+        <td>Bharini</td>
+        <td>Krittika</td>
+        <td>Rohini</td>
+        <td>Mrigasira</td>
+        <td>Aridra</td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Ashlesha</td>
+        <td> </td>
+        <td>P. Phalguni</td>
+        <td>U. Phalguni</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Makha</td>
+        <td> </td>
+        <td> </td>
+        <td>Hasta</td>
+        <td>Chittra</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>12 Years</td>
+        <td>12 Years</td>
+        <td>12 Years</td>
+        <td>12 Years</td>
+        <td>12 Years</td>
+        <td>12 Years</td>
+        <td>12 Years</td>
+    </tr>
+  </tbody>
+</table>
+
+### Dwisaptati sama Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Mercury</th>
+        <th>Jupiter</th>
+        <th>Venus</th>
+        <th>Saturn</th>
+        <th>Rahu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td>P.</td>
+        <td>U.</td>
+        <td> </td>
+        <td>Dhanishta</td>
+        <td>Satabhisha</td>
+        <td>P.</td>
+        <td>U.</td>
+    </tr>
+    <tr>
+        <td>Moola</td>
+        <td>Ashada</td>
+        <td>Ashada</td>
+        <td>Sravana</td>
+        <td> </td>
+        <td> </td>
+        <td>Bhadra</td>
+        <td>Bhadra</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 415
+
+<table>
+  <tbody>
+    <tr>
+        <td>Revti</td>
+        <td>Aswini</td>
+        <td>Bharini</td>
+        <td>Krittika</td>
+        <td>Rohini</td>
+        <td>Mrigasira</td>
+        <td>Aridra</td>
+        <td>Punarvasu</td>
+    </tr>
+    <tr>
+        <td>Pushyami</td>
+        <td>Ashlesha</td>
+        <td>Makha</td>
+        <td>P. Phalguni</td>
+        <td>U. Phalguni</td>
+        <td>Hastra</td>
+        <td>Chittra</td>
+        <td>Swati</td>
+    </tr>
+    <tr>
+        <td>Visakha</td>
+        <td>Anuradha</td>
+        <td>Jyestha</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>9 Years</td>
+        <td>9 Years</td>
+        <td>9 Years</td>
+        <td>9 Years</td>
+        <td>9 Years</td>
+        <td>9 Years</td>
+        <td>9 Years</td>
+        <td>9 Years</td>
+    </tr>
+  </tbody>
+</table>
+
+**Shastihayani Dasha**
+
+यदाको लग्निासशिसिन्त्या र्षष्टष्टसमा िदा ।
+दास्राि् रयं चिुष्कं च रयं चेति पुनाः पुनाः ॥४०॥
+गुर्वकवभूसुिानां च दशा दश दशाब्दकााः ।
+ििाः शसशज्ञशुक्राकवपुरागूनां िसाब्दकााः ॥४१॥
+
+40-41. This Dasha may be adopted in cases where the Sun is posited in the Ascendant. The order of Dasha lords in this system is as follows-Jupiter, the Sun, Mars, the Moon, Mercury, Venus, Saturn and Rahu. The following table (which is in accordance with the above shlokas) shows the Nakshatras falling under the various Dasha lords. The Dasha of Jupiter, the Sun and Mars are of 13 years. The remaining planets have Dasha of 6 years each.
+
+Example-The calculations are based on the method adopted for Astottari System. The Janma Nakshatra is Mrigasira. Therefore, the birth was in the Dasha of the Sun. The Sun rules over 4 Nakshatras. Thus, each Nakshatra has a Dasha span of 2½ years or 30 months each. Amongst them the period of Rohini has expired. We should, therefore, through the Bhayat and Bhabhog Calculate the already expired Dasha and add it to the expired Dasha of Rohini. By deducting the result form 10 years, we will get the balance of Dasha at birth.
+
+**Shat-trimshat sama Dasha**
+
+िर्णाज्जन्मभं यार्ि् संख्या र्सुतर्भासजिा ।
+शेर्षे चन्द्रिर्ीज्यािबुधाष्टकवभृगुिाहर्ाः ॥४२॥
+क्रमाद्दशाथधपास्तेर्षामेकाद्येकोत्तिााः समा ।
+लग्ने द्वदनेऽकवहोिायां चन्द्रहोिागिे तनसश ॥४३॥
+
+42-43. Count from Sravana to the Janma Nakshatra and divide the number by 8. The remainder 1 etc. will indicate the Dasha lords whose order will be as follows- The Moon, the Sun, Jupiter, Mars, Mercury, Saturn, Venus and Rahu. Their Dasha will be I, 2, 3, 4, 5, 6, 7, 8 years in that order. If the birth be during the day and the Ascendant be in the Horā of the Sun and if the birth is at night and the Ascendant be in the Horā of the Moon, adoption of this Dasha system would be preferable.
+
+Page 416
+
+# Shastihayani Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Jupiter</th>
+        <th>Sun</th>
+        <th>Mars</th>
+        <th>Moon</th>
+        <th>Mercury</th>
+        <th>Venus</th>
+        <th>Saturn</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Aswini</td>
+        <td>Rohini</td>
+        <td>Pushyami</td>
+        <td>P. Phalguni</td>
+        <td>Swati</td>
+        <td>Jyestha</td>
+        <td>Abhijit</td>
+    </tr>
+    <tr>
+        <td>Bharini</td>
+        <td>Mrigasira</td>
+        <td>Ashlesha</td>
+        <td>U. Phalguni</td>
+        <td>Visakha</td>
+        <td>Moola</td>
+        <td>Sravan</td>
+    </tr>
+    <tr>
+        <td>Krittika</td>
+        <td>Aridra</td>
+        <td>Makha</td>
+        <td>Hasta</td>
+        <td>Anuradha</td>
+        <td>P. Ashada</td>
+        <td>Dhanista</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Punarvasu</td>
+        <td> </td>
+        <td> </td>
+        <td>U. Ashada</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>10 Years</td>
+        <td>10 Years</td>
+        <td>10 Years</td>
+        <td>6 Years</td>
+        <td>6 Years</td>
+        <td>6 Years</td>
+        <td>6 Years</td>
+    </tr>
+  </tbody>
+</table>
+
+## Shat-trimsat sama Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Moon</th>
+        <th>Sun</th>
+        <th>Jupiter</th>
+        <th>Mars</th>
+        <th>Mercury</th>
+        <th>Saturn</th>
+        <th>Venus</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Sravana</td>
+        <td>Dhanisha</td>
+        <td>Satabhista</td>
+        <td>P. Bhadra</td>
+        <td>U. Bhadra</td>
+        <td>Revti</td>
+        <td>Ashwini</td>
+    </tr>
+    <tr>
+        <td>Krittika</td>
+        <td>Rohini</td>
+        <td>Mrigasira</td>
+        <td>Aridra</td>
+        <td>Punarvasu</td>
+        <td>Pushyami</td>
+        <td>Ashlesha</td>
+    </tr>
+    <tr>
+        <td>P.Phalguni</td>
+        <td>U.Phalguni</td>
+        <td>Hasta</td>
+        <td>Chittra</td>
+        <td>Swati</td>
+        <td>Vishkha</td>
+        <td>Anuradha</td>
+    </tr>
+    <tr>
+        <td>Moola</td>
+        <td>P. Asha,la</td>
+        <td>U.Asliad</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>1 years</td>
+        <td>2 Years</td>
+        <td>3 years</td>
+        <td>4 years</td>
+        <td>5 years</td>
+        <td>6 years</td>
+        <td>7 years</td>
+    </tr>
+  </tbody>
+</table>
+
+Example: This is like Vimshottari Dasha System. Janma Nakshatra is Mrigasira. Jupiter is thus the first Dasha lord. The Dasha span of Jupiter is 3 years, from this the balance of Dasha at birth may be calculated after taking into account the Bhayat and Bhabhog of the Janma Nakshatra.
+
+Note: According to the Venerable Sage Parāśara Vimshottari is the main Dasha system applicable to all. The other Dasha like Astottari etc. are meant for use in special circumstances.
+
+## Kala Dasha
+
+सूर्यस्याऽर्धास्तयः पूर्वं परस्तादुदयादपि ।
+पञ्च पञ्च घटी सन्ध्या दशनाडी प्रकीर्तिता ॥४४॥
+सन्ध्याद्वयञ्च विंशत्या नाडिकाभिः प्रकीर्तितम् ।
+दिनस्य विंशतिघट्यः पूर्णसंज्ञा उदाहृताः ॥४५॥
+निशायाः मुग्धसंज्ञाश्च घटिका विंशतिश्च याः ।
+सूर्योदये च या सन्ध्या खण्डाख्या द/सनाडिका ॥४६॥
+अस्तकाले च या सन्ध्या सुधाख्या दशनाडिका ।
+पूर्णमुग्धघटीमाने द्विगुणे तिथिभिर्भजेत् ॥४७॥
+तथा खण्डसुधाघट्यौ चतुर्घ्ने तिथिभिर्भजेत् ।
+लब्धं वर्षादिकं मानं सूर्यादीनां खचारिणाम् ॥४८॥
+एकादिसंख्यया निघ्नं दशामानं पृथक् क्रमात् ।
+
+<page_number>Page 417</page_number>
+
+# राहुकेतुयुतानां च नवानां कालसंज्ञकम् ॥४९॥
+
+44-49. 5 Ghatika, before the sight of the semi-disk (half) of the setting Sun and 5 Ghatikas after that, and 5 Ghatikas before and after, the rising of the Sun, that is 10 Ghatikas in the evening and 10 Ghatikas in the morning are called the Sandhyas (twilight) of the evening and morning respectively. The total period of both these Sandhyas is said to be 20 Ghatikas. The 20 Ghatikas of the night have been named Poorna (पूर्ण) and those of the day have been given the name Mugdha (मुग्ध). The Sandhya at the time of Sunrise is called Khanda (खण्ड) and the sandhya at the time of sunset is said to be Sudha (सुधा). Both these Sandhyas are of 10 Ghatikas each. If the birth be in Poorna or Mugdha, its past Ghatikas should be multiplied by 2 and the product be divided by 15. The figure so arrived at should be converted into years, months etc. By multiplying it by the serial number of the Sun and other planets (1, 2 etc.) in their normal order (that is the Sun, the Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu and Ketu), we will get the Kala Dasha of these planets. If the birth be during Sandhya (twilight) then its past Ghatikas should be multiplied by 4 and the product be divided by 15. The figure so arrived at in terms of years, month etc., should be multiplied by the serial number of the Sun and other planets (1, 2 etc.) to get the Kala Dasha of all the nine planets.
+
+Example: Ista Ghatikas is 3/25. This is within the Sandhya at Sunrise. Therefore, its past Ghatikas 8/25 multiplied by 4 would be 33/40. This product divided by 4 will amount to 2 years. 2 months and 28 days. Multiplying this figure by 1, 2 etc. (the Serial number of the planets) we will get their Kala Dasha s shown in the Table given below:
+
+## Kala Dasha Table
+
+<table>
+  <thead>
+    <tr>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+    </tr>
+    <tr>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Mercury</th>
+        <th>Jupiter</th>
+        <th>Venus</th>
+        <th>Saturn</th>
+        <th>Rahu</th>
+        <th>Ketu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>2</td>
+        <td>4</td>
+        <td>6</td>
+        <td>8</td>
+        <td>11</td>
+        <td>13</td>
+        <td>15</td>
+        <td>17</td>
+        <td>20</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>5</td>
+        <td>7</td>
+        <td>10</td>
+        <td>1</td>
+        <td>4</td>
+        <td>7</td>
+        <td>10</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>28</td>
+        <td>26</td>
+        <td>24</td>
+        <td>22</td>
+        <td>20</td>
+        <td>18</td>
+        <td>16</td>
+        <td>14</td>
+        <td>12</td>
+    </tr>
+  </tbody>
+</table>
+
+## Chakra Dasha
+
+**रात्रौ लग्नाश्रिताद्राशेर्दिने लग्नेश्वराश्रिताम् ।**
+**सन्ध्यायां वित्तभावस्थान्नेया चक्रदशा बुधैः ॥५०॥**
+**दशा वर्षाणि राशीनामेकैकस्य दशामितिः ।**
+**क्रमाच्चक्रस्थितानाञ्च विज्ञातव्या द्विजोत्तम ॥५१॥**
+
+50-51. If the birth be at night, the Dasha will commence from the Lagna rashi (the sign of the Ascendant). If the birth be during the day, the Dasha will start from the
+
+Page 418
+
+rashi in which the lord of Lagna is posited. If the birth be during Sandhya (period of twilight), the Dasha will begin from the rashi of the second house. The Dasha of each rashi is 10 years. As it is the Dasha system of the 12 signs (rashi) in the Zodiac, it has been named as Chakra Dasha.
+
+Example: The birth is during the day and the lord of the Ascendant is in Scorpio. Therefore, the Dasha of 10 years will commence from Scorpio and all subsequent signs Sagittarius, Aquarius, Pisces, Aries, Taurus, Gemini, Cancer, Leo, Virgo and Libra will have Dasha of 10 years each.
+
+Kalachakra Dasha
+
+अथाऽहं शङ्करं नत्वा कालचक्रदशां ब्रुवे ।
+पार्वत्यै कथिता पूर्वं सादरं या पिनाकिना ॥५२॥
+तस्याः सारं समुद्धृत्य तवाग्रे द्विजमन्दन ।
+शुभाऽशुभं मनुष्याणां यथा जानन्ति पण्डिताः ॥५३॥
+
+52-53. The Sage said-O Brahmin! Now after making obeisance to Lord Shiva, I shall describe the Kalachakra Dasha. Whatever was related by Lord Shiva to Goddess Parvati is being explained by me for the use of learneds to be utilised for the welfare of the people.
+
+द्वादशारं लिखेच्चक्रं तिर्यगूर्ध्वसमानकम् ।
+गृहा द्वादश जायन्ते सव्येऽसव्ये द्विधा द्विज ॥५४॥
+द्वितीयादिषु कोष्ठेषु राशीन् मेषादिकान् लिखेत् ।
+एवं द्वादशराश्याख्यं कालचक्रमुदीरितम् ॥५५॥
+
+54-55. By drawing vertical and horizontal lines prepare 2 charts-Savya (सव्य) and Apsavya (अपसव्य) of 12 apartments (कोष्ठ) each. From the second apartment in each chart fix the signs Aries etc. Then Nakshatras may be incorporated in the manner indicated hereafter. These charts indicative of the 12 signs are called Kala Chakra.
+
+अश्विन्यादित्रयं सव्यमार्गे चक्रे व्यवस्थितम् ।
+रोहिण्यादित्रयं चैवमपसव्ये व्यवस्थितम् ॥५६॥
+एवमृक्षविभागं हि कृत्वा चक्रं समुद्धरेत् ।
+अश्विन्यदितिहस्तक्षेमूलप्रोष्ठपदाभिधाः ॥५७॥
+वह्निवातादिश्र्वक्षरेवत्यः सव्यतारकाः ।
+एतद्दशेषुपादानामश्विन्यादौ च वीक्षयेत् ॥५८॥
+
+56-58. Write Ashwini etc. Nakshatras in the Savya Chakre<sup>1</sup> and Rohini etc. 3 Nakshatras in the Apsavya chakra. Then incorporate 3 following Nakshatras in the same order in the Savya and Apsavya chakras. By doing so there will be 15 Nakshatras in the Savya and 12 in the Apsavya Chakra, (Because for the 12 Rāśhis
+
+Page 419
+
+there are 12"Padas of 3 Nakshatras- Navamsha). The Padas of Ashwini, Punarvasu, Hasta, Moola, Poorva bhadra, Krittika, Ashlesha, Swati, Uttarashada and Revti of the. Savya chakra should be reckoned in the same manner as the Padas of Ashwini.
+
+देहजीवौ कथं वीक्ष्यौ नक्षत्राणां पदेषु च ।
+विशदं तत्प्रकारं च मैत्रेय कथयामयहम् ॥५९॥
+
+59. Now I shall describe in detail how the Deha (देह) and Jeeva (जीव) should be reckoned in the Padas (quarters) of Nakshatras.
+
+देहजीवौ मेषचापौ दास्राद्यचरणस्य च ।
+मेषाद्याश्चापपर्यन्तं राशिपाश्च दशाधिपाः ॥६०॥
+
+60. In the first Pada of Ashwini, Aries is indicative of Deha (body) and Sagittarius is indicative of Jeeva (life). And the lord of the signs Aries, Taurus, Gemini, Cancer, Leo, Virgo. Libra, Scorpio and Sagittarius are lords of Dasha in the aforesaid order.
+
+मृगयुग्मे देहजीवौ द्वितीयचरणे स्मृतौ ।
+क्रमात् मिथुनपर्यन्तं राशिपाश्च दशाधिपाः ॥६१॥
+
+61. In the second Pada of Ashwini Capricorn is Deha and Gemini is Jeeva, and lords of the 9 signs from Capricorn to Gemini are lords of the Dasha.
+
+दास्रादिदशताराणां तृतीयचरणे द्विज ।
+गौर्देहो मिथुनं जीवो द्व्येकार्केशदशाङ्कपाः ॥६२॥
+
+62: In the third Pada of the 10 Nakshatras beginning from Ashwini. Taurus is Deha and Gemini is Jeeva. The lords of Signs 2, 1, 12, 11, 10, 9, 1, 2, 3. (Taurus Aries, Pisces, Aquarius, Capricorn, Sagittarius, Aries, Taurus and Gemini) are lords of Dasha in that order, that is, the lords in that order are Venus, Mars, Jupiter, Saturn, Saturn, Jupiter, Mars, Venus and Mercury.
+
+क्वक्षिरामर्क्षनाथाश्च दशाधिपतयः क्रमात् ।
+अश्विन्यादिदशोडूनां चतुर्थचरणे तथा ॥६३॥
+कर्कमीनौ देहजीवौ कर्कादिनवराशिपाः ।
+दशाधीशाश्च विज्ञेया नवैते द्विजसत्तम ॥६४॥
+
+63-64: For the 4th Pada of the 10 Nakshatras beginning from Ashwini, Cancer is Deha and Pisces is Jeeva, and the lords of the nine signs from Cancer to Pisces (Cancer, Leo, Virgo, Libra. Scorpio, Sagittarius, Capricorn, Aquarius and Pisces, namely, the Moon, the Sun, Mercury, Venus, Mars, Jupiter, Saturn, Saturn and Jupiter are the lords of Dasha.
+
+Page 420
+
+यमेज्यचित्रातोयक्षाऽहीबुर्ध्नयाः सव्यतारकाः ।
+एतत्पञ्चोडुपादानां भरण्यादौ विचिन्तयेत् ॥६५॥
+
+65. In the four Pada of the 5 Nakshatras Bharani, Pushyami, Chittra, Poorvashada and Uttara bhadra, Deha and Jeeva are the same as for Bharani.
+
+याम्यप्रथमपादस्य देहजीवावलिझषः ।
+नागागर्तुपयोधौषुरामाक्षीन्द्रर्कभेश्वराः ॥६६॥
+
+66. In the first Pada of Bharani, Scorpio is Deha and Pisces is Jeeva, and the lords of the signs 8, 7, 6, 4, 5, 3, 2, 1, 12 (Scorpio, Libra, Virgo, Cancer, Leo, Gemini, Taurus, Aries, and Pisces, namely Mars, Venus, Mercury, the Moon, the Sun, Mercury, Venus, Mars and Jupiter, are the lords of Dasha in the aforesaid order.
+
+याम्यद्वितीयपादस्य देहजीवौ घटाङ्गने ।
+रुद्रदिङ्नन्दचन्द्राक्षिरामाब्धीष्वङ्गभेश्वराः ॥ ६७॥
+
+67. In the 2nd Pada of Bharani, Aquarius is Deha and Virgo is Jeeva, and lords of Aquarius, Capricorn, Sagittarius, Aries, Taurus, Gemini, Cancer, Leo and Virgo, namely, Saturn, Saturn, Jupiter, Mars, Venus, Mercury, the Moon, the Sun and Mercury are the lords of Dasha in that order.
+
+याम्यतृतीयपादस्य देहजीवौ तुलाङ्गने ।
+सप्ताष्टाङ्कदिगीशार्कगजाद्रिरमभेश्वराः ॥ ६८॥
+
+68. In the 3rd Pada of Bharani, Libra, is Deha and Virgo is Jeeva, and lords of the signs Libra, Scorpio, Sagittarius, Capricorn, Aquarius, Pisces, Scorpio, Libra and Virgo are the Dasha lords in the aforesaid order.
+
+कको देहो धनुर्जीवो याम्यतुर्यपदे द्विज ।
+वेदबाणाग्निनेत्रेन्दुसूर्येशाशाङ्कभेश्वराः ॥ ६९॥
+
+69. In the 4th Pada of Bharani, Cancer is Deha and Sagittarius is Jeeva, and lords of the signs Cancer, Leo, Gemini, Taurus, Aries, Pisces, Aquarius, Capricorn and Sagittarius, namely the Moon, the Sun, Mercury, Venus, Mars, Jupiter, Saturn, Saturn and Jupiter are the Dasha lords in the aforesaid order.
+
+Note: As already pointed out in Verse 65, and in the 4 Padas of Pushyami, Chittra, Poorvashada and Uttara bhadra, Deha and Jeeva and the Dasha lords are the same as in the 4 Padas of Bharani.
+
+सप्तमेवं विजानीयादसव्यं कथयाम्यहम् ।
+द्वादशारां लिखेच्चक्रं पूर्ववद् द्विजसत्तम ॥ ७०॥
+
+द्वितीयादिषु कोष्ठेषु वृश्चिकाद व्यस्तमालिखीत ।
+
+Page 421
+
+रोहिणी च मघा द्वीशाः कर्णश्चेति चतुष्टयम् ॥ ७१॥
+उक्तं चाऽसव्यनाक्षत्रं पूर्वाचार्यैर्द्विजोत्तम ।
+एतद्वेदोडुपादानां रोहिणीवन्निरिक्षयेत् ॥ ७२॥
+
+71-72. O Brahmin! I have thus given you the description of Savya Chakra, Now I shall give the description of Apsavya Chakra. Prepare a similar chart of 10 apartments and from the 2<sup>nd</sup> apartment onwards place the signs from Scorpio onwards in the reverse order, that is, Scorpio, Libra, Virgo etc. In this chart Deha and Jeeva would be the same for Rohini, Makha, Visakha and Sravana as for Rohini.
+
+Note: Similarly, the Dasha lords would be the same as has been described for the Savya Chakra.
+
+रोहिण्यादिपदे देहजीवौ कर्कधनुर्धरौ ।
+नवदिग्रुद्रसूर्येन्दुनेत्राग्नेष्वब्धिभेश्वराः ॥ ७३॥
+धातृद्वितीयरणे देहजीवौ तुलस्त्रियौ ।
+अङ्कागवसुसूर्येशदिगङ्कवसुजूकपाः ॥ ७४॥
+तृतीयचरणे ब्राह्म दीहजीवौ घटाङ्गने ।
+षड्बाणब्धिगुणक्षीन्दनन्ददिग्रुद्रभेश्वराः ॥ ७५॥
+रोहिण्यन्तपदे देहजीवावलिझषौ स्मृतौ ।
+सूर्येन्दुद्विगुणेष्वब्धितर्कशैलाष्टभेश्वराः ॥ ७६॥
+
+73-76: In the first Pada of Rohini, Cancer is Deha and Sagittarius is Jeeva. The lords of the signs Sagittarius, Capricorn, Aquarius, Pisces, Aries, Taurus, Gemini, Leo and Libra namely Jupiter, Saturn, Saturn, Jupiter, Mars, Venus, Mercury. The Sun and Venus will be the Dasha lords in the aforesaid order.
+
+In the 2<sup>nd</sup> Pada of Rohini, Libra will be Deha and Virgo Jeeva, and the lords of the signs Virgo, Libra, Scorpio, Pisces, Aquarius Capricorn, Sagittarius, Scorpio and Scorpio, namely Mercury, Venus, Mars, Jupiter, Saturn, Saturn, Jupiter, Jupiter, Mars and Mars will be the Dasha lords in the aforesaid order.
+
+In the 3<sup>rd</sup> Pada of Rohini, Aquarius will be Deha and Virgo Jeeva. The lords of the signs Virgo Leo, Cancer, Gemini, Taurus, Aries, Sagittarius, Capricorn and Aquarius, namely, Mercury, the Sun, the Moon, Mercury, Venus, Mars, Jupiter, Saturn and Saturn will be the Dasha lords in the aforesaid order.
+
+In the 4<sup>th</sup> Pada of Rohini, Scorpio, will he Deha and Pisces Jeeva, and the lords of the signs Pisces, Aries, Taurus, Gemini, Leo, Cancer, Virgo, Libra and Scorpio, namely, Jupiter, Mars Venus, Mercury, the Sun, the Moon, Mercury, Venus and Mars will be the Dasha lord in the aforesaid order.
+
+चान्द्ररौद्रभगार्यम्णमित्रेन्दुवसुवारुणम् ।
+एतत्ताराष्टकं विज्ञैर्विज्ञेयं चान्द्रवत् क्रमात् ॥ ७७॥
+
+Page 422
+<page_number>422</page_number>
+
+77. In the 4 Padas of the Apsavya Nakshatra, Mrigasira, Aridra, Poorvaphalguni, Uttara phalguni, Anuradha, Jyestha, Dhanishta and Satabhisa. The Deha and Jeeva, are the Dasha lords will be the same as for Mrigasira.
+
+कर्कौ देहो झषो जीवो मृगाद्यचरणे द्विज ।
+व्यस्तान्मीनादिकर्कान्तराशिपाश्च दशाधिपाः ॥ ७८॥
+गौर्देहो मिथुनं जीवो द्वितीयचरणे मृगे ।
+त्रिद्व्येकाङ्कद्दिशीशार्कचन्द्राक्षिभवनाधिपाः ॥ ७९॥
+देहजीवौ नक्रयुग्मे तृतीयचरणे मृगे ।
+त्रिबाणान्धिसागाष्टसूर्येशदशभेश्वराः ॥ ८०॥
+मेषो देहो धनुर्जीवो चतुर्थचरणे मृगे ।
+व्यस्ताच्चापादिमेषान्तराशिपाश्च दशाधिपाः ॥ ८१॥
+
+78-81. In the first Pada of Mrigasira, Cancer is Deha and Pisces is Jeeva, and the lords of the signs Pisces, Aquarius, Capricorn, Sagittarius, Scorpio, Libra, Virgo, Leo and Cancer namely Jupiter, Saturn, Jupiter, Mars, Mercury, the Sun and the Moon will be the Dasha lords in the aforesaid order.
+
+In the 2nd Pada of Mrigasira, Taurus is Deha and Gemini is Jeeva, and the lords of the signs Gemini, Taurus, Aries, Sagittarius, Capricorn, Aquarius Pisces, Sagittarius, Capricorn, Aquarius, Pisces, Aries and Taurus, namely, Mercury, Venus, Mars, Jupiter, Saturn, Saturn, Jupiter, Mars and Venus will be the Dasha lords in the aforesaid order.
+
+In the 3rd Pada of Mrigasira, Capricorn is Deha and Gemini is Jeeva, and the lords of the signs Gemini, Leo, Cancer, Virgo, Libra, Scorpio, Pisces, Aquarius and Capricorn, namely, Mercury, the Son, the Moon, Mercury, Venus, Mars, Jupiter, Saturn an J Saturn will be the Dasha lords in the aforesaid order.
+
+In the 4th Pada of Mrigasira, Aries will be Deha and Sagittarius Jeeva, and the lords of the signs Sagittarius, Scorpio, Libra, Virgo, Leo, Cancer, Gemini, Taurus and Aries, namely, Jupiter, Mars, Venus Mercury, the Sun, the Mercury, Venus and Mars, will be the Dasha lords in the aforesaid order.
+
+अपसव्यगणे त्वेवं देहजीवदशादिकम् ।
+पार्वत्यै शम्भुना प्रोक्तमिदावीङ्कथितं मया ॥ ८२॥
+
+82. The Sage said—O Brahmin! the description of the Deha and Jeeva of the Padas of the Apavya Nakshatras and the Dasha lords is the same as narrated by Lord Mahadeva to Goddess Parvati.
+
+केषां च कति वर्षाणि दशेशानां महामुने ।
+दशाया भुक्तभोग्याद्यं तदारम्भ प्रचक्ष्व मे ॥ ८३॥
+
+Page 423
+<page_number>423</page_number>
+
+83. Maitreya said---O Venerable sage! Now please guide me about the Dasha spans of the Dasha lords described by you. Please also demonstrate how the commencement of the Dasha, its expired and the remaining periods at the birth are to be calculated.
+
+भूतैकविंशगिरयो नवदिक्षोडशाब्धयः ।
+
+सूर्यादीनां दशाब्दाः स्यु राशीनां स्वामिनो वशात् ॥ ८४॥
+
+84. The Saga said-5, 21, 7, 9, 10, 16 and 4 years are the Dasha pans of the Sun, Moon, Mars, Mercury, Jupiter, Venus and Saturn in that order.
+
+## Table of Dasha
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>Aries</th>
+        <th>Taurus</th>
+        <th>Gemini</th>
+        <th>Cancer</th>
+        <th>Leo</th>
+        <th>Virgo</th>
+        <th>Libra</th>
+        <th>Scorpio</th>
+        <th>Sagittarius</th>
+        <th>Capricorn</th>
+        <th>Aquarius</th>
+        <th>Pisces</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Lord</td>
+        <td>Mars</td>
+        <td>Venus</td>
+        <td>Mercury</td>
+        <td>Moon</td>
+        <td>Sun</td>
+        <td>Mercury</td>
+        <td>Venus</td>
+        <td>Mars</td>
+        <td>Jupiter</td>
+        <td>Saturn</td>
+        <td>Saturn</td>
+        <td>Jupiter</td>
+    </tr>
+    <tr>
+        <td>Dasha</td>
+        <td>7</td>
+        <td>16</td>
+        <td>9</td>
+        <td>21</td>
+        <td>5</td>
+        <td>9</td>
+        <td>16</td>
+        <td>7</td>
+        <td>10</td>
+        <td>4</td>
+        <td>4</td>
+        <td>10</td>
+    </tr>
+  </tbody>
+</table>
+
+नरस्य जन्मकाले वा प्रश्नकाले यदंशकः ।
+तदादिनवराशिनामब्दास्तस्यायुरुच्यते ॥ ८५॥
+सम्पूर्णायुर्भवेदादावर्धमंशस्य मध्यके ।
+अंशान्ते परमं कष्टमित्याहुरपरे बुधाः ॥ ८६॥
+
+85-86: The span of life of a person is determined from the Padas (Amsas) of the Nakshatra at the time of the birth or query and the years allotted to the 9 signs (Rāśhis) commencing from it, (the Pada of the Nakshatra). Some learneds are of the view that the person will enjoy full span of life (पूर्णायु). if his birth be at the commencement of the pa das, he will have middle span of life (मध्यायु) if the birth be in the middle of the Padas and short span of life (अल्पायु) or will face death like sufferings if the birth be at the end of the padas of the Nakshatra.
+
+ज्ञात्वैवं स्फुटसिद्धान्तं राश्यंशं गणयेद् बुधः ।
+अनुपातेन वक्ष्यामि तदपायमतः परम् ॥ ८७॥
+गततारास्त्रिभिर्भक्ताः शेषं चैव चतुर्गुणम् ।
+वर्तमानपदेनाढ्यं राशीनामंशको भवेत् ॥ ८८॥
+
+Page 424
+
+87-88. According to this principle we should be acquainted with the Padas of the Nakshatras. Now I shall tell you how the calculations are made according to the proportion of the Padas of a Nakshatra. The number of Ashwini etc. whichever may be the past Nakshatras should be divided by 3. Thereafter the remainder should be multiplied by 4. To the figure so made available the Pada of the present Nakshatra be added. The product will be the Navamsha from Aries onwards.
+
+Example: The birth is in the 4th Pada of Mrigasira. The number of past Nakshatras from Ashwini to Rohini will be 4. Divide it by 3. The remainder will be 1. Multiply 1 by 4. The product will be 4. To this add 4 (4th Pada of Mrigasira). The Sun will indicate the Navamsha of the rashi. In this case 4+4=8 will indicate the Navamsha which falls in Scorpio the 8th, sign from Aries.
+
+Explanation: In 3 Nakshatras there are Navamsha of 12 signs. There are four Navamsha in one Nakshatra. It is for this reason that we divide the number of past signs by 3 and multiply the remainder by 4 and add the number of Pada of the present Pada to know the sign in which Navamsha will fall.
+
+Now will be described the number of years allotted in the sign placed in the Kalachakra.
+
+मेषे शतं वृषेऽक्षाष्टौ मिथुने त्रिगजाः समाः ।
+कर्कटेऽङ्गगजाः प्रोक्तास्तावन्तस्त्रित्रिकोणयोः ॥ ८९॥
+
+89. The number of years (PoornaAyu) are as under: -
+
+For the Amsa in Aries 100 years
+
+For the Amsa in Taurus 85 years
+
+For the Amsa in Gemini 83 years
+
+For the Amsa in Cancer 86 years.
+
+The number of years will be the same for rāśhis situated in the 5th and 9th to them.
+
+## Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Ari<br/>es</th>
+        <th>Tau<br/>rus</th>
+        <th>Ge<br/>mini</th>
+        <th>Can<br/>cer</th>
+        <th>Le<br/>o</th>
+        <th>Vir<br/>go</th>
+        <th>Lib<br/>ra</th>
+        <th>Scor<br/>pio</th>
+        <th>Sagitt<br/>arius</th>
+        <th>Capri<br/>corn</th>
+        <th>Aqua<br/>rius</th>
+        <th>Pisc<br/>es</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>100</td>
+        <td>85</td>
+        <td>83</td>
+        <td>86</td>
+        <td>100</td>
+        <td>85</td>
+        <td>83</td>
+        <td>86</td>
+        <td>100</td>
+        <td>85</td>
+        <td>83</td>
+        <td>86</td>
+    </tr>
+  </tbody>
+</table>
+
+जनो यत्रांशके जातो गतनाडीपलादिभिः ।
+तदांशस्य हताः स्वाब्दाः पञ्चभूमिर्विभाजिताः ॥ ९०॥
+एवं महादशारम्भो भवेदंशाद्यथा क्रमात् ।
+गणयेन्नवपर्यन्तं तत्तदायुः प्रकीर्तितम् ॥ ९१॥
+
+Page 425
+
+90-91. Multiply the past Ghatikas of the Padas of the Nakshatra in which a person is born by the existing Ghatikas and Padas and divide it by 15. The result will indicate the expired period of the Dasha in years, months etc. By deducting it from the total number of years allotted, we get the balance of Dasha at birth. The Dasha should be taken as commencing from that sign (rashi).
+
+We give below the Savya and Apsavya Kalachakra Charts Example: The birth is in Mrigasira 4th Pada. It is in the Apsavya Kalachakra. The lord of Deha is Mars and that of Jeeva is Jupiter. The Bhabhog of Mrigasira is 59/31 (59 Ghatikas and 31 palas) and Bhayat is 58/15 (58 Ghatikas and 15 Palas) 1/4 of the Bhabhog comes to 14/52/44. That would be the Value of one Pada. Multiplying this by 3 will get Ghatikas of 3 Padas, namely, 44/38/15. Deducting this from Bhayat the past Ghatikas palas etc. of the 4th Pada, will be 13/36/45. The full Dasha years are 100. Multiplying this by 13/36/45 we get 1300/3600/4500=1361/15. This divided by 15 will give the expired period at birth namely 90 years and 9 months.
+
+Apsavyu Nakshatras Apsavya Nakshatra 4-5-6-10-11-12-16-17-18-22
+
+<table>
+  <thead>
+    <tr>
+        <th rowspan="5">Rohini<br/>Makha<br/>Visakha<br/>Sravan</th>
+        <th colspan="2">Lords of Jeeva</th>
+        <th> </th>
+        <th colspan="8">Jeeva</th>
+    </tr>
+    <tr>
+        <th>1</th>
+        <th>JUP</th>
+        <th>R. Yrs</th>
+        <th>SAG<br/>10</th>
+        <th>CAP<br/>4</th>
+        <th>AQS<br/>4</th>
+        <th>PSC<br/>10</th>
+        <th>ARS<br/>7</th>
+        <th>TRS<br/>16</th>
+        <th>GMN<br/>9</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>2</th>
+        <th>MCY</th>
+        <th>R.Yrs</th>
+        <th>VRG<br/>9</th>
+        <th>LBR<br/>16</th>
+        <th>SCP<br/>7</th>
+        <th>PSC<br/>10</th>
+        <th>AQS<br/>4</th>
+        <th>CAP<br/>4</th>
+        <th>SAG<br/>10</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>3</th>
+        <th>MCY</th>
+        <th>R.Yrs</th>
+        <th>VRG<br/>9</th>
+        <th>LEO<br/>5</th>
+        <th>CR<br/>21</th>
+        <th>GMN<br/>9</th>
+        <th>TRS<br/>16</th>
+        <th>ARS<br/>7</th>
+        <th>SAG<br/>10</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>4</th>
+        <th>JUP</th>
+        <th>R.Yrs</th>
+        <th>PSC<br/>10</th>
+        <th>ARS<br/>7</th>
+        <th>TRS<br/>16</th>
+        <th>GMN<br/>9</th>
+        <th>LEO<br/>5</th>
+        <th>CR<br/>21</th>
+        <th>VRG<br/>9</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td rowspan="4">Mrigasira<br/>Poorvaphalguni<br/>Anuradha<br/>Dhanishta</td>
+        <td>1</td>
+        <td>JUP</td>
+        <td>R Yrs</td>
+        <td>PSC<br/>10</td>
+        <td>AQS<br/>4</td>
+        <td>CAP<br/>4</td>
+        <td>SAG<br/>10</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>MCY</td>
+        <td>R.Yrs.</td>
+        <td>GMN<br/>9</td>
+        <td>TRS<br/>16</td>
+        <td>ARS<br/>7</td>
+        <td>SAG<br/>10</td>
+        <td>CAP<br/>4</td>
+        <td>AQS<br/>4</td>
+        <td>PSC<br/>10</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>MCY</td>
+        <td>R.Yrs</td>
+        <td>GMN<br/>9</td>
+        <td>LEO<br/>5</td>
+        <td>CR<br/>21</td>
+        <td>VRG<br/>9</td>
+        <td>LBR<br/>16</td>
+        <td>SCP<br/>7</td>
+        <td>PSC<br/>10</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>JUP</td>
+        <td>R.Yrs</td>
+        <td>SAG<br/>10</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td>LEO<br/>5</td>
+        <td>CR<br/>21</td>
+        <td>GMN<br/>9</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td rowspan="4">Aridra<br/>Uttaraphalguni<br/>Jyestha<br/>Satabhisha</td>
+        <td>1</td>
+        <td>JUP</td>
+        <td>R.Yrs</td>
+        <td>PSC<br/>10</td>
+        <td>AQS<br/>4</td>
+        <td>CAP<br/>4</td>
+        <td>SAG<br/>10</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>MCY</td>
+        <td>R.Yrs</td>
+        <td>GMN<br/>9</td>
+        <td>TRS<br/>16</td>
+        <td>ARS<br/>7</td>
+        <td>SAG<br/>10</td>
+        <td>CAP<br/>4</td>
+        <td>AQS<br/>4</td>
+        <td>PSC<br/>10</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>MCY</td>
+        <td>R.Yrs</td>
+        <td>GMN<br/>9</td>
+        <td>LEO<br/>5</td>
+        <td>CR<br/>21</td>
+        <td>VRG<br/>9</td>
+        <td>LBR<br/>16</td>
+        <td>SCP<br/>7</td>
+        <td>PSC<br/>10</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>JUP</td>
+        <td>R.Yrs</td>
+        <td>SAG<br/>10</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td>LEO<br/>5</td>
+        <td>CR<br/>21</td>
+        <td>GMN<br/>9</td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+Page 426
+
+<table>
+  <thead>
+    <tr>
+        <th colspan="14">Savya Kalachakra</th>
+    </tr>
+    <tr>
+        <th colspan="14">Savya Nakshatras 1-2-3-7-8-9-13-14-15-19-20-21-25-</th>
+    </tr>
+    <tr>
+        <th rowspan="2">Nakshatra</th>
+        <th rowspan="2">Padas</th>
+        <th rowspan="2">Lords</th>
+        <th rowspan="2">Deha</th>
+        <th rowspan="2">Deha</th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th rowspan="2">Jeeva</th>
+        <th rowspan="2">Lords of Jeeva</th>
+    </tr>
+    <tr>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td rowspan="4">Aswini<br/>Punarvasu<br/>Hasta<br/>Moola<br/>Poorvabhadra</td>
+        <td>1</td>
+        <td>MRS</td>
+        <td>Rasi<br/>Years</td>
+        <td>ARS<br/>7</td>
+        <td>TRS<br/>16</td>
+        <td>GMN<br/>9</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>VRG<br/>9</td>
+        <td>LBR<br/>16</td>
+        <td>SCP<br/>7</td>
+        <td>SAG<br/>10</td>
+        <td>JUP</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>SAT</td>
+        <td>R.Y</td>
+        <td>CAP<br/>4</td>
+        <td>AQS<br/>4</td>
+        <td>PSC<br/>10</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>GMN<br/>9</td>
+        <td>MCY</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>VEN</td>
+        <td>R.Y</td>
+        <td>TRS<br/>16</td>
+        <td>ARS<br/>7</td>
+        <td>PSC<br/>10</td>
+        <td>AQS<br/>4</td>
+        <td>CAP<br/>4</td>
+        <td>SAG<br/>10</td>
+        <td>ARS<br/>7</td>
+        <td>TRS<br/>16</td>
+        <td>GMN<br/>9</td>
+        <td>MCY</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>MN</td>
+        <td>R.Y</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>VRG<br/>9</td>
+        <td>LBR<br/>16</td>
+        <td>SCP<br/>7</td>
+        <td>SAG<br/>10</td>
+        <td>CAP<br/>4</td>
+        <td>AQS<br/>4</td>
+        <td>PSC<br/>10</td>
+        <td>JUP</td>
+    </tr>
+    <tr>
+        <td rowspan="4">Bharani<br/>Pushyami<br/>Chitra<br/>Poorvashada<br/>Uttarabhadra</td>
+        <td>1</td>
+        <td>MRS</td>
+        <td>R.Y</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>GMN<br/>9</td>
+        <td>TRS<br/>16</td>
+        <td>ARS<br/>7</td>
+        <td>PSC<br/>10</td>
+        <td>JUP</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>SAT</td>
+        <td>R.Y</td>
+        <td>AQS<br/>4</td>
+        <td>CAP<br/>4</td>
+        <td>SAG<br/>10</td>
+        <td>ARS<br/>7</td>
+        <td>TRS<br/>16</td>
+        <td>GMN<br/>9</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>VRG<br/>9</td>
+        <td>MCY</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>VEN</td>
+        <td>R.Y</td>
+        <td>LBR<br/>16</td>
+        <td>SCP<br/>7</td>
+        <td>SAG<br/>10</td>
+        <td>CAP<br/>4</td>
+        <td>AQS<br/>4</td>
+        <td>PSC<br/>10</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td>MCY</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>MN</td>
+        <td>R.Y</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>GMN<br/>9</td>
+        <td>TRS<br/>16</td>
+        <td>ARS<br/>7</td>
+        <td>PSC<br/>10</td>
+        <td>AQS<br/>4</td>
+        <td>CAP<br/>4</td>
+        <td>SAG<br/>10</td>
+        <td>JUP</td>
+    </tr>
+    <tr>
+        <td rowspan="4">Krittika<br/>Ashlesha<br/>Swati<br/>Uttarashada<br/>Revti</td>
+        <td>1</td>
+        <td>MRS</td>
+        <td>R.Y</td>
+        <td>ARS<br/>7</td>
+        <td>TRS<br/>16</td>
+        <td>GMN<br/>9</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>VRG<br/>9</td>
+        <td>LBR<br/>16</td>
+        <td>SCP<br/>7</td>
+        <td>SAG<br/>10</td>
+        <td>JUP</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>SAT</td>
+        <td>R.Y</td>
+        <td>CAP<br/>4</td>
+        <td>CAP<br/>4</td>
+        <td>PSC<br/>10</td>
+        <td>SCP<br/>7</td>
+        <td>LBR<br/>16</td>
+        <td>VRG<br/>9</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>GMN<br/>9</td>
+        <td>MCY</td>
+    </tr>
+    <tr>
+        <td>3</td>
+        <td>VEN</td>
+        <td>R.Y</td>
+        <td>TRS<br/>16</td>
+        <td>ARS<br/>7</td>
+        <td>PSC<br/>10</td>
+        <td>AQS<br/>4</td>
+        <td>CAP<br/>4</td>
+        <td>SAG<br/>10</td>
+        <td>ARS<br/>7</td>
+        <td>TRS<br/>16</td>
+        <td>GMN<br/>9</td>
+        <td>MCY</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>MN</td>
+        <td>R.Y</td>
+        <td>CR<br/>21</td>
+        <td>LEO<br/>5</td>
+        <td>VRG<br/>9</td>
+        <td>LBR<br/>16</td>
+        <td>SCP<br/>7</td>
+        <td>SAG<br/>10</td>
+        <td>CAP<br/>4</td>
+        <td>AQS<br/>4</td>
+        <td>PSC<br/>10</td>
+        <td>JUP</td>
+    </tr>
+  </tbody>
+</table>
+
+MRS - Mars, SAT - Saturn, VEN - Venus, MN - Moon, JUP - Jupiter, MCY - Mercury, GMN - Gemini, CR - Cancer, LEO, VRG - Virgo, LBR - Libra, SCP - Scorpio, SAG - Sagittarius, CAP - Capricorn, AQS - Aquarius, PSC - Pisces
+
+See the Kalachakra. There we count from Jeeva etc. and Delta. In the 4th Pada of Mrigasira Jeeva is in Sagittarius and Deha in Aries. Therefore, by deducting the total years of Sagittarius from Gemini namely 77 from 90 years 9 months we get the expired period of Taurus, namely 13 years, 9 months. By deducting this from the present 16 years of Venus, we will get 2 years 3 months as the balance of Dasha at birth. Accordingly, like Vimshottari Dasha, the order of Dasha will be Taurus, Aries, Sagittarius, Scorpio etc.
+
+## Illustration Table
+
+```mermaid
+graph TD
+    subgraph "Illustration Table"
+    A[The planets at birth]
+    B[1 Mars 2]
+    C[9 Rahu 8 7 6 5 4]
+    D[3 Rahu Moon]
+    E[Ketu]
+    end
+```
+*(Note: The visual layout above is a circular/square diagram of planets in houses, transcribed as a diagrammatic representation)*
+
+**The planets at birth:**
+* **Mars**: 1, 2
+* **Ketu**: 1
+* **Rahu**: 9, 8, 7, 6, 5, 4, 3
+* **Moon**: 3
+
+Page 427
+
+<table>
+  <thead>
+    <tr>
+        <th>Lord of Dasha</th>
+        <th>Taurus</th>
+        <th>Aries</th>
+        <th>Sagittarius</th>
+        <th>Scorpio</th>
+        <th>Libra</th>
+        <th>Virgo</th>
+        <th>Leo</th>
+        <th>Cancer</th>
+        <th>Gemini</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>7</td>
+        <td>10</td>
+        <td>7</td>
+        <td>16</td>
+        <td>9</td>
+        <td>5</td>
+        <td>21</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+पदस्य भुक्तघट्याद्यैः स्वाब्दमानं हतं ततः ।
+भभोगाङ्घ्रिहृतं भुक्तं भोग्यं मानाद विशोधितम् ॥ ९२॥
+
+92. Multiply the past Ghatikas, palas etc. of the present Pada of Nakshatra by the number of years and divide the product by the fourth part of Bhabhog. The years etc. so obtained may then be deducted from the total Dasha period. In, result will be the balance of Dasha at birth in years, months etc.
+
+*Alternative Method*
+
+चन्द्राङ्कांशकला भुक्ताः स्वाब्दमानहता हताः ।
+द्विशत्या भुक्तवर्षाद्यं ज्ञेयं भोग्यं ततो बुधैः ॥ ९३॥
+
+93. The past kalas (कला) of the Navamsha in which the Moon may be posited should be multiplied by the years allotted to the Moon and the product be divided by 200. The resulting years etc. will be the expired portion of the Dasha. By deducting the balance from the total number of years, is obtained the balance of Dasha at birth.
+
+Note: In modern terminology, we mention the longitude of the planets in rashi, degrees and minutes. The 'minutes' are kala,
+
+Example: Suppose that at the time of birth of a person in Krittika Nakshatra the longitude of the Moon (Chandra Spast- चन्द्र स्पष्ट) is 1/4/50. This converted into kalas will be 2090. Divide by 800 the kalas of one Nakshatra the result will be the 2nd Nakshatra namely Bharini and the remainder will be 490. These will be the past kalas of Krittika. There are 200 kalas in one Pada (Navamsha). Divide 490 the past kalas of Krittika by 200. We will then get 2 as past Padas and the remainder 90 will represent the past kalas of the present Nakshatra. By multiplying this by 83 the Dasha years, we will get 7470 which divided by 200 will indicate the expired portion of the Dasha as 37 years, 4 months and 6 days. By deducting the years of Dehamsa commencing from Taurus in the order Taurus, Aries Pisces, Aquarius (16 + 7 + 10 + 4 = 37), we will get 0 years, 4 months and 6 days. This will be the expired portion of Capricorn. Deducting this from 4 the Dasha period of Capricorn, we get the balance of Dasha of Capricorn, namely 3 years, 7 months. and. 24 days. See in this connection the Savya Kalachakra.
+
+Illustrative Table
+
+Page 428
+
+<table>
+  <thead>
+    <tr>
+        <th>10</th>
+        <th>9</th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>1</th>
+        <th>12</th>
+        <th>11</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Capricorn</th>
+        <th>Sagittarius</th>
+        <th>Aries</th>
+        <th>Taurus</th>
+        <th>Gemini</th>
+        <th>Taurus</th>
+        <th>Aries</th>
+        <th>Pisces</th>
+        <th>Aquarius</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>3</td>
+        <td>10</td>
+        <td>7</td>
+        <td>16</td>
+        <td>9</td>
+        <td>16</td>
+        <td>7</td>
+        <td>10</td>
+        <td>4</td>
+        <td>Years</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td>Months</td>
+    </tr>
+    <tr>
+        <td>24</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td>Days</td>
+    </tr>
+  </tbody>
+</table>
+
+सव्याख्ये प्रथमांशो यः स देह इति कथ्यते ।
+अन्त्यांशो जीवसञ्ज्ञः स्याद् विलोममपसव्यके ॥ ९४॥
+देहादिं गणयेत् सव्ये जीवादिमपसव्यके ।
+एवं विज्ञाय दैवज्ञस्तत्तत्फलमादिशेत् ॥ ९५॥
+
+94-95. In the Savya Chakra the first Amsa (अंश) is called Deha (देह) and the last Amsa (अंश) Jeeva (जीव). The opposite is the case in the Apsavya Chakra (first Amsa is Jeeva and the last Deha). Therefore, the calculations should be based on the Deha etc. in the Savya Chakra and on Jeeva etc. in Apsavya Chakra.
+
+Movements (Gati गति) of Rāśhis (Signs) in the Kalachakra
+
+कालचक्रगतिः प्रोक्ता त्रिधा पूर्वमहर्षिभिः ।
+मण्डूकाख्या गतिश्चैका मर्कटीसञ्ज्ञकाऽपरा ॥ ९६॥
+सिंहावलोकनाख्या च तृतीया परिकीर्तिता ।
+उत्प्लुत्य गमनं विज्ञा मण्डूकाख्यं प्रचक्षते ॥ ९७॥
+पृष्ठतो गमनं नाम मर्कटीसञ्ज्ञकं तथा ।
+वाणाच्च नवपर्यन्तं गतिः सिंहावलोकनम् ॥ ९८॥
+
+96-98. There are three kinds of movements (Gati) of the Rāśhis in the Kalachakra, namely, Mandooki (मण्डूकी), Markati (मर्कटी) and Simhavlokan (सिंहावलोकन). The movement of one sign by jumping over one sign is known as Mandook motion. Backward movement to the previous sign is called Markati gati (गति). The movement of a sign to the 5th and 9th sign is said to be Simhavlokan.
+
+कन्याकर्कटयोः सिंहयुग्मयोर्मण्डूकी गतिः ।
+कर्ककेसरिणोरेवं कथ्यते मर्कटीं गतिः ॥ ९९॥
+
+Page 429
+
+मीनवृश्चिकयोश्चापमेषयोः सैंहिकी गतिः ।
+इति सञ्चिन्त्य विज्ञेयं कालचक्रदशाफलम् ॥ १००॥
+
+99-100. Movement from Virgo to Cancer and from Leo to Gemini is Mandooki gati. Movement from Leo to Cancer is Markati gati, Movement from Pisces to Scorpio and from Sagittarius to Aries is Simhavlokan gati.
+
+*Effects of Dasha of signs as a result of these movements (गति)*
+
+मण्डूकगतिकाले हि सव्ये बन्धुजने भयम् ।
+पित्रोर्वा विषशस्त्राग्निज्वरचोरादिजं भयम् ॥ १०१॥
+केसरीयुग्ममण्डूके मातृमरणमादिशेत् ।
+स्वमृतिं राजभीतिं वा सन्निपातभयं भवेत् ॥ १०२॥
+
+101-102. The effects of the Dasha of the signs with Mandookigati in the savya chakra are distress to friends, relations, parents and elders, and there is likely to be cause for trouble from poison, weapons, thieves and enemies. In the Mandook Dasha of the movement of sign from Leo to Gemini, there is likelihood of the death of the mother or self, trouble from Government (or king) and possibility of brain fever.
+
+मर्कटीगमने सव्ये धनधान्यपशुक्षयः ।
+पितुर्मरणमालस्यं तत्समानां च व मृतिः ॥ १०३॥
+
+103. The effects of the Dasha of sign with Markati gati (गति) in the savya chakra, are loss of wealth. Agricultural products and animals, death of father or an elderly close relation, and feeling of lethargy.
+
+सव्ये सिंहावलोके तु पशुभीतिर्भवेन्नृणाम् ।
+सुहृत्स्नेहादिनाशश्च समानजनपीडनम् ॥ १०४॥
+पतनं वापि कूपादौ विषशस्त्राग्निजं भयम् ।
+वाहनात् पतनं वापि ज्वरार्तिः स्थाननाशनम् ॥ १०५॥
+
+104-105. The effects of the Dasha of the signs with Simhavlokan gati (गति) in the savya chakra are, possibility of injury from animals, loss of amity with friends, distress to near relations, drowning in a well, fall from animals, possibility, of harm from poison, weapons and diseases and destruction of residential dwelling.
+
+मण्डूकगमने वामे स्त्रीसुतादिप्रपीडनम् ।
+ज्वरं च श्वापदाद् भीतिं वदेद् विज्ञः पदच्युतिम् ॥ १०६॥
+मर्कटीगमने वाऽपि जलभीतिं पदच्युतिम् ।
+पितुर्नाशं नृपक्रोधं दुर्गारण्याटनं वदेत् ॥ १०७॥
+
+Page 430
+
+ससिंहवलोकने वामे पदभ्रंशः पितृमृतिः ।
+तत्समानमृतिर्वाऽपि फलमेवं विचिन्तयेत् ॥ १०८॥
+
+106-108. In the Dasha of the signs with the Mandooki gati in the Apsavya chakra, the effects will be distress to wife and conditions and loss of children, possibility of feverish conditions and Joss of position.
+
+In the Dasha of the signs with the Markati gati there may be danger from watery places, loss of position, distress to father, punishment from Government and wandering in the forests.
+
+In the Dasha of signs with the Simhavlokan gati in the Apsavya chakra, there may be destruction of the dwelling and death of father etc.
+
+मीनात् तु वृश्चिके याते ज्वरो भवति निश्चितः ।
+कन्यातः कर्कटे याते भ्रातृबन्धुविनाशनम् ॥ १०९॥
+सिंहात्तु मिथुने याते स्त्रिया व्याधिर्भवेद् ध्रुवम् ।
+कर्कटाच्च हरौ याते वधो भवति देहिनाम् ॥ ११०॥
+पितृबन्धुमृतिं विद्याच्चापान्मेषे गते पुनः ।
+भयं पापखगैर्युक्ते शुभखेटयुते शुभम् ॥ १११॥
+
+109-111: If the movement be from Pisces to Scorpio, the native may suffer from fever. If the movement be from Virgo to Cancer, there may be loss of brothers and kinsmen. If it be from Leo to Gemini, there may be ill health of the wife. If it be from Leo to Cancer, the native may die. If it be from Sagittarius to Aries, there may be death of uncles and similar relations. If the sign be in conjunct ion with a malefic, adverse conditions may be expected in the Dasha of that sign. Favourable effects will be felt in its Dasha if the sign be in conjunction with a benefice.
+
+शुभं वाऽप्यशुभं वाऽपि कालचक्रदशाफलम् ।
+राशिदिक्भागतो वापि पूर्वादिदिग्तभश्ररात् ॥ ११२॥
+तद्दिगावभागे वक्तव्यं तद्दशासमये नृणाम् ।
+यथोपदेशमार्गेण सर्वेषां द्विजसत्तम ॥ ११३॥
+
+112-113. O Brahmin! In the Kalachakra Dasha favourable and unfavourable effects may be predicted after taking into account the directions of the signs and planets.
+
+कन्यातः कर्कटे याते पूर्वभागे महत्फलम् ।
+उत्तरं देशमाश्रित्य शुभा यात्रा भविष्यति ॥ ११४॥
+सिंहात्तु मिथुने याते पूर्वभागं विवर्जयेत् ।
+कार्यान्तेऽपि च नैऋत्यां सुखं यात्रा भविष्यति ॥ ११५॥
+
+Page 431
+<page_number>431</page_number>
+
+कर्कटात् सिंहभे याते कार्यहानिश्च दक्षिणे ।
+दक्षिणां दिशमाश्रित्य प्रत्यागमनं भवेत् ॥ ११६॥
+मीनात्तु वृश्चिके याते उदग् गच्छति सङ्कटम् ।
+चापाच्च मकरे याते सङ्कटं जायते ध्रुवम् ॥ ११७॥
+चापान्मेषे तु यात्रायां व्याधिर्बन्धो मृतिर्भवेत् ।
+वृश्चिके तु सुखं सम्पत् स्त्रीप्राप्तिश्च द्विजोत्तम ॥ ११८॥
+सिंहाच्च कर्कटे याते पश्चिमां वर्जयेद्दिशम् ।
+शुभयोगे शुभं ब्रूयादशुभे त्वशुभं फलम् ॥ ११९॥
+
+114-119. If the movement be from Virgo to Cancer, good results are realised in places located in the East and at that time journeys to the places in the North prove fruitful. Unfavourable effects will be felt in places located in the West and the South. It will be advisable not to undertake journeys in those directions in the Dasha of these signs.
+
+If the movement be from Leo to Gemini, no journey should be undertaken to places located in the East. However, the journeys to the South-West will prove fruitful in the Dasha of those signs if the movement be from Cancer to Leo, the journeys during that period to the South will prove unfavourable and result in loss, and the native has to return from the South to the West.
+
+If the movement be from Pisces to Scorpio, there will be distress if the native goes to the North. The same would happen if the movement be from Sagittarius to Capricorn. There may be ill health, imprisonment or death if the movement be from Sagittarius to Aries. There may be gains of comforts and property and marriage if the movement be from Sagittarius to Scorpio.
+
+It will not be advisable to undertake journeys to the West during the related period if the movement be from Leo to Cancer. But favourable results should be predicted if the signs are in conjunction with benefices and adverse if the conjunction be with malefic.
+
+शूरश्चौरश्च मेषांशे लक्ष्मीवांश्च वृषांशके ।
+मिथुनांशे भवेज्ज्ञानी कर्कांशे नृपतिर्भवेत् ॥ १२०॥
+सिंहांशे राजमान्यश्च कन्यांशे पण्डितो भवेत् ।
+तुलांशे राजमन्त्री स्याद् वृश्चिकांशे च निर्धनः ॥ १२१॥
+चापांशे ज्ञानसम्पन्नो मरकांशे च पापकृत् ।
+कुम्भांशे च वणिक्कर्मा मीनांशे धनधान्यवान् ॥ १२२॥
+
+120-122. According to the above-mentioned Kalachakra the person born in the Amsas of the various signs will be as under: -
+Aries Amsa-Brave and a thief.
+
+Page 432
+<page_number>432</page_number>
+
+Taurus Amsa-Wealthy
+Gemini Amsa-Learned
+Cancer Amsa-King (or like a king)
+Leo Amsa-Respected by king (Government)
+Virgo Amsa--Learned
+Libra Amsa-Minister or Adviser
+Sagittarius Amsa-Sinful
+Aquarius Amsa-Businessman
+Pisces Amsa-Wealthy.
+
+देहो जीवोऽथवा युक्तो रविभौमार्किसिहुभिः ।
+एकैकयोगे मृत्युः स्याद् बहुयोगे तु का कथा ॥ १२३॥
+क्रूरैर्युक्ते तनौ रोगं जीवे युक्ते महद् भयम् ।
+आधी रोगो भवेद् द्वाभ्यामपमृत्युस्तिभिर्भवेत् ॥ १२४॥
+चतुर्भिर्मृतिमापन्नो देहे जीवेऽशुभैर्युते ।
+युगपद्देहजीवौ च क्रूरग्रहयुतौ तदा ॥ १२५॥
+राजचोरादिभीतिश्च मृतिश्चापि न संशयः ।
+वह्निबाधा रवौ ज्ञेया क्षीणेन्दौ च जलाद् भयम् ॥ १२६॥
+कुजे शस्त्रकृता पीडा वायुबाधा बुधे भवेत् ।
+गुल्मबाधा शनौ ज्ञेया राहौ केतौ विषाद् भयम् ॥ १२७॥
+देहजीवगृहे यातो बुधो जीवोऽथवा भृगुः ।
+सुखसम्पत्कराः सर्वे रोगशोकविनाशनाः ॥ १२८॥
+
+123-128. If the Deha or Jeeva Rāśis are be in conjunction with the Sun, Mars, Saturn or Rahu the native will die. Worse results may be expected if the conjunction be with two or all of them. If there be a malefic in Deha sign the native suffers ill health and a malefic in a Jeeva sign will make the native very timid. If the conjunction be with two malefics there will be distress and diseases. Three malefic will cause premature death. Four will cause definite death. if both the Deha and Jeeva signs are occupied by malefic, there will be fear of the king and thieves and death of the native. If the Sun be in the Deha or Jeeva sign, there will be danger from fire. Moon will there cause danger from water, Mars from weapons, Mercury from windy troubles, Saturn from gulma (गुल्म) (a disease), and Rahu and Ketu from poison. If the Deha Jeeva signs are occupied by Mercury, Jupiter and Venus, the native will be wealthy and will enjoy all kinds of comforts and good health. Mixed results may be expected if the signs are occupied by both benefices and malefic.
+
+मिश्रगृहैश्च संयुक्ते मिश्रं फलमवाप्नुयात् ।
+
+<page_number>Page 433</page_number>
+
+पापक्षेत्रदशाकाले देहजीवौ तु दुःखितौ ।
+शुभक्षेत्रदशाकाले शुभं भवति निश्चितम् ॥ १२९॥
+शुभयुक्ताशुभक्षेत्रदशा मिश्रफला स्मृता ।
+क्रूरयुक्तशुभक्षेत्रदशा मिश्रफला तथा ॥ १३०॥
+
+129-130. In the Dasha of the signs owned by malefics the body and soul will be in distress. The effects will be favourable in the Dasha of the signs owned by benefices. If a malefic sign is occupied by a benefice planet or if a benefice sign is occupied by a malefic planet, the effects will be of a mixed nature.
+
+*Effects of Kalachakra Dasha of the signs in the Ascendant and other houses.*
+
+जनानां जन्मकाले तु यो राशिस्तनुभावगः ।
+तस्य चक्रदशाकाले देहारोग्यं सुखं महत् ॥ १३१॥
+शुभे पूर्णसुखं पापे देहे रोगादिसम्भवः ।
+स्वोच्चादिगतखेटाढ्ये राज्यमानधनाप्तयः ॥ १३२॥
+
+131-132. In the Kalachakra Dasha of the sign in the Ascendant (Lagna Rāśhi) the body remains healthy and the native spends a life with many kinds of comforts. If that sign be a benefice one, the good effects are realised fully. If it be a malefic sign there is likelihood of ill health. If a planet in exaltation or in its own sign occupies the Ascendant, the native is respected by the king or government and acquires wealth.
+
+धनभावे च यो राशिस्तस्य चक्रदशा यदा ।
+तदा सुभोजनं पुत्रस्त्रिसुखं च धनाप्तयः ॥ १३३॥
+विद्याप्तिर्वाक्पटुत्वं च सुगोष्ठ्या कालयापनम् ।
+शुभर्क्षे फलमेवं स्यात् पापभे फलमन्यथा ॥ १३४॥
+
+133-134. In the Chakra Dasha of the sign in the second house, the native receives good food, enjoys happiness of wife and children, gains wealth, achieves progress in the educational sphere, becomes a clever conversationalist and moves in good society. If the sign be a benefice, good effects are realised in full, otherwise the effects would be of a mixed nature.
+
+तृतीयभावराशेस्तु कालचक्रदशा यदा ।
+तदा भ्रातृसुखं शौर्यं धैर्यं चापि महत्सुखम् ॥ १३५॥
+स्वर्णाभरणवस्त्राप्तिः सम्मानं राजसंसदि ।
+शुभर्क्षे फलमेवं स्यात् पापर्क्षे फलमन्यथा ॥ १३६॥
+
+135-136. Happiness from co-born, valour, patience, comforts, acquisition of gold, ornaments and clothes and recognition by the king or government, are the effects
+
+<page_number>Page 434</page_number>
+
+in the Kalachakra Dasha of the sign in the third house. If the sign be a benefice, the good results are realised in full, otherwise adverse effects may also be experienced.
+
+सुखभावगतर्क्षस्य कालचक्रदशा यदा ।
+तदा बन्धुसुखं भूमिगृहराज्यसुखाप्तयः ॥ १३७॥
+आरोग्यमर्थलाभश्च वस्त्रवाहनजं सुखम् ।
+शुभर्क्षे शोभनं ज्ञेयं पापभे फलमन्यथा ॥ १३८॥
+
+137-138. Good relations with kinsmen, acquisition of land, house or kingdom, conveyances and clothes and enjoyment of sound health, are the effects of the Chakra Dasha of the sign in the fourth. house. If the sign be a benefice one, the good effects are realised in full. If it be a malefic sign adverse results are also experienced.
+
+सुतभावगतर्क्षस्य कालचक्रदशा यदा ।
+सुतस्त्रीराज्यसौख्याप्तिरारोग्यं मित्रसङ्गमः ॥ १३९॥
+विद्याबुद्धियशोलाभो धैर्यं च विक्रमोदयः ।
+शुभराशौ शुभं पूर्णं पापर्क्षे फलमन्यथा ॥ १४०॥
+
+139-140. Being blessed with wife and children, favours from Government, enjoyment of sound health, good relations with friends, achievement of fame, good progress in the educational sphere, patience and valour, are the effects of the Chakra Dasha of the sign in the fifth house. If the sign be a benefice one the good results are enjoyed in full. If the sign be a malefic one, adverse effects are also experienced.
+
+रिपुभावगतर्क्षस्य कालचक्रदशा यदा ।
+तदा चोरादिभूपाग्निविषशस्त्रभयं महत् ॥ १४१॥
+प्रमेहगुल्मपाण्ड्वादिरोगाणामपि सम्भवः ।
+पापर्क्षे फलमेवं स्यात् शुभर्क्षे मिश्रमादिशेत् ॥ १४२॥
+
+141-142. Danger from the king (government), fire and weapons and possibility of suffering from diabetes, Gulma and jaundice are the effects in the Chakra Dasha of the sign in the sixth house. If the sign be a malefic one, the above adverse effects will be experienced in full. There will be some mitigation of evil effects in the case of a benefice sign.
+
+जायाभावगतर्क्षस्य कालचक्रदशा यदा ।
+तदा पाणिग्रहः पत्नीपुत्रलाभादिकं सुखम् ॥ १४३॥
+कृषियोधनवस्त्राप्तिर्नृपपूजा महद्यशः ।
+शुभराशौ फलं पूर्णं पापराशौ च तद्दलम् ॥ १४४॥
+
+<page_number>Page 435</page_number>
+
+143-144. Marriage, conjugal happiness, being blessed with children, gain of agricultural products, cows and clothes, favours and recognition from the king (government) and achievement of fame, are the effects in the Chakra Dasha of the sign in the seventh house. The beneficial results will be experienced in full if the sign be a benefice one. Meagre good effects will be realised in the case of a malefic sign.
+
+मृत्युभावस्थितर्क्षस्य कालचक्रदशा तदा ।
+स्थाननाशं महद् दुःखं बन्धुनाशं धनक्षयम् ॥ १४५॥
+दारिद्र्यमन्नविद्वेषमरिभीतिं च निर्दिशेत् ।
+पापराशौ फलं पूर्णं शुभराशौ च तद्दलम् ॥ १४६॥
+
+145-146. Destruction of residential house, distress, loss of wealth, poverty and danger from enemies, are the effects of the Chakra Dasha of the sign in the eighth house. The adverse effects will be realised in full if the sign be a malefic one, some mitigation in evil effects may be expected in the case of a benefice sign.
+
+धर्मभावगतर्क्षस्य कालचक्रदशा यदा ।
+तदा पुत्रकलत्रार्थकृषिगेहसुखं वदेत् ॥ १४७॥
+सत्कर्मधर्मसंसिद्धिं महज्जनपरिग्रहम् ।
+शुभराशौ शुभं पूर्णं पापराशौ च तद्दलम् ॥ १४८॥
+
+147-148. Felicity in respect of wife, children. house, agricultural activities, performance of good and pious deeds, progress in religious inclinations and privilege of moving in the society of great religious leaders, are the effects in Chakra Dasha of the sign in the ninth house (Dharma Bhava). The good results will be realised in full in the case of a benefice sign. Very meagre good effects will be experienced in the event of the sign being a malefic one.
+
+कर्मभावगतर्क्षस्य कालचक्रदशा यदा ।
+राज्याप्तिर्भू पसम्मानं पुत्रदारादिजं सुखम् ॥ १४९॥
+सत्कर्मफलमैश्वर्यं सद्गोष्ठ्या कालयापनम् ।
+शुभराशौ फलं पूर्णं पापराशौ च मिश्रितम् ॥ १५०॥
+
+149-150. Acquisition of kingdom (very high position in government), recognition from the king (government), happiness from wife and children, success in ventures and performance of pious deeds, are the effects in the Chakra Dasha of the sign in the tenth house (Karma Bhava). The good results will be realised in full in the case of a benefice sign. Good effects will be few in the event of a sign being malefic.
+
+लाभभावस्थितर्क्षस्य कालचक्रदशा यदा ।
+पुत्रस्त्रीबन्धुसौख्याप्तिर्भू पप्रीतिर्महत्सुखम् ॥ १५१॥
+
+Page 436
+
+धनवस्त्राप्तिरारोग्यं सतां सङ्गश्च जायते ।
+शुभराशौ फलं पूर्णं पापराशौ च खण्डितम् ॥ १५२॥
+
+151-152 Felicity from wife, children and kinsmen, receipt of favours from government, acquisition of wealth and clothes and association with good people, are the effects in the Chakra Dasha of the sign in the eleventh house (Labha Bhava). The good effects will be enjoyed in full in the case of a benefice sign. Very little good will happen if the sign be a malefic one.
+
+व्ययभावगतर्क्षस्य कालचक्रदशा तदा ।
+उद्योगभङ्गमालस्यं देहपीडां पदच्युतिम् ॥ १५३॥
+दारिद्र्यं कर्मवैफल्यं तथा व्यर्थव्ययं वदेत् ।
+पापराशौ फलं त्वेवं शुभराशौ च तद्दलम् ॥ १५४॥
+
+153-154. Failure in efforts and ventures, pain in the body, loss of position, poverty and unnecessary expenditures are the effects in the Kalachakra Dasha of the sign in the twelfth house (Vyaya Bhava). The adverse effects will be experienced in full in the case of a malefic sign. Some good may happen if the sign be a benefice.
+
+Notes: A sign owned by a benefice planet is treated as benefice and that owned by a malefic as malefic.
+
+As described above the effects of Kalachakra Dasha of the signs in the 6<sup>th</sup>, 8<sup>th</sup> and 12<sup>th</sup> houses are adverse and they are favourable for the signs in the other houses. The Dasha of the signs with Mandooki, Markati and Simhavlokan movements (gati) are un favourable and the Dasha of the other signs are favourable.
+
+लग्नादिव्ययपर्यन्तं भानां चरदशां ब्रुवे ।
+तस्मात् तदीशपर्यन्तं सङ्ख्यामत्र दशां विदुः ॥ १५५॥
+मेषादित्रित्रिभैज्ञेयं पदमोजपदे क्रमात् ।
+दशाब्दानयने कार्या गणना व्युत्क्रमात् समे ॥ १५६॥
+
+155-156. Now I shall describe to you the Chara Dasha of the signs (Rāśhis) of the twelve houses. In this Dasha system the number of years of Dasha is reckoned from the Rashi up to the house in which its lord is posited. The peculiar feature of this system is that every three signs from Aries etc. have four Padas. For the odd (1,3) Padas, the counting is done from Rashi onwards up to the Rashi in which its lord is housed. For the even Padas (2, 4) this counting is done in the reverse order.
+
+वृश्चिकाधिपती द्वौ च केतुभौमौ स्मृतौ द्विज ।
+शनिराहु च कुम्भस्य स्वामिनौ परिकीर्तितो ॥ १५७॥
+
+157. In this system Mars and Ketu are both lords of Scorpio. Similarly, Saturn and Rahu are lords of Aquarius.
+
+Page 437
+
+द्विनाथक्षेत्रयोरत्र क्रियते निर्णयोऽधुना ।
+द्वावेवाधिपती विप्र युक्तौ स्वर्क्षे स्थितौ यदि ॥ १५८॥
+वर्षं द्वादशकं तत्र न चेदेकादि चिन्तयेत् ।
+एकः स्वक्षेत्रयोऽन्यस्तु परत्र यदि संस्थितः ॥ १५९॥
+तदाऽन्यत्र स्थितं नाथं परिगृह्य दशां नयेत् ।
+द्वावप्यन्यर्क्षगौ तौ चेत् तयोर्मध्ये च यो बली ॥ १६०॥
+तत एव दशा ग्राह्या क्रमाद् वोत्क्रमतो द्विजः ।
+बलस्याऽत्र विचारे स्यादग्रहात् सग्रहो बली ॥ १६१॥
+द्वावेव सग्रहौ तौ चेत् बली तत्राधिकग्रहः ।
+ग्रहयोगसमानत्वे ज्ञेयं राशिबलाद् बलम् ॥ १६२॥
+ज्ञेयाश्चरस्थिरद्वन्द्वाः क्रमतो बलशालिनः ।
+राशिसत्त्वसमानत्वे बहुवर्षो बली भवेत् ॥ १६३॥
+एकः स्वोच्चगतश्चाऽन्यः परत्र यदि संस्थितः ।
+गृह्णीयादुच्चखेटस्थं राशिमन्यं विहाय वै ॥ १६४॥
+उच्चखेटस्य सद्भावे वर्षमेकं च निक्षिपेत् ।
+तथैव नीचखेटस्य वर्षमेकं विशोधयेत् ॥ १६५॥
+एवं सर्वं समालोच्य जातकस्य फलं वदेत् ॥ १६६॥
+
+158-166. Now I will tell you about the working out of the Dasha years or Scorpio and Aquarius. If both the lords of the two Rāśhis - Scorpio and Aquarius-are posited in their own rāśhis, their Dasha, will be of 12 years. Otherwise the Dasha will be of the number of years, indicated by the number counted from that rashi to the rashi occupied by its lord. If one planet be in his own sign and the other in any other sign, the Dasha will be of the number of years counted from the above first sign to the Other. If the lords are in different signs the counting is to be done up to the sign which is stronger. The sign which has a planet posited in it, is considered more powerful than the sign without a planet in it. If both be with planets in them, the one with more planets would be considered more powerful. If both signs. are housed by an equal number of planets, the strength of the sign itself should be taken into account. The principle for considering the strength (बल) of the sign is that the fixed sign is considered stronger than the movable one and the dual sign is considered more powerful than the fixed sign. If there be equality in the strength of the signs, then to determine the number of years of Dasha, counting should be done up to the sign with bigger number. If one sign be occupied by a planet in exaltation, the counting should be done up to that sign only. In addition, 1(one) should be added in the number of years in the case of sign with an exalted planet and 1 (one) should be deducted from the number of years in
+
+<page_number>Page 438</page_number>
+
+the case of the sign with a planet in debilitation. The prediction should be made after calculating the Dasha in this manner.
+
+**क्रमादुत्क्रमतो वाऽपि धर्मभावपदक्रमात् ।**
+**लग्नराशिं समारभ्य विज्ञश्चरदशां नयेत् ॥ १६७॥**
+
+167: If the sign in the ninth house from the Ascendant be in an odd Pada, the counting should be from the sign in the Ascendant onwards. The counting would be in the reverse order if the Pada be even. The Dasha of signs have to be fixed keeping this in view.
+
+Example:
+
+<table>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Mars</td>
+        <td>Moon<br/>Rahu</td>
+        <td></td>
+    </tr>
+    <tr>
+        <td colspan="5">Lagna<br/>Mercury<br/>Jupiter Venus</td>
+    </tr>
+    <tr>
+        <td>Sun</td>
+        <td>Ketu</td>
+        <td colspan="3"></td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Saturn</td>
+        <td> </td>
+        <td> </td>
+        <td></td>
+    </tr>
+  </tbody>
+</table>
+
+In the above Libra is the sign in the 9th house in an odd Pada. Amongst the lords of the Ascendant Saturn and Rahu, Rahu is associated with a planet. Therefore, Rahu is more powerful than Saturn. Therefore, counting should be done up to Rahu. Aquarius is in even Pada, therefore, counting has to be done from Aquarius up to Rahu in the reverse order by which the Chara Dasha for Aquarius would come to 8 years.
+
+Aries is in odd Pada. Therefore, the Chara Dasha for Aries will be one year. The Dasha of other signs should be calculated in the same manner.
+
+### Illustrative Table
+
+<table>
+  <tbody>
+    <tr>
+        <td>Signs</td>
+        <td>Aquarius</td>
+        <td>Pisces</td>
+        <td>Aries</td>
+        <td>Taurus</td>
+        <td>Gemini</td>
+        <td>Cancer</td>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>8</td>
+        <td>1</td>
+        <td>1</td>
+        <td>9</td>
+        <td>8</td>
+        <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 439
+
+<table>
+  <thead>
+    <tr>
+        <th>Signs</th>
+        <th>Leo</th>
+        <th>Virgo</th>
+        <th>Libra</th>
+        <th>Scorpio</th>
+        <th>Sagittarius</th>
+        <th>Capricorn</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Dasha Years</td>
+        <td>7</td>
+        <td>7</td>
+        <td>4</td>
+        <td>6</td>
+        <td>2</td>
+        <td>5</td>
+    </tr>
+  </tbody>
+</table>
+
+After the expiry of these Dasha once, Aquarius will again become the starting point for the Dasha again.
+
+*Sthira Dasha*
+
+> अथाऽहं सम्प्रवक्ष्यामि स्थिरसञ्ज्ञां दशां द्विज ।
+> चरे सप्त स्थिरे चाऽष्टौ द्वन्द्वे नव समाः स्मृताः ॥ १६८॥
+> स्थित्वाच्च दशाब्दानां स्थिराख्येति निगद्यते ।
+> ब्रह्मखेटाश्रितर्क्षादिदवशेयं परिवर्तते ॥ १६९॥
+
+168-169. The Sage Said-Now I am going to describe the Sthira Dasha. In this Dasha system 7 years, 8 years and 9 years, are the Dasha spans of the movable (चर), fixed (स्थिर) and dual (द्विस्वाभाव) signs in that order. In this system, the Dasha of the 12 signs begins from the Brahma Grahashrit rashi. The Dasha are counted onwards from the odd signs and in the reverse order from the even signs.
+
+> योऽसौ ब्रह्मग्रहः प्रोक्तः कथं स ज्ञायते मुने ।
+> इति स्पष्टतरं ब्रूहि कृपाऽस्ति यदि ते मयि ॥ १७०॥
+> षष्ठाष्टव्ययनाथेषु यो बली विषमर्क्षगः ।
+> पृष्ठस्थितो भवेद् ब्रह्मा बलिनो लग्नजाययोः ॥ १७१॥
+> कारकादष्टमेशो वा ब्रह्माऽप्यष्टभावगः ।
+> शनौ पाते च ब्रह्मत्वे ब्रह्मा तत्षष्ठखेचरः ॥ १७२॥
+> बहवो लक्षणक्रान्ता ज्ञेयस्तेष्वधिकांशकः ।
+> अंशसाम्ये बलाधिक्याद् विज्ञेयो ब्रह्मखेचरः ॥ १७३॥
+
+170-173. Maitreya said--O great Sage I now please, enlighten me how the Brahma Graha is picked out in a chart.
+
+The Sage said-From amongst the lord of the 6th, the 5th and the 12th the planet who may possess the greatest strength and be in the Ascendant or the 7th with strength, the one posited in an odd sign within sixth house from the house concerned, is called the Brahma Graha (ब्रह्म ग्रह). The lord of the 8th house in the 8th is also accepted as Brahma Graha. If Saturn or Rahu Ketu obtain Brahmatva (ब्रह्मत्व - qualifications of Brahma Graha), they become Brahma Graha. If a number of planets obtain Brahmatva, the one with largest number of degrees would become Brahma Graha. If there is parity in the degrees of such planets, the most powerful amongst them would become Brahma Graha.
+
+<page_number>Page 440</page_number>
+
+Note: If the lord of the 8th is in the 8th, he would be Brahma Graha. Other planets posited in the 8th houses are treated as Brahma Grahas. If there be no planet in the 8th, the planet in an odd sign within 6 signs from the Ascendant or the 7th would become Brahma Graha. If a number of planets qualify for this position, the one with more degrees should be taken as Brahma Graha. The actual degrees of Rahu would be those which are arrived at after deducting from 30.
+
+<table>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Mars</td>
+        <td>Moon<br/>Rahu</td>
+    </tr>
+    <tr>
+        <td>Lagna<br/>Mercury<br/>Jupiter Venus</td>
+        <td colspan="2"> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Sun</td>
+        <td colspan="2"> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Ketu</td>
+        <td>Saturn</td>
+        <td> </td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+**Graha Spast (Longitudes of planets)**
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>R</th>
+        <th>D</th>
+        <th>M</th>
+        <th>S</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Sun</td>
+        <td>9</td>
+        <td>29</td>
+        <td>36</td>
+        <td>53</td>
+    </tr>
+    <tr>
+        <td>Moon</td>
+        <td>2</td>
+        <td>22</td>
+        <td>6</td>
+        <td>58</td>
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>1</td>
+        <td>0</td>
+        <td>56</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Mercury</td>
+        <td>10</td>
+        <td>13</td>
+        <td>6</td>
+        <td>26</td>
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>10</td>
+        <td>13</td>
+        <td>41</td>
+        <td>58</td>
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>10</td>
+        <td>20</td>
+        <td>4</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>Saturn</td>
+        <td>7</td>
+        <td>13</td>
+        <td>24</td>
+        <td>27</td>
+    </tr>
+    <tr>
+        <td>Rahu</td>
+        <td>2</td>
+        <td>13</td>
+        <td>55</td>
+        <td>34</td>
+    </tr>
+    <tr>
+        <td>Ascendant</td>
+        <td>10</td>
+        <td>16</td>
+        <td>28</td>
+        <td>5</td>
+    </tr>
+  </tbody>
+</table>
+
+Rahu's degrees etc. after deducting from 30 would be 16°-4'-26".
+Here it may be mentioned that some learneds in Hindu Astrology adopt the method of counting from the Sun onwards while others follow the system of counting
+
+<page_number>Page 441</page_number>
+
+from Atmakaraka onwards. We are of the view that the system of reckoning from Atmakaraka onwards is more logical and practicable in this Dasha system.
+
+In accordance with the system described in the chapter dealing with the Atmakaraka, the Sun here has traversed the maximum number of degrees, will be Atmakarka and Venus who comes next with degrees, will be Amatya (अमात्य). After that comes Rahu, Karaka for brother, Jupiter Karaka for mother, Saturn Karaka for father, Mercury Karaka for son. Moon Karaka for ghati and Mars Karaka for wife,
+
+### Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Atmakaraka</th>
+        <th>Amatya</th>
+        <th>Brother</th>
+        <th>Mother</th>
+        <th>Father</th>
+        <th>Son</th>
+        <th>Gnati</th>
+        <th>Wife</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Sun</td>
+        <td>Venus</td>
+        <td>Rahu</td>
+        <td>Jupiter</td>
+        <td>Saturn</td>
+        <td>Mercury</td>
+        <td>Moon</td>
+        <td>Mars</td>
+    </tr>
+  </tbody>
+</table>
+
+There is no planet in the 8th house but there are three benefices in the Ascendant and they aspect the 7th house. Therefore, Ascendant would be treated as the strongest. Counting backwards up to six signs from the Ascendant, we find that the lord of the 8th Mercury occupies the odd sign Aquarius. Thus, lords of the Dasha of the 12 signs would be from Aquarius onwards.
+
+### illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Aquarius</th>
+        <th>Pisces</th>
+        <th>Aries</th>
+        <th>Taurus</th>
+        <th>Gemini</th>
+        <th>Cancer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>8</td>
+        <td>9</td>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <th>Leo</th>
+        <th>Virgo</th>
+        <th>Libra</th>
+        <th>Scorpio</th>
+        <th>Sagittarius</th>
+        <th>Capricorn</th>
+    </tr>
+    <tr>
+        <td>8</td>
+        <td>9</td>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+        <td>7</td>
+    </tr>
+  </tbody>
+</table>
+
+**Yogardha Dasha**
+
+योगाधे च दशामानं द्वयोयोगाधवसन्तम्मिम् ।
+लग्नसप्तमप्राण्याद्वददवशेयं च प्रर्िविे ॥ १७४॥
+
+174. The spans of Dasha of the signs in the Yogardha Dasha system are half of the total of the of Chara and Sthira Dasha. The Dasha will commence from the sign of the Ascendant or the seventh house whichever is stronger. The order of the Dasha of the 12 signs will be counted onwards if the opening Dasha sign is an odd one. If it be an even sign the Dasha will be in the reverse order.
+
+Example: It will be seen that in the birth chart given earlier the sign of the Ascendant is stronger than the sign of the 7th house. It is an odd sign. So, the Dasha will start from Aquarius onwards. The Chara Dasha of Aquarius is of 8 years and Sthira Dasha is also of 8 years. The Dasha of Aquarius in the Yogardha Dasha system will consequently be of 8 years (½ of 8+8). The Chara Dasha of Pisces is one year and Sthira Dasha is of 9 years. Thus, the Dasha of Pisces here will be of 5 years (½ of 1 +9). The Dasha of the remaining signs may be worked out in the same manner.
+
+Page 442
+
+# Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sign</th>
+        <th>Aquarius</th>
+        <th>Pisces</th>
+        <th>Aries</th>
+        <th>Taurus</th>
+        <th>Gemini</th>
+        <th>Cancer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Dasha Years</td>
+        <td>8</td>
+        <td>5</td>
+        <td>4</td>
+        <td>8½</td>
+        <td>8½</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <th>Sign</th>
+        <th>Leo</th>
+        <th>Virgo</th>
+        <th>Libra</th>
+        <th>Scorpio</th>
+        <th>Sagittarius</th>
+        <th>Capricorn</th>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>8</td>
+        <td>8</td>
+        <td>5½</td>
+        <td>7</td>
+        <td>5½</td>
+        <td>4½</td>
+    </tr>
+  </tbody>
+</table>
+
+**Kendradi Dasha (केन्द्रादि दशा)**
+
+**लग्नसप्तमयोर्मध्ये यो राशिशर्बलवान् भवेत् ।**
+**ततः केन्द्रादिसंस्थानां राशीनाञ्च बलक्रमात् ॥ १७५॥**
+**कारकादपि राशीनां खेटानां चैवमेव हि ।**
+**दशाब्दाश्चैवज्ञेयाः खेटानां च स्वभावधि ॥ १७६॥**
+
+175-176. In this system, there are Dasha of fixed signs in the Kendra etc. from the Ascendant or the 7th house, whichever is stronger. If the Ascendant or the 7th with strength be in an odd sign the Kendra etc. are counted in the onward order. If it be in an even sign the counting will be in the backward or reverse order. In them also the Dasha would be in the order of comparative strength of the signs. The order of Dasha would be the same as reckoned from the Atmakaraka. The spans of Dasha would be the same as they are in the Chara Dasha. In Calculating the years of Dasha of planets counting is done from the planet to his own sign. The years of Dasha would be the number arrived at by counting up to the sign of the planet which is stronger or more in number.
+
+Note: Under this system Dasha are of two kinds - namely, Lagna Kendradi (लग्न केन्द्रादि) and Atmakaraka Kendradi (आत्म कारक केन्द्रादि). There are also Kendradi Rashi Dasha (केन्द्रादि राशि दशा) or Kendradi Graha Dasha (केन्द्रादि ग्रह दशा) in both the Dasha system mentioned above.
+
+Example: See the birth chart given earlier. Amongst the Ascendant Aquarius and the 7th Leo, the Ascendant is stronger Therefore, the first Dasha will be of the Ascendant and thereafter of its Kendra signs - Taurus, Leo and Scorpio. In the order of the comparative strength the Dasha will be of Taurus, Scorpio and Leo. In the Panaphara houses (2, 5, 8, 11) from amongst Pisces, Gemini, Virgo and Sagittarius, in order of comparative strength the Dasha will be first of Gemini and then of Sagittarius, Pisces and Virgo. In the Apoklima houses from amongst Aries, Cancer, Libra and Capricorn, in order of comparative strength, the first Dasha will be of Capricorn and thereafter of Aries, Cancer and Libra.
+
+Dasha years-As indicated in dealing with Chara Dasha Aquarius is in an even Pada. Consequently, counted backwards from its lords Saturn to Rahu the number is
+
+<page_number>Page 443</page_number>
+
+more. Therefore, the Dasha will be of 8 years. The years of Dasha of other sign, may be calculated in the same manner.
+
+### Illustrative Table
+
+<table>
+  <tbody>
+    <tr>
+        <td>Sign</td>
+        <td>Aquarius</td>
+        <td>Taurus</td>
+        <td>Scorpio</td>
+        <td>Leo</td>
+        <td>Gemini</td>
+        <td>Sagittarius</td>
+    </tr>
+    <tr>
+        <td>Dasha years</td>
+        <td>8</td>
+        <td>6</td>
+        <td>6</td>
+        <td>7</td>
+        <td>8</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>Sign</td>
+        <td>Pisces</td>
+        <td>Virgo</td>
+        <td>Capricorn</td>
+        <td>Aries</td>
+        <td>Cancer</td>
+        <td>Libra</td>
+    </tr>
+    <tr>
+        <td>Dasha years</td>
+        <td>1</td>
+        <td>7</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+    </tr>
+  </tbody>
+</table>
+
+Similarly, amongst Atmakaraka Sun and his 7<sup>th</sup> Cancer. the sign Capricorn occupied by the Atmakaraka is stronger. This is an even sign. Consequently, at first there will be Dasha of Capricorn etc. Kendra signs in the order of their strength. Thereafter by going in the reverse order there will be Dasha of Apoklima signs. After that will come the Dasha of Scorpio and other Panaphara signs in the order of their strength.
+
+Example of Atmakaraka Kendradi Graha Dasha
+
+The Atmakaraka is the Sun in Capricorn. Capricorn is an even sign. Consequently, the planets occupying Kendra. Apoklima and Panaphara houses will have their Dasha in the reverse order according to their strength. Capricorn is occupied by the Sun only, the first Dasha will, therefore, be of the Sun There are no planets in Kendras to him (signs 7, 4, 1). In Apoklima (signs 9, 3) are the Moon, Rahu and Ketu. Amongst them in the order of strength, the Dasha lords will be Rahu, Ketu and the Moon. In Panaphara houses (signs 8, 2, 11) in the order of strength the Dasha will be of Venus, Jupiter, Mercury, Mars and Saturn. The span of Dasha will be equal to the number up to the own sign of the planet concerned (in the onward and reverse orders). Here the Atmakaraka Sun is in an even sign. Therefore, by counting up to his own sign Leo in the reverse order the Dasha of the Sun will be of 5 years. The Dasha years of the other planets may be calculated in the same manner.
+
+**द्विराश्यधिपक्षेत्रस्य गणयेदुभयावधि ।**
+**उभयोर्धिक सङ्ख्या कारकस्य दशा समाः ॥ १७७॥**
+
+177. If a planet owns two signs (except the Sun and the Moon and barring Rahu and Ketu, all the planets own two signs), the Dasha years will be equal to the number which is greater when counted from the sign occupied by him.
+
+**Karaka Dasha**
+
+**आत्मकारकमार्भ्य कारकाख्यदशा क्रमात् ।**
+
+Page 444
+<page_number>444</page_number>
+
+# लग्नात् कारकपर्यन्तं सङ्ख्यामत्र दशां विदुः ॥ १७८॥
+
+178. The system under which the first Dasha is of the Atmakaraka and the subsequent Dasha are of the remaining 7 karakas in their order is known as Karaka Dasha. In this system, the Dasha years are equal to the number of signs counted from the Ascendant up to the Karaka concerned.
+
+Example: The Atmakaraka is the Sun. He is in the 12th to the Ascendant. There is thus a difference of 11 signs between the Atmakaraka and the Ascendant. Therefore, his Dasha will be of 11 years. After this comes Amatya Karaka Venus. According to the principle “वर्षं द्वादशं तत्र” etc. the Dasha of Venus will be of 12 years. The Dasha of other Karakas have to be worked out in the same manner.
+
+## Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Atma</th>
+        <th>Atmatya</th>
+        <th>Brother</th>
+        <th>Mother</th>
+        <th>Father</th>
+        <th>Son</th>
+        <th>Gnati</th>
+        <th>Wife</th>
+    </tr>
+    <tr>
+        <th>Sun</th>
+        <th>Venus</th>
+        <th>Rahu</th>
+        <th>Jupiter</th>
+        <th>Saturn</th>
+        <th>Mercury</th>
+        <th>Moon</th>
+        <th>Mars</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>11 Years</td>
+        <td>12 Years</td>
+        <td>4 Years</td>
+        <td>12 Years</td>
+        <td>9 Years</td>
+        <td>12 Years</td>
+        <td>4 Years</td>
+        <td>3 Years</td>
+    </tr>
+  </tbody>
+</table>
+
+## Mandooka Dasha
+
+मण्डूकापरपर्याया त्रिकूटाख्यदशा द्विज ।
+लग्नसप्तमयोर्मध्ये यो राशर्बलवान् भवेत् ॥ १७९॥
+ततः क्रमेणौजराशौ समे नेया तथोऽत्क्रमात् ।
+त्रिकूटानां च विज्ञेयाः स्थिरवच्च दशा समाः ॥ १८०॥
+
+179-180. Under this system, the Dasha commences from the Ascendant or the 7th house whichever is stronger. If the sign of commencement is an odd sign the Dasha of 3 Moveable signs, 3 Fixed signs and 3 Dual signs will be counted in the onwards order. They will be in the reverse order in the case of an even sign. In this system, the Dasha years will be the same as in Sthira Dasha system (7 years for Movable signs, 8 years for Fixed signs and 9 years for Dual signs). In this system, every Dasha is of the next 3rd sign (after leaving out two signs). For example, after Aquarius Dasha comes the Dasha of Taurus after leaving out Pisces and Aries. After Pisces Dasha comes the Dasha of Gemini after leaving out Aries and Taurus. It is for this reason that this system has been named as Mandooka Dasha.
+
+Example-In the birth chart given earlier, the Ascendant is stronger than the 7th. The sign of the Ascendant is odd and Fixed. Consequently, the first Dasha will be of Aquarius followed by the Dasha of the other Fixed signs Taurus, Leo and Scorpio 4 Dual signs and four Movable signs.
+
+## Illustrative Table
+
+Page 445
+
+<table>
+  <tbody>
+    <tr>
+        <td>Sign</td>
+        <td>Aquarius</td>
+        <td>Taurus</td>
+        <td>Leo</td>
+        <td>Scorpio</td>
+        <td>Pisces</td>
+        <td>Gemini</td>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+        <td>9</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Sign</td>
+        <td>Virgo</td>
+        <td>Sagittarius</td>
+        <td>Aries</td>
+        <td>Cancer</td>
+        <td>Libra</td>
+        <td>Capricorn</td>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>9</td>
+        <td>9</td>
+        <td>7</td>
+        <td>7</td>
+        <td>7</td>
+        <td>7</td>
+    </tr>
+  </tbody>
+</table>
+
+## Shoola Dasha
+
+निर्याणस्य विचारार्थं कैश्चिच्छूलदशा स्मृता ।
+लग्नसप्तमतो मृत्युभयोर्यो बलवान् भवेत् ॥ १८१॥
+तदादिविषमे विप्र क्रमादुत्क्रमतः समे ।
+दशाब्दाः स्थिरवत्तत्र बलिमारकभे मृतिः ॥ १८२॥
+
+181-182. Some learneds have designed the Shoola Dasha for determining the time of death. In this system, the Dasha commences from the 2nd or the 8th house whichever is stronger. If the sign be an odd one, the order of the Dasha of the signs will be onwards. It will be backwards in the case of an even sign. The Dasha years in this system are as adopted for the Sthira Dasha. There is possibility of the death in Dasha of the Maraka (killer) sign which has greater strength.
+
+Example-See for example birth chart given earlier. There are no planets in the 2nd or 8th. But the lord of the 2nd from the Ascendant (Jupiter) is stronger than the lord of the 8th (Mercury). Consequently, the Dasha of the 12 signs will commence from Pisces in the reverse order.
+
+### Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sign</th>
+        <th>Pisces</th>
+        <th>Aquarius</th>
+        <th>Capricorn</th>
+        <th>Sagittarius</th>
+        <th>Scorpio</th>
+        <th>Libra</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Dasha Years</td>
+        <td>9</td>
+        <td>8</td>
+        <td>7</td>
+        <td>9</td>
+        <td>8</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <th>Sign</th>
+        <th>Virgo</th>
+        <th>Leo</th>
+        <th>Cancer</th>
+        <th>Gemini</th>
+        <th>Taurus</th>
+        <th>Aries</th>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>9</td>
+        <td>8</td>
+        <td>7</td>
+        <td>9</td>
+        <td>8</td>
+        <td>7</td>
+    </tr>
+  </tbody>
+</table>
+
+## Trikona Dasha
+
+जन्मलग्नत्रिकोणेपु यो राशिर्बलवान् भवेत् ।
+तमाभ्यं नयेद् धीमान् चरपर्यायवद् दशाम् ॥ १८३॥
+क्रमादुत्क्रमतो ग्राह्यं त्रिकोणं विषमे समे ।
+त्रिकोणाख्यदशा प्रोक्ता समा नाथावसानकाः ॥ १८४॥
+
+<page_number>Page 446</page_number>
+
+183-184. In this system, the first Dasha Commences from the strongest amongst the signs in trine (त्रिकोण) to the Ascendant (1, 5, 9). The Dasha system is similar to the Chara Dasha. Here also the Dasha of the signs will be in the onwards order in the case of odd signs and in the reverse order in the case of even. The Dasha years will be similar to that of Chara Dasha have been named Trikona because of the commencement of the Dasha from the signs in Trine.
+
+Example—Refer to the birth chart given earlier. Amongst the Ascendant, 5th and 9th, the Ascendant is the strongest. Therefore, the order of the Dasha will be Aquarius, Gemini, Libra, Pisces, Cancer, Scorpio, Aries. Leo Sagittarius, Taurus, Virgo, Capricorn.
+
+## Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sign</th>
+        <th>Aquarius</th>
+        <th>Gemini</th>
+        <th>Libra</th>
+        <th>Pisces</th>
+        <th>Cancer</th>
+        <th>Scorpio</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Dasha Years</td>
+        <td>8</td>
+        <td>8</td>
+        <td>4</td>
+        <td>11</td>
+        <td>1</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <th>Sign</th>
+        <th>Aries</th>
+        <th>Leo</th>
+        <th>Sagittarius</th>
+        <th>Taurus</th>
+        <th>Virgo</th>
+        <th>Capricorn</th>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>1</td>
+        <td>6</td>
+        <td>10</td>
+        <td>9</td>
+        <td>7</td>
+        <td>2</td>
+    </tr>
+  </tbody>
+</table>
+
+## Dirga Dasha
+
+लग्नाद् धर्मस्य तद्दृष्टराशीनां च दशास्ततः ।
+दशमस्य च तद्दृष्टराशीनां च नयेत् पुनः ॥ १८५॥
+एकादशस्य तद्दृष्टराशीनां स्थिरवत् समाः ।
+प्रवृत्ता दृग् वशाद्यस्माद् दृग्दशेयं ततः स्मृता ॥ १८६॥
+चरे व्युत्क्रमतो ग्राह्या दृगयोग्याः स्थिरभे क्रमात् ।
+विषमे क्रमतो द्वन्द्वे राशयो व्युत्क्रमात् समे ॥ १८७॥
+
+185-187. In this system, the order of the Dasha is as follows
+
+(1) The ninth sign from the Ascendant.
+
+(2) The signs aspected by the sign in the ninth house.
+
+(3) The sign in the 10th from the Ascendant.
+
+(4) The signs aspected by the sign in the 10th house.
+
+(5) The sign in the 11th from the Ascendant, and
+
+(6) The signs aspected by the sign in the 11th house.
+
+As this system is mostly based on aspects, it has been named Driga Dasha Three different processes are adopted for the Movable, Fixed and, Dual signs, from the 9th, 10th and 11th houses. According to them the aspected sign from the Movable sign is. counted backwards and the aspected sign from the Fixed sign is
+
+Page 447
+
+counted onwards. In the case of the Dual sign if it is odd, the counting is onwards and the order is backwards in, case of an even sign for the aspected signs.
+
+Note: The intention is that from the point of view of aspect, the process of aspected sign should be started from the sign which is nearest. In this way in the case of Movable Signs, the rāśhis at their back (previous to them) are nearest to them. In the case of Fixed sign, the signs after them are considered as nearest in respect of aspects, In the case of Dual signs the sign on both sides are treated equally. It is for this reason that in their case difference of order has been made for odd and even signs. In this connection readers, may refer to Rashi Drishtikathana Adhyaya (Chapter -8) Verse 9 and the table after that.
+
+Example-In the example birth chart the sign of 9th house, namely Libra, is a Movable sign. Therefore, the first Dasha will be of Libra and thereafter will be the Dasha of the Signs aspected by Libra, namely Leo, Taurus, Aquarius. The sign of the 10th house is Scorpio (a fixed sign). Therefore, the first Dasha will be of Scorpio and thereafter will be the Dasha of signs aspected by Scorpio, namely Capricorn, Aries and Cancer (onwards order). The sign of the 11th house is Sagittarius (a Dual odd sign). Therefore, there will be Dasha of Sagittarius, Pisces, Gemini and Virgo in that order. The years of Dasha will be the same as prescribed for the Sthira Dasha.
+
+## Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sign</th>
+        <th>Libra</th>
+        <th>Leo</th>
+        <th>Taurus</th>
+        <th>Aquarius</th>
+        <th>Scorpio</th>
+        <th>Capricorn</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Dasha Years</td>
+        <td>7</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <th>Sign</th>
+        <th>Aries</th>
+        <th>Cancer</th>
+        <th>Sagittarius</th>
+        <th>Pisces</th>
+        <th>Gemini</th>
+        <th>Virgo</th>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>7</td>
+        <td>7</td>
+        <td>9</td>
+        <td>9</td>
+        <td>9</td>
+        <td>9</td>
+    </tr>
+  </tbody>
+</table>
+
+## Lagnadi Rashi Dasha
+
+ऋक्षे लग्नाद्वदिाशीनां दशा िासशदशा स्मृिा ।
+भयािं ितर्थभतनवघ्नं भभोगतर्हृिं फलम् ॥ १८८॥
+िाश्याद्यं लग्निाश्यादौ योज्यं द्वादशशेष्टर्षिम् ।
+िदािभ्य क्रमादोजे दशा ज्ञेयोत्क्रमाि् समे ॥ १८९॥
+
+188-189. In this system, there are Dasha of all the 12 signs including the Ascendant in every Nakshatra. Consequently, the Bhayat at birth may be multiplied by 12 and then the product be divided by Bhabhog. The Rashi, degree etc. so available may be added to the longitude of the Lagna (Ascendant). From the rashi, becoming available by doing so, will start the Dasha of the 12 signs (if that rashi be odd, the counting will be onwards. It will be in the reverse order if the rashi be even).
+
+Example-The Janma Nakshatra is Mrigasira. Bhayat is 58, 15 (58 Ghatikas and 15 palas) or 3495 palas. By multiplying it by 12 we get 41940 palas. Bhabhog is 59, 31 or 3571 palas. By dividing 41940 by 3571 we get 11, 22, 20, 17 that is Pisces 22 degrees, 20 minutes and 17 seconds. Adding this to the longitude of Lagna, namely 10, 26, 28, 5, we get the rashi etc. as 10, 18, 48, 22 (The actual total is 22, 18, 48, 22. From this 12 Rāśhis have to be deducted to get the actual rāśhis etc.). Consequently,
+
+Page 448
+
+the Dasha of the 12 signs will start from Aquarius. The years of Dasha in this system will be the same as adopted for the Sthira Dasha.
+
+दशाब्दा भुक्तभागघ्ना त्रिंशता विहताह फलम् ।
+भुक्तं वर्षादिकं ज्ञेयं भोग्यं मानाद् विशोधितम् ॥ १९०॥
+
+190. For finding the balance of Dasha at birth, multiply the expired degree etc., by the Dasha years of the first Dasha sign and divide it by 30. The years etc., so arrived at, may be deducted from the Dasha years. The result will indicate the balance of Dasha at birth in years, months etc.
+
+Example-The expired degrees etc., of the Dasha commencing sign are 18, 48, 22. By multiplying them by 8 (the Dasha years of Aquarius) we get 150, 76, 56. By dividing it by 30 we get 5 years 0 months 23 days, 23 hours and 12 Ghatikas. Deducting it from 8 years we will get 2 years 11 months, 24 days, 0 hours and 48 Ghatikas as balance of Dasha at birth.
+
+### Illustrative Table
+
+<table>
+  <tbody>
+    <tr>
+        <td>Sign</td>
+        <td>Aquarius</td>
+        <td>Pisces</td>
+        <td>Aries</td>
+        <td>Taurus</td>
+        <td>Gemini</td>
+        <td>Cancer</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>9</td>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>24</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Sign</td>
+        <td>Leo</td>
+        <td>Virgo</td>
+        <td>Libra</td>
+        <td>Scorpio</td>
+        <td>Sagittarius</td>
+        <td>Capricorn</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>8</td>
+        <td>9</td>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+        <td>7</td>
+    </tr>
+  </tbody>
+</table>
+
+### Panchswara Dasha
+
+अकारादीन् स्वरान् पञ्च प्रथमं विन्यसेत् क्रमात् ।
+कादिहान्ताल्लिखेद् वर्णान् स्वराधो ङञणोज्झितान् ॥ १९१॥
+तिर्यक् पङ्क्तिक्रमेणैव पञ्चपञ्चविभागतः ।
+न प्रोक्ता ङञणा वर्णा नामादौ सन्ति ते नहि ॥ १९२॥
+चेद् भवन्ति तदा ज्ञेया गजडास्ते यथाक्रमात् ।
+यत्र स्वरे स्वनामाद्यवर्णः स्यात् तत्स्वरादयः ॥ १९३॥
+क्रमात् पञ्च दशाधीशाः द्वादशद्वादशाब्दकाः ।
+स्वराणां च क्रमाज्ज्ञेयाः दशास्वन्तर्दशादयः ॥ १९४॥
+
+191-194. Beginning from Akaradi (अकारादि) 5 swaras (अ, इ, उ, ए, ओ) write underneath them the Varnas (वर्ण) in 6 lines. Leave out the letters ङ, ञ and ण because they are not used in names. If they are found in any name, ग may be substituted for ङ. ज for ञ and ड for ण for working out the Dasha and making predictions. in this manner,
+
+Page 449
+
+the Swara under which the first Varna of the name of the native is found, will determine the order of the Dasha of the foe swaras. Dasha are of 12 years for all the five swaras. In the Dasha of every swara, there will be Antardasa of all the five Swaras in the same order.
+
+Example-The birth is in the 4th Pada of Mrigasira. Therefore, the first letter of the name will be Kakar (ककार). Its swara is अ: Therefore, Dasha will be of five swaras commencing from अ.
+
+<table>
+  <thead>
+    <tr>
+        <th colspan="6">Panch Swara Table</th>
+    </tr>
+    <tr>
+        <th>अ</th>
+        <th>इ</th>
+        <th>उ</th>
+        <th>ए</th>
+        <th>ओ</th>
+        <th>waras</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>क</td>
+        <td>ख</td>
+        <td>ग</td>
+        <td>घ</td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>च</td>
+        <td>छ</td>
+        <td>ज</td>
+        <td>झ</td>
+        <td>ट</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>ठ</td>
+        <td>ड</td>
+        <td>ढ</td>
+        <td>त</td>
+        <td>थ</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>द</td>
+        <td>ध</td>
+        <td>न</td>
+        <td>प</td>
+        <td>फ</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>ब</td>
+        <td>भ</td>
+        <td>म</td>
+        <td>य</td>
+        <td>र</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>ल</td>
+        <td>व</td>
+        <td>श</td>
+        <td>ष</td>
+        <td>स</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td colspan="6">ह</td>
+    </tr>
+    <tr>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>ears</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="5">Panch Swara Dasha Table</th>
+    </tr>
+    <tr>
+        <th>अ</th>
+        <th>इ</th>
+        <th>उ</th>
+        <th>ए</th>
+        <th>ओ</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+    </tr>
+  </tbody>
+</table>
+
+## Yogini Dasha
+
+पूर्वमेव मया प्रोक्ता वर्णदाख्या दशा द्विज ।
+इदानीं शम्भुना प्रोक्ता कथ्यते योगिनी दशा ॥ १९५॥
+मङ्गला पिङ्गला धन्या भ्रामरी भद्रिका तथा ।
+उल्का सिद्धा सङ्कटा च योगिन्योऽष्टौ प्रकीर्तिताः ॥ १९६॥
+मङ्गलातोऽभवच्चन्द्रः पिङ्गलातो दिवाकरः ।
+धन्यातो देवपूज्योऽभूद् भ्रामरीतोऽभवत् कुजः ॥ १९७॥
+भद्रिकातो बुधो जातस्तथोल्कातः शनैश्चरः ।
+सिद्धातो भार्गवि जातः सङ्कटातस्तमोऽभवद् ॥ १९८॥
+जन्मक्षं च त्रिभिर्युक्तं वसुभिर्भागमाहरेत् ।
+एकादिशेषे विज्ञेया योगिन्यः मङ्गलादिकाः ॥ १९९॥
+
+195-199. The Sage said-O Brahmin! I have already given you the description of Panch Swara Dasha. Now I will acquaint you with the Yogini Dasha as described by Lord Mahadeva. There are 8 Yoginis namely, 1. Mangala, 2. Pingala, 3. Dhanya, 4. Bhramari, 5. Bhadrika, 6. Ulka, 7. Siddha and 8. Sankata. The Moon, the Sun, Jupiter, Mars, Mercury. Saturn, Venus and Rahu, are born from Mangala, Pingala,
+
+Page 450
+
+Dhanya, Bhramari, Bhadrika, Ulka, Siddha and Sankata, in that order. Add 3 to the Janma Nakshatra and divide it by 8. The remainder 1 etc. will indicate the Yogini Dasha of Mangala etc. The Dasha of Mangala, Pingala, Dhanya, Bhramari, Bhadrika, Ulka, Siddha and Sankata are of 1, 2, 3, 4, 5, 6, 7 and 8 years respectively. The balance of Dasha at birth should be worked out from the Bhayat and Bhabhog etc., as already explained earlier.
+
+Example—The Janma Nakshatra is Mrigasira. Its number is 5. By adding 3 to this number we get 8. By dividing 8 by 8 we will get zero as remainder which means that the birth took Place in the Dasha of 8th Yogini, namely Sankata.
+
+**Pinda Amsa Nisarga Dasha**
+
+> एकाद्येकोत्तरा ज्ञेयाः क्रमादासां दशासमाः ।
+> नक्षत्रयातभोगाभ्यां भुक्तं भोग्यं च साधयेत् ॥ २००॥
+> येषां यदायुः सम्प्रोक्तं पैण्डमांशं निसर्गजम् ।
+> तक्षत् तेषां दशा ज्ञेया पैण्डी चांशी निसर्गजा ॥ २०१॥
+> बली लग्नार्कचन्द्राणां यत्तस्य प्रथमा दशा ।
+> तत्केन्द्रादिगतानां च ज्ञेया बलवशात्ततः ॥ २०२॥
+
+200-202. The Pinda Dasha, Amsa Dasha and Nisarga Dasha, will be the same as Pindayu, Amsayu and Nisargayu, the method of determination of which has already been explained previously. The order of Dasha will be as follow. The first Dasha will be of the Lagna (Ascendant), the Sun or the Moon whoever is stronger. The subsequent Dasha will be of planets in Kendra to them, then of planets in Panaphara houses and lastly of planets in Apoklima houses. The Dasha and Antardasa of the Lagna and seven planets will also be in the same order. (Rahu Ketu do not find place in this Dasha system).
+
+> अष्टवर्गबलेनैषां फलानि परिचिन्तयेत् ।
+> अष्टवर्गदशाश्चैताः कथिताः पूर्वसूरिभिः ॥ २०३॥
+
+203. The effects of these Dasha will be in accordance with the Ashtaka Varga Bala (अष्टक वर्ग बल), which subject will be dealt with later. These Dasha are also called Ashtaka Varga Dasha.
+
+**Sandhya Dasha**
+
+> परायुर्द्वादशो भागस्तस्य सन्ध्या प्रकीर्तिता ।
+> तन्मिता लग्नभादीनां क्रमात् सन्ध्यादशा स्मृता ॥ २०४॥
+
+204. Sandhya is the Dwadashamsa Ayurdaya (द्वादशांश आयुर्दाय) of the Param Ayurdaya (परम आयुर्दाय) (maximum possible life span). In Sandhya Dasha the Dasha of all the signs from Lagna onwards is of 1/12 the years of Param Ayurdaya.
+
+<page_number>Page 451</page_number>
+
+Example-In the example birth chart the Lagna is Aquarius. Therefore, the Dasha of all the signs commencing from Aquarius will be of 10 years as the Paramayurdaya is 120 years.
+
+## Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sign</th>
+        <th>Aquarius</th>
+        <th>Pisces</th>
+        <th>Aries</th>
+        <th>Taurus</th>
+        <th>Gemini</th>
+        <th>Cancer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Dasha Years</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <th>Sign</th>
+        <th>Leo</th>
+        <th>Virgo</th>
+        <th>Libra</th>
+        <th>Scorpio</th>
+        <th>Sagittarius</th>
+        <th>Capricorn</th>
+    </tr>
+    <tr>
+        <td>Dasha Years</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+    </tr>
+  </tbody>
+</table>
+
+## Pachaka Dasha in Sindhya Dasha
+
+सन्ध्या रसगुणा कार्या चन्द्रवह्निहता फलम् ।
+संस्थाप्यं प्रथमे कोष्ठे तदर्धं त्रिषु विन्यसेत् ॥ २०५॥
+त्रिभागं वसुकोष्ठेषु विन्यस्य तत्फलं वदेत् ।
+एवं द्वादशभावेषु पाचकानि प्रकल्पयेत् ॥ २०६॥
+
+205-206: By multiplying the Dasha years of Sandhya Dasha by 6 and dividing the product by 31, the years, months etc., so arrived at may be put in one apartment of a Table. Thereafter half of these years, months etc., may be written in the next three apartments. The remaining 8 apartments may be filled in by one third of the aforesaid years, months etc. In this manner Pachaka Dasha in Sandhya Dasha of every Bhava (house) can be worked out and predictions may be made from it.
+
+Example-The Sandhya Dasha of the Lagna is 10 years. By multiplying it by 6 we get 60. By dividing 60 by 31 we get 1 year 11 months 6 days (round). This may be written in the first apartment. Half of this period viz., 0 years 11 months and 18 days (round figure) may be written in the next three apartments. Thereafter one third of the 1 year, 11 months, 6 days may be written in remaining 8 apartments. This process will complete the Pachaka Dasha Table which is given below:
+
+## Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Sign</th>
+        <th>Aquarius</th>
+        <th>Pisces</th>
+        <th>Aries</th>
+        <th>Taurus</th>
+        <th>Gemini</th>
+        <th>Cancer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>11</td>
+        <td>11</td>
+        <td>11</td>
+        <td>7</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>18</td>
+        <td>18</td>
+        <td>18</td>
+        <td>22</td>
+        <td>22</td>
+    </tr>
+    <tr>
+        <th>Sign</th>
+        <th>Leo</th>
+        <th>Virgo</th>
+        <th>Libra</th>
+        <th>Scorpio</th>
+        <th>Sagittarius</th>
+        <th>Capricorn</th>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>7</td>
+        <td>7</td>
+        <td>7</td>
+        <td>7</td>
+        <td>7</td>
+        <td>7</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 452
+
+Days 22 22 22 22 22 22
+
+**Tara Dasha**
+
+विंशोत्तरिदशावदत्र कैश्चित् तारादशा स्मृता ।
+आशङ्कुरागुशबुकेश्वादिस्थानेषु तारकाः ॥ २०७॥
+अन्मसम्पत्विपत्क्षेमप्रत्यरिः साधको बधः ।
+मैत्रं परममैत्रं च केन्द्रस्थबलिनो ग्रहात् ॥ २०८॥
+ज्ञेया तारादशा विप्र नामतुल्यफलप्रदा ।
+यस्य केन्द्रे स्थितः खेटो दशेयं तस्य कीर्तिता ॥ २०९॥
+
+207-209. O Brahmin! Some learneds have given consideration to Tara Dasha which is like Vimshottari Dasha. In this Dasha Janma, Sampat etc. in their order replace the Sun, Moon, etc., housed in Kendras. This Dasha is applied in those cases only where there are planets in Kendras. If there are a number of planets, the first Dasha will belong to the strongest amongst them.
+
+Example-In the birth chart given earlier, Jupiter is strongest amongst all the planets in Kendras. Therefore, the first Dasha will belong to Jupiter. Dasha years will be the same as described for Vimshottari Dasha.
+
+## Illustrative Table
+
+<table>
+  <thead>
+    <tr>
+        <th>Planet</th>
+        <th>Jupiter</th>
+        <th>Sat</th>
+        <th>Mercury</th>
+        <th>Ketu</th>
+        <th>Venus</th>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Rahu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>ara</td>
+        <td>Pratya</td>
+        <td>Sadha</td>
+        <td>Vadha</td>
+        <td>Maitra</td>
+        <td>Atimaitra</td>
+        <td>Janma</td>
+        <td>Sampat</td>
+        <td>Vipat</td>
+        <td>Kshem</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>16</td>
+        <td>19</td>
+        <td>17</td>
+        <td>7</td>
+        <td>20</td>
+        <td>6</td>
+        <td>10</td>
+        <td>7</td>
+        <td>18</td>
+    </tr>
+  </tbody>
+</table>
+
+इति ते कथिता विप्र दश भेदा अनेकधा ।
+एतदन्तर्दशाभेदान् कथयिष्यामि चाग्रतः ॥ २१०॥
+
+210. O Brahmin! I have now completed the description the different kinds of Dasha (that are followed by the learneds). I will give the description of their Antardasa (Sub-periods) later.
+
+<page_number>Page 453</page_number>
+

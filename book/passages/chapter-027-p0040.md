@@ -1,0 +1,46 @@
+<table>
+  <thead>
+    <tr><th colspan="2">Kranti +</th><th>Ayana Bala</th></tr>
+    <tr><th colspan="3">23º 27'</th></tr>
+    <tr><th>º</th><th>'</th><th> </th></tr>
+  </thead>
+  <tbody>
+    <tr><td>25</td><td>20</td><td>32.4</td></tr>
+    <tr><td>25</td><td>24</td><td>32.5</td></tr>
+    <tr><td>25</td><td>29</td><td>32.6</td></tr>
+    <tr><td>25</td><td>34</td><td>32.7</td></tr>
+    <tr><td>25</td><td>38</td><td>32.8</td></tr>
+    <tr><td>25</td><td>43</td><td>32.9</td></tr>
+    <tr><td>25</td><td>48</td><td>33</td></tr>
+    <tr><td>25</td><td>52</td><td>33.1</td></tr>
+    <tr><td>25</td><td>57</td><td>33.2</td></tr>
+    <tr><td>26</td><td>2</td><td>33.3</td></tr>
+    <tr><td>26</td><td>6</td><td>33.4</td></tr>
+    <tr><td>26</td><td>11</td><td>33.5</td></tr>
+    <tr><td>26</td><td>16</td><td>33.6</td></tr>
+    <tr><td>31</td><td>39</td><td>40.5</td></tr>
+    <tr><td>31</td><td>44</td><td>40.6</td></tr>
+    <tr><td>31</td><td>49</td><td>40.7</td></tr>
+    <tr><td>31</td><td>54</td><td>40.8</td></tr>
+    <tr><td>31</td><td>58</td><td>40.9</td></tr>
+    <tr><td>32</td><td>3</td><td>41</td></tr>
+    <tr><td>32</td><td>8</td><td>41.1</td></tr>
+    <tr><td>32</td><td>12</td><td>41.2</td></tr>
+    <tr><td>32</td><td>17</td><td>41.3</td></tr>
+    <tr><td>32</td><td>22</td><td>41.5</td></tr>
+    <tr><td>32</td><td>26</td><td>41.4</td></tr>
+    <tr><td>32</td><td>31</td><td>41.6</td></tr>
+    <tr><td>32</td><td>36</td><td>41.7</td></tr>
+    <tr><td>32</td><td>40</td><td>41.8</td></tr>
+    <tr><td>32</td><td>45</td><td>41.9</td></tr>
+    <tr><td>32</td><td>50</td><td>42</td></tr>
+    <tr><td>32</td><td>54</td><td>42.1</td></tr>
+    <tr><td>32</td><td>59</td><td>42.2</td></tr>
+    <tr><td>33</td><td>4</td><td>42.3</td></tr>
+    <tr><td>33</td><td>9</td><td>42.4</td></tr>
+    <tr><td>33</td><td>13</td><td>42.5</td></tr>
+    <tr><td>33</td><td>15</td><td>42.6</td></tr>
+    <tr><td>33</td><td>23</td><td>42.7</td></tr>
+    <tr><td>33</td><td>27</td><td>42.8</td></tr>
+  </tbody>
+</table>

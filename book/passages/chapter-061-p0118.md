@@ -1,0 +1,41 @@
+<table>
+  <tbody>
+    <tr>
+        <td>Days</td>
+        <td>17</td>
+        <td>26</td>
+        <td>11</td>
+        <td>18</td>
+        <td>20</td>
+        <td>26</td>
+        <td>25</td>
+        <td>9</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>Ghatik a</td>
+        <td>16</td>
+        <td>31</td>
+        <td>30</td>
+        <td>27</td>
+        <td>45</td>
+        <td>31</td>
+        <td>11</td>
+        <td>12</td>
+        <td>25</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>30</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+    </tr>
+  </tbody>
+</table>
+

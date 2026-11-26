@@ -1,0 +1,52 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>AR</th>
+        <th>TR</th>
+        <th>GM</th>
+        <th>C</th>
+        <th>LE</th>
+        <th>VR</th>
+        <th>LB</th>
+        <th>SC</th>
+        <th>SA</th>
+        <th>CA</th>
+        <th>AQ</th>
+        <th>PS</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>S</th>
+        <th>S</th>
+        <th>N</th>
+        <th>R</th>
+        <th>O</th>
+        <th>G</th>
+        <th>R</th>
+        <th>P</th>
+        <th>G</th>
+        <th>P</th>
+        <th>S</th>
+        <th>C</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Multiplier</td>
+        <td>7</td>
+        <td>10</td>
+        <td>8</td>
+        <td>4</td>
+        <td>10</td>
+        <td>6</td>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+        <td>5</td>
+        <td>11</td>
+        <td>12</td>
+    </tr>
+  </tbody>
+</table>
+

@@ -1,0 +1,43 @@
+<table>
+  <thead>
+    <tr>
+        <th>Planet</th>
+        <th>Jupiter</th>
+        <th>Sat</th>
+        <th>Mercury</th>
+        <th>Ketu</th>
+        <th>Venus</th>
+        <th>Sun</th>
+        <th>Moon</th>
+        <th>Mars</th>
+        <th>Rahu</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>ara</td>
+        <td>Pratya</td>
+        <td>Sadha</td>
+        <td>Vadha</td>
+        <td>Maitra</td>
+        <td>Atimaitra</td>
+        <td>Janma</td>
+        <td>Sampat</td>
+        <td>Vipat</td>
+        <td>Kshem</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>16</td>
+        <td>19</td>
+        <td>17</td>
+        <td>7</td>
+        <td>20</td>
+        <td>6</td>
+        <td>10</td>
+        <td>7</td>
+        <td>18</td>
+    </tr>
+  </tbody>
+</table>
+

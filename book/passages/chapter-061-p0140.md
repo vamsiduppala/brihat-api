@@ -1,0 +1,70 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>Mercur<br/>y</th>
+        <th>Ket<br/>u</th>
+        <th>Venu<br/>s</th>
+        <th>Su<br/>n</th>
+        <th>Moo<br/>n</th>
+        <th>Mar<br/>s</th>
+        <th>Rah<br/>u</th>
+        <th>Jupite<br/>r</th>
+        <th>Satur<br/>n</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Month</td>
+        <td>4</td>
+        <td>1</td>
+        <td>4</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>4</td>
+        <td>3</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>20</td>
+        <td>24</td>
+        <td>13</td>
+        <td>12</td>
+        <td>20</td>
+        <td>10</td>
+        <td>25</td>
+        <td>17</td>
+    </tr>
+    <tr>
+        <td>Ghatik<br/>a</td>
+        <td>49</td>
+        <td>34</td>
+        <td>30</td>
+        <td>21</td>
+        <td>15</td>
+        <td>24</td>
+        <td>3</td>
+        <td>36</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>30</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+        <td>0</td>
+        <td>0</td>
+        <td>30</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 607
+<page_number>607</page_number>
+

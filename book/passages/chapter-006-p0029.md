@@ -1,0 +1,85 @@
+<table>
+  <thead>
+    <tr>
+        <th rowspan="13">Signs</th>
+        <th>Aries, Cancer,<br/>Libra &amp; Capri</th>
+        <th>Taurus, Leo, Scorpio,<br/>&amp; Aquarius</th>
+        <th>Gemini, Virgo,<br/>Sagittarius &amp; Pisces</th>
+    </tr>
+    <tr>
+        <th>1st/13th</th>
+        <th>Aries</th>
+        <th>Sagi</th>
+        <th>Leo</th>
+    </tr>
+    <tr>
+        <th>2nd/14th</th>
+        <th>Taurus</th>
+        <th>Capri</th>
+        <th>Virgo</th>
+    </tr>
+    <tr>
+        <th>3rd/l5th</th>
+        <th>Gemini</th>
+        <th>Aqua</th>
+        <th>Libra</th>
+    </tr>
+    <tr>
+        <th>4th/16th</th>
+        <th>Cancer</th>
+        <th>Pisces</th>
+        <th>Scorpio</th>
+    </tr>
+    <tr>
+        <th>5th</th>
+        <th>Leo</th>
+        <th>Aries</th>
+        <th>Sagi</th>
+    </tr>
+    <tr>
+        <th>6th</th>
+        <th>Virgo</th>
+        <th>Taurus</th>
+        <th>Capri</th>
+    </tr>
+    <tr>
+        <th>7th</th>
+        <th>Libra</th>
+        <th>Gemini</th>
+        <th>Aqua</th>
+    </tr>
+    <tr>
+        <th>8th</th>
+        <th>Scorpio</th>
+        <th>Cancer</th>
+        <th>Pisces</th>
+    </tr>
+    <tr>
+        <th>9th</th>
+        <th>Sagi</th>
+        <th>Leo</th>
+        <th>Aries</th>
+    </tr>
+    <tr>
+        <th>10th</th>
+        <th>Capri</th>
+        <th>Virgo</th>
+        <th>Taurus</th>
+    </tr>
+    <tr>
+        <th>11th</th>
+        <th>Aqua</th>
+        <th>Libra</th>
+        <th>Gemini</th>
+    </tr>
+    <tr>
+        <th>12th</th>
+        <th>Pisces</th>
+        <th>Scorpio</th>
+        <th>Cancer</th>
+    </tr>
+  </thead>
+</table>
+
+EXAMPLE: For Aries and other movable signs, the 20 divisions are in order distributed from Aries; for fixed signs from Sagittarius and for dual signs from Leo as could be seen from the Table.
+

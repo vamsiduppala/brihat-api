@@ -1,0 +1,56 @@
+<table>
+  <thead>
+    <tr>
+        <th colspan="2">Moon's Dasha</th>
+    </tr>
+    <tr>
+        <th colspan="2">10 Years</th>
+    </tr>
+    <tr>
+        <th>Antardasa</th>
+        <th>Y. M. D</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Moon</td>
+        <td>0.10.00</td>
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>0.07.30</td>
+    </tr>
+    <tr>
+        <td>Rahu</td>
+        <td>1.18.00</td>
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>1.16.00</td>
+    </tr>
+    <tr>
+        <td>Saturn</td>
+        <td>1.19.00</td>
+    </tr>
+    <tr>
+        <td>Mercury</td>
+        <td>1.17.00</td>
+    </tr>
+    <tr>
+        <td>Ketu</td>
+        <td>0.07.30</td>
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>1.20.00</td>
+    </tr>
+    <tr>
+        <td>Sun</td>
+        <td>0.06.00</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>10.00.00</td>
+    </tr>
+  </tbody>
+</table>

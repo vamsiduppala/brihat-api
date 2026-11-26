@@ -1,0 +1,50 @@
+<table>
+  <thead>
+    <tr>
+        <th>Antardasa</th>
+        <th>Y. M. D</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Mercury</td>
+        <td>2.04.27</td>
+    </tr>
+    <tr>
+        <td>Ketu</td>
+        <td>0.11.27</td>
+    </tr>
+    <tr>
+        <td>Venus</td>
+        <td>2.18.00</td>
+    </tr>
+    <tr>
+        <td>Sun</td>
+        <td>0.10.06</td>
+    </tr>
+    <tr>
+        <td>Moon</td>
+        <td>1.05.00</td>
+    </tr>
+    <tr>
+        <td>Mars</td>
+        <td>0.11.27</td>
+    </tr>
+    <tr>
+        <td>Rahu</td>
+        <td>2.06.18</td>
+    </tr>
+    <tr>
+        <td>Jupiter</td>
+        <td>2.03.06</td>
+    </tr>
+    <tr>
+        <td>Saturn</td>
+        <td>2.08.09</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>17.00.00</td>
+    </tr>
+  </tbody>
+</table>

@@ -1,0 +1,40 @@
+<table>
+  <thead>
+    <tr><th>+</th><th> </th><th>Bala</th></tr>
+    <tr><th colspan="3">23° 27'</th></tr>
+    <tr><th>°</th><th>'</th><th> </th></tr>
+  </thead>
+  <tbody>
+    <tr><td>0</td><td>0</td><td>0</td></tr>
+    <tr><td>0</td><td>5</td><td>0.1</td></tr>
+    <tr><td>0</td><td>9</td><td>0.2</td></tr>
+    <tr><td>0</td><td>14</td><td>0.3</td></tr>
+    <tr><td>0</td><td>19</td><td>0.4</td></tr>
+    <tr><td>0</td><td>23</td><td>0.5</td></tr>
+    <tr><td>0</td><td>28</td><td>0.6</td></tr>
+    <tr><td>0</td><td>33</td><td>0.7</td></tr>
+    <tr><td>0</td><td>38</td><td>0.8</td></tr>
+    <tr><td>0</td><td>42</td><td>0.9</td></tr>
+    <tr><td>0</td><td>47</td><td>1</td></tr>
+    <tr><td>0</td><td>52</td><td>1.1</td></tr>
+    <tr><td>0</td><td>56</td><td>2.1</td></tr>
+    <tr><td>1</td><td>1</td><td>1.3</td></tr>
+    <tr><td>1</td><td>1</td><td>1.4</td></tr>
+    <tr><td>1</td><td>10</td><td>1.5</td></tr>
+    <tr><td>1</td><td>1.5</td><td>1.6</td></tr>
+    <tr><td>1</td><td>20</td><td>1.7</td></tr>
+    <tr><td>1</td><td>24</td><td>1.8</td></tr>
+    <tr><td>1</td><td>29</td><td>1.9</td></tr>
+    <tr><td>1</td><td>34</td><td>2</td></tr>
+    <tr><td>1</td><td>38</td><td>2.1</td></tr>
+    <tr><td>1</td><td>43</td><td>2.2</td></tr>
+    <tr><td>1</td><td>48</td><td>2.3</td></tr>
+    <tr><td>1</td><td>53</td><td>2.4</td></tr>
+    <tr><td>1</td><td>57</td><td>2.5</td></tr>
+    <tr><td>2</td><td>2</td><td>2.6</td></tr>
+    <tr><td>2</td><td>7</td><td>2.7</td></tr>
+    <tr><td>2</td><td>11</td><td>2.8</td></tr>
+    <tr><td>2</td><td>16</td><td>2.9</td></tr>
+    <tr><td>2</td><td>21</td><td>3</td></tr>
+  </tbody>
+</table>

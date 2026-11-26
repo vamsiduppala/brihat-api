@@ -1,0 +1,27 @@
+दैवज्ञैर्दिर्शते वाऽिप सुलग्ने सुिदिने गृही ।
+पूजनं देवितानां च ग्रहाणां यजनं तथा ॥ ३॥
+शङ्करस्याऽिभिषेकं च घृतदीपं िशवालये ।
+आयुर्वृिद्धकरं कुर्यादश्वत्थस्य प्रदिक्षणम् ॥ ४॥
+हवनं िवष्णुमन्त्रेण स/तमष्टोत्तरं सुधीः ।
+ब्राह्मणान् भोजयेत् शक्त्या ततः कल्याणमाप्नुयात् ॥ ५॥
+
+3-5: The remedial rites are to be performed in the following order by the parents of the child in the above inauspicious Yogas-
+
+(1) puja (worship) of Lord Vishnu and other deities on &n auspicious day and auspicious Lagna on the advice of a proficient astrologer,
+
+(2) burning of deep (दीप) with ghee in a Shiva temple,
+
+(3) Abhishek (अिभिषेक) of Lord Shiva,
+
+(4) going around (प्रदिणा) a pipal tree 108 times prolongs longevity, and
+
+(5) perform Havana with 108 oblations along with the recitation of "िवष्णो रराटमसीत्यािदि" mantra of Lord Vishnu and
+
+(6) feeding Brahmins to the best of one's means.
+
+Page 823
+
+The observance of these remedial measures will give deliverance to the native from all the evil effects of his inauspicious birth and he will enjoy happiness.
+
+<page_number>Page 824</page_number>
+

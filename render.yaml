@@ -1,0 +1,16 @@
+# Render Blueprint: New > Blueprint, pick this repository, Apply.
+services:
+  - type: web
+    name: brihat-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: PORT
+        value: "10000"
+      # Optional: enables /mentor/chat, /ai/answer and /chat/start. Render asks for the value
+      # when the Blueprint is applied; leave it blank to skip.
+      - key: GEMINI_API_KEY
+        sync: false

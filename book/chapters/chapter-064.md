@@ -1,0 +1,10229 @@
+# अथ कालचक्रान्तर्दशाफलाध्यायः ॥६४॥
+
+# Chapter 64. Effects of Antardasa in the Kalachakra Dasha
+
+जगद्धिताय प्रोक्तानि पुरा यानि पुरारिणा ।
+तानि चक्रार्धदशाफलानि कथयाम्यहम् ॥ १॥
+
+1. The Sage Said-Now I am going to describe to you the effects of Antardasa in the Kalachakra Dasha as related by Lord Shiva to the Goddess Parvati.
+
+Example of the method of calculating the Antardasa in the Kalachakra Dasha (Please see Savya Chakra in Chapter 46).
+
+## Table showing Dasha years in Aries Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td rowspan="2">Aries Amsa</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>7</td>
+        <td>16</td>
+        <td>9</td>
+        <td>21</td>
+        <td>5</td>
+        <td>9</td>
+        <td>16</td>
+        <td>17</td>
+        <td>10</td>
+        <td>Total 100</td>
+    </tr>
+  </tbody>
+</table>
+
+ARS-Aries, TRS-Taurus. GMN-Gemini, CR-Cancer, LEO-Leo, VRG-Virgo, LBR-Libra, SCP-Scorpio, SAG-Sagittarius, CAP-Capricorn, AQS-Aquarius, PSC-Pisces, MRS-Mars, VEN-Venus, MCY-Mercury, MN-Moon, SN-Sun, JUP-Jupiter, SAT Saturn, RH-Rahu, KT-Ketu.
+
+Multiply the Dasha years of Aries in Aries Amsa, namely 7 by 7 the years of Aries and divide the product by 100 (the total years of Aries Amsa). This will give us 0/5/26/24 (0 years, 5 months, 26 days and 24 Ghatikas) as the Antardasa of Aries or Mars in the Dasha of Aries.
+
+Multiply Dasha years of Aries 7 by 16 the Dasha years of Taurus, the product will be 112. Divide this figure by 100. We will get 1 year, 1 month, 13 days and 12 Ghatikas as the Antardasa of Taurus or Venus in the Dasha of Aries. The Antardasa of all the Rāśhis in all the Dasha of the other Rāśhis should be calculated in the same manner. However, we give below this information in the following tables for ready reference by the readers.
+
+## Antardasa of Rāśhis in the Dasha of Aries (7 Years) in Aries Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 642
+
+<table>
+  <tbody>
+    <tr>
+        <td>Months</td>
+        <td>5</td>
+        <td>1</td>
+        <td>7</td>
+        <td>5</td>
+        <td>4</td>
+        <td>7</td>
+        <td>1</td>
+        <td>5</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>26</td>
+        <td>13</td>
+        <td>16</td>
+        <td>19</td>
+        <td>6</td>
+        <td>16</td>
+        <td>13</td>
+        <td>26</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>24</td>
+        <td>12</td>
+        <td>48</td>
+        <td>12</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+        <td>24</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa or Rāśhis in the Dasha of Taurus (16 Years) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>6</td>
+        <td>1</td>
+        <td>6</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>8</td>
+        <td>9</td>
+        <td>16</td>
+        <td>8</td>
+        <td>21</td>
+        <td>13</td>
+        <td>0</td>
+        <td>13</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>36</td>
+        <td>0</td>
+        <td>24</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa the Dasha of Gemini (9) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+        <td>9</td>
+        <td>5</td>
+        <td>7</td>
+        <td>10</td>
+        <td>7</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>20</td>
+        <td>12</td>
+        <td>21</td>
+        <td>8</td>
+        <td>16</td>
+        <td>24</td>
+        <td>16</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>0</td>
+        <td>36</td>
+        <td>24</td>
+        <td>48</td>
+        <td>0</td>
+        <td>48</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Cancer (21) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>4</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>4</td>
+        <td>0</td>
+        <td>10</td>
+        <td>4</td>
+        <td>5</td>
+        <td>1</td>
+        <td>5</td>
+        <td>4</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>27</td>
+        <td>18</td>
+        <td>20</td>
+        <td>9</td>
+        <td>19</td>
+        <td>6</td>
+        <td>19</td>
+        <td>9</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>0</td>
+        <td>24</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>36</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Leo (5) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>5</td>
+        <td>9</td>
+        <td>4</td>
+        <td>6</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>12</td>
+        <td>18</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>18</td>
+        <td>12</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 643
+
+# Antardasa of the Dasha of Virgo (4) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>9</td>
+        <td>5</td>
+        <td>7</td>
+        <td>10</td>
+        <td>7</td>
+        <td>5</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>8</td>
+        <td>16</td>
+        <td>24</td>
+        <td>16</td>
+        <td>8</td>
+        <td>21</td>
+        <td>20</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>48</td>
+        <td>6</td>
+        <td>48</td>
+        <td>24</td>
+        <td>36</td>
+        <td>24</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa of the Dasha of Libra (16) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LH</th>
+        <th>VRG</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>ICY</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>6</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>13</td>
+        <td>6</td>
+        <td>13</td>
+        <td>21</td>
+        <td>8</td>
+        <td>9</td>
+        <td>18</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>36</td>
+        <td>24</td>
+        <td>36</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa of the Dasha of Scorpio (7) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>5</td>
+        <td>8</td>
+        <td>5</td>
+        <td>1</td>
+        <td>7</td>
+        <td>5</td>
+        <td>4</td>
+        <td>7</td>
+        <td>1</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>26</td>
+        <td>12</td>
+        <td>26</td>
+        <td>13</td>
+        <td>16</td>
+        <td>19</td>
+        <td>6</td>
+        <td>16</td>
+        <td>13</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>24</td>
+        <td>0</td>
+        <td>24</td>
+        <td>12</td>
+        <td>48</td>
+        <td>12</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa of the Dasha of Sagittarius (10) in Aries Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>8</td>
+        <td>7</td>
+        <td>10</td>
+        <td>1</td>
+        <td>6</td>
+        <td>10</td>
+        <td>7</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>12</td>
+        <td>6</td>
+        <td>24</td>
+        <td>6</td>
+        <td>0</td>
+        <td>24</td>
+        <td>6</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>0</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa of the Dasha of Capricorn (4) in Taurus Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+</table>
+
+<page_number>Page 644</page_number>
+
+<table>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>9</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>7</td>
+        <td>19</td>
+        <td>28</td>
+        <td>1</td>
+        <td>2</td>
+        <td>25</td>
+        <td>24</td>
+        <td>2</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>45</td>
+        <td>54</td>
+        <td>35</td>
+        <td>3</td>
+        <td>18</td>
+        <td>45</td>
+        <td>42</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>53</td>
+        <td>42</td>
+        <td>18</td>
+        <td>32</td>
+        <td>14</td>
+        <td>53</td>
+        <td>21</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa of the Dasha of Aquarius (4) in Taurus Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>9</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>19</td>
+        <td>28</td>
+        <td>1</td>
+        <td>2</td>
+        <td>25</td>
+        <td>24</td>
+        <td>2</td>
+        <td>7</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>54</td>
+        <td>35</td>
+        <td>3</td>
+        <td>18</td>
+        <td>45</td>
+        <td>42</td>
+        <td>18</td>
+        <td>45</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>42</td>
+        <td>18</td>
+        <td>32</td>
+        <td>14</td>
+        <td>53</td>
+        <td>21</td>
+        <td>14</td>
+        <td>53</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa of the Dasha of Pisces (10) in Taurus Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>9</td>
+        <td>10</td>
+        <td>0</td>
+        <td>5</td>
+        <td>7</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>3</td>
+        <td>26</td>
+        <td>17</td>
+        <td>21</td>
+        <td>19</td>
+        <td>1</td>
+        <td>21</td>
+        <td>19</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>28</td>
+        <td>38</td>
+        <td>10</td>
+        <td>24</td>
+        <td>45</td>
+        <td>10</td>
+        <td>24</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>46</td>
+        <td>12</td>
+        <td>49</td>
+        <td>15</td>
+        <td>42</td>
+        <td>53</td>
+        <td>15</td>
+        <td>43</td>
+        <td>43</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Scorpio (7) in Taurus Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>3</td>
+        <td>8</td>
+        <td>8</td>
+        <td>4</td>
+        <td>8</td>
+        <td>3</td>
+        <td>3</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>lays</td>
+        <td>37</td>
+        <td>24</td>
+        <td>26</td>
+        <td>22</td>
+        <td>28</td>
+        <td>26</td>
+        <td>28</td>
+        <td>28</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>31</td>
+        <td>49</td>
+        <td>35</td>
+        <td>14</td>
+        <td>49</td>
+        <td>35</td>
+        <td>35</td>
+        <td>28</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>46</td>
+        <td>10</td>
+        <td>25</td>
+        <td>17</td>
+        <td>7</td>
+        <td>25</td>
+        <td>18</td>
+        <td>18</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Libra (16) in Taurus Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+</table>
+
+Page 645
+
+<table>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>8</td>
+        <td>21</td>
+        <td>11</td>
+        <td>8</td>
+        <td>9</td>
+        <td>9</td>
+        <td>10</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>4</td>
+        <td>9</td>
+        <td>13</td>
+        <td>8</td>
+        <td>9</td>
+        <td>1</td>
+        <td>1</td>
+        <td>17</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>14</td>
+        <td>52</td>
+        <td>3</td>
+        <td>49</td>
+        <td>52</td>
+        <td>3</td>
+        <td>3</td>
+        <td>38</td>
+        <td>21</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>7</td>
+        <td>56</td>
+        <td>32</td>
+        <td>25</td>
+        <td>56</td>
+        <td>32</td>
+        <td>32</td>
+        <td>49</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Virgo (9) in Taurus Dasha
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td> </td>
+        <td>2</td>
+        <td>6</td>
+        <td>11</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>20</td>
+        <td>10</td>
+        <td>13</td>
+        <td>2</td>
+        <td>2</td>
+        <td>21</td>
+        <td>26</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>3</td>
+        <td>28</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>28</td>
+        <td>10</td>
+        <td>49</td>
+        <td>52</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>32</td>
+        <td>14</td>
+        <td>18</td>
+        <td>32</td>
+        <td>14</td>
+        <td>14</td>
+        <td>35</td>
+        <td>25</td>
+        <td>56</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Cancer (21) in Taurus Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>5</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>11</td>
+        <td>11</td>
+        <td>5</td>
+        <td>8</td>
+        <td>11</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>24</td>
+        <td>20</td>
+        <td>25</td>
+        <td>25</td>
+        <td>19</td>
+        <td>22</td>
+        <td>13</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>42</td>
+        <td>28</td>
+        <td>45</td>
+        <td>45</td>
+        <td>24</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>21</td>
+        <td>14</td>
+        <td>53</td>
+        <td>53</td>
+        <td>43</td>
+        <td>17</td>
+        <td>23</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa of the Dasha of Leo (5) in Taurus Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>Q</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>6</td>
+        <td>2</td>
+        <td>2</td>
+        <td>7</td>
+        <td>4</td>
+        <td>11</td>
+        <td>6</td>
+        <td>2</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>15</td>
+        <td>10</td>
+        <td>24</td>
+        <td>24</td>
+        <td>1</td>
+        <td>28</td>
+        <td>8</td>
+        <td>10</td>
+        <td>24</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>52</td>
+        <td>35</td>
+        <td>42</td>
+        <td>42</td>
+        <td>45</td>
+        <td>14</td>
+        <td>49</td>
+        <td>35</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>56</td>
+        <td>18</td>
+        <td>21</td>
+        <td>21</td>
+        <td>53</td>
+        <td>7</td>
+        <td>25</td>
+        <td>18</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha or Gemini (9) in Tanrus Amsa
+
+Page 646
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>8</td>
+        <td>8</td>
+        <td>11</td>
+        <td>2</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>2</td>
+        <td>2</td>
+        <td>21</td>
+        <td>26</td>
+        <td>9</td>
+        <td>13</td>
+        <td>20</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>3</td>
+        <td>28</td>
+        <td>28</td>
+        <td>10</td>
+        <td>49</td>
+        <td>52</td>
+        <td>3</td>
+        <td>28</td>
+        <td>15</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>32</td>
+        <td>14</td>
+        <td>14</td>
+        <td>35</td>
+        <td>25</td>
+        <td>56</td>
+        <td>32</td>
+        <td>34</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa of the Dasha of Taurus (16) in Gemini Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>4</td>
+        <td>11</td>
+        <td>9</td>
+        <td>9</td>
+        <td>11</td>
+        <td>4</td>
+        <td>1</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>5</td>
+        <td>3</td>
+        <td>7</td>
+        <td>7</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>21</td>
+        <td>47</td>
+        <td>58</td>
+        <td>35</td>
+        <td>55</td>
+        <td>58</td>
+        <td>47</td>
+        <td>21</td>
+        <td>34</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>0</td>
+        <td>33</td>
+        <td>25</td>
+        <td>25</td>
+        <td>33</td>
+        <td>0</td>
+        <td>41</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Aries (7) in Gemini Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>10</td>
+        <td>4</td>
+        <td>4</td>
+        <td>10</td>
+        <td>7</td>
+        <td>4</td>
+        <td>9</td>
+        <td>4</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>36</td>
+        <td>31</td>
+        <td>47</td>
+        <td>15</td>
+        <td>47</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>48</td>
+        <td>52</td>
+        <td>45</td>
+        <td>45</td>
+        <td>52</td>
+        <td>48</td>
+        <td>0</td>
+        <td>10</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha or Gemini (9) in Gemini Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>8</td>
+        <td>9</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>9</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>24</td>
+        <td>3</td>
+        <td>0</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>19</td>
+        <td>34</td>
+        <td>15</td>
+        <td>21</td>
+        <td>8</td>
+        <td>8</td>
+        <td>21</td>
+        <td>15</td>
+        <td>34</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 647</page_number>
+
+Palas 32 42 10 42 40 40 12 10 42 0
+
+# Antardasa in the Dasha of Leo (5) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>6</td>
+        <td>11</td>
+        <td>4</td>
+        <td>6</td>
+        <td>2</td>
+        <td>2</td>
+        <td>6</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>14</td>
+        <td>8</td>
+        <td>4</td>
+        <td>26</td>
+        <td>29</td>
+        <td>23</td>
+        <td>23</td>
+        <td>29</td>
+        <td>19</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>39</td>
+        <td>22</td>
+        <td>53</td>
+        <td>30</td>
+        <td>18</td>
+        <td>43</td>
+        <td>43</td>
+        <td>18</td>
+        <td>32</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>4</td>
+        <td>20</td>
+        <td>1</td>
+        <td>42</td>
+        <td>9</td>
+        <td>25</td>
+        <td>15</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Cancer (21) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>5</td>
+        <td>1</td>
+        <td>2</td>
+        <td>3</td>
+        <td>2</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>2</td>
+        <td>2</td>
+        <td>10</td>
+        <td>8</td>
+        <td>5</td>
+        <td>11</td>
+        <td>11</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>16</td>
+        <td>19</td>
+        <td>11</td>
+        <td>26</td>
+        <td>15</td>
+        <td>9</td>
+        <td>21</td>
+        <td>21</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>2</td>
+        <td>32</td>
+        <td>9</td>
+        <td>3</td>
+        <td>20</td>
+        <td>4</td>
+        <td>37</td>
+        <td>37</td>
+        <td>4</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>47</td>
+        <td>5</td>
+        <td>46</td>
+        <td>42</td>
+        <td>56</td>
+        <td>11</td>
+        <td>41</td>
+        <td>41</td>
+        <td>11</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Virgo (9) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>2</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>2</td>
+        <td>23</td>
+        <td>16</td>
+        <td>0</td>
+        <td>0</td>
+        <td>16</td>
+        <td>11</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>0</td>
+        <td>47</td>
+        <td>43</td>
+        <td>44</td>
+        <td>41</td>
+        <td>41</td>
+        <td>44</td>
+        <td>9</td>
+        <td>22</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>11</td>
+        <td>24</td>
+        <td>15</td>
+        <td>40</td>
+        <td>51</td>
+        <td>51</td>
+        <td>40</td>
+        <td>46</td>
+        <td>30</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Libra (15) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>3</td>
+        <td>10</td>
+        <td>8</td>
+        <td>8</td>
+        <td>10</td>
+        <td>10</td>
+        <td>11</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>18</td>
+        <td>9</td>
+        <td>27</td>
+        <td>27</td>
+        <td>9</td>
+        <td>4</td>
+        <td>4</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>37</td>
+        <td>50</td>
+        <td>46</td>
+        <td>54</td>
+        <td>54</td>
+        <td>46</td>
+        <td>30</td>
+        <td>53</td>
+        <td>47</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 648</page_number>
+
+<table>
+  <tbody>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>14</td>
+        <td>2</td>
+        <td>26</td>
+        <td>26</td>
+        <td>2</td>
+        <td>42</td>
+        <td>1</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Scorpio (7) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>9</td>
+        <td>3</td>
+        <td>3</td>
+        <td>9</td>
+        <td>8</td>
+        <td>4</td>
+        <td>8</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>23</td>
+        <td>27</td>
+        <td>27</td>
+        <td>23</td>
+        <td>15</td>
+        <td>26</td>
+        <td>23</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>6</td>
+        <td>1</td>
+        <td>12</td>
+        <td>12</td>
+        <td>1</td>
+        <td>20</td>
+        <td>30</td>
+        <td>43</td>
+        <td>50</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>59</td>
+        <td>24</td>
+        <td>33</td>
+        <td>33</td>
+        <td>24</td>
+        <td>56</td>
+        <td>42</td>
+        <td>15</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Sagittarius (10) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>5</td>
+        <td>6</td>
+        <td>0</td>
+        <td>10</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>28</td>
+        <td>17</td>
+        <td>17</td>
+        <td>28</td>
+        <td>9</td>
+        <td>29</td>
+        <td>16</td>
+        <td>9</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>36</td>
+        <td>36</td>
+        <td>36</td>
+        <td>4</td>
+        <td>18</td>
+        <td>44</td>
+        <td>46</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>16</td>
+        <td>30</td>
+        <td>30</td>
+        <td>16</td>
+        <td>13</td>
+        <td>9</td>
+        <td>40</td>
+        <td>2</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Capricorn (4) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>8</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>6</td>
+        <td>17</td>
+        <td>21</td>
+        <td>23</td>
+        <td>0</td>
+        <td>27</td>
+        <td>27</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>58</td>
+        <td>58</td>
+        <td>26</td>
+        <td>37</td>
+        <td>43</td>
+        <td>41</td>
+        <td>54</td>
+        <td>12</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>37</td>
+        <td>37</td>
+        <td>30</td>
+        <td>31</td>
+        <td>15</td>
+        <td>51</td>
+        <td>26</td>
+        <td>33</td>
+        <td>30</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Aquarius (4) in Cancer Anus
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>11</td>
+        <td>3</td>
+        <td>5</td>
+        <td>8</td>
+        <td>3</td>
+        <td>5</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>17</td>
+        <td>21</td>
+        <td>23</td>
+        <td>0</td>
+        <td>27</td>
+        <td>27</td>
+        <td>17</td>
+        <td>7</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 649</page_number>
+
+<table>
+  <tbody>
+    <tr>
+        <td>Gh.</td>
+        <td>55</td>
+        <td>26</td>
+        <td>37</td>
+        <td>43</td>
+        <td>41</td>
+        <td>54</td>
+        <td>12</td>
+        <td>26</td>
+        <td>58</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>37</td>
+        <td>30</td>
+        <td>41</td>
+        <td>15</td>
+        <td>51</td>
+        <td>26</td>
+        <td>33</td>
+        <td>30</td>
+        <td>37</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Pisces (10) in Cancer Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>ARS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>5</td>
+        <td>6</td>
+        <td>0</td>
+        <td>10</td>
+        <td>9</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>28</td>
+        <td>9</td>
+        <td>29</td>
+        <td>16</td>
+        <td>9</td>
+        <td>23</td>
+        <td>28</td>
+        <td>17</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>4</td>
+        <td>15</td>
+        <td>34</td>
+        <td>46</td>
+        <td>1</td>
+        <td>36</td>
+        <td>26</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>16</td>
+        <td>13</td>
+        <td>9</td>
+        <td>40</td>
+        <td>2</td>
+        <td>27</td>
+        <td>16</td>
+        <td>30</td>
+        <td>30</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Scorpio (7) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>5</td>
+        <td>1</td>
+        <td>7</td>
+        <td>5</td>
+        <td>4</td>
+        <td>7</td>
+        <td>1</td>
+        <td>5</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>0</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>26</td>
+        <td>13</td>
+        <td>16</td>
+        <td>19</td>
+        <td>6</td>
+        <td>16</td>
+        <td>13</td>
+        <td>26</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>24</td>
+        <td>12</td>
+        <td>48</td>
+        <td>12</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+        <td>24</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Libra (16) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>5</td>
+        <td>6</td>
+        <td>9</td>
+        <td>5</td>
+        <td>6</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>0</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>8</td>
+        <td>9</td>
+        <td>18</td>
+        <td>8</td>
+        <td>21</td>
+        <td>13</td>
+        <td>6</td>
+        <td>13</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>36</td>
+        <td>0</td>
+        <td>24</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Virgo (9) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+        <td>9</td>
+        <td>5</td>
+        <td>7</td>
+        <td>10</td>
+        <td>7</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>0</td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>30</td>
+        <td>12</td>
+        <td>21</td>
+        <td>8</td>
+        <td>16</td>
+        <td>24</td>
+        <td>16</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 650</page_number>
+
+Gh. 36 24 0 36 24 48 0 48 24 0
+
+### Antardasa in the Dasha of Cancer (21) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>4</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>4</td>
+        <td>0</td>
+        <td>10</td>
+        <td>4</td>
+        <td>5</td>
+        <td>1</td>
+        <td>5</td>
+        <td>4</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>27</td>
+        <td>18</td>
+        <td>20</td>
+        <td>9</td>
+        <td>19</td>
+        <td>6</td>
+        <td>19</td>
+        <td>9</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>6</td>
+        <td>24</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>36</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Leo (5) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>5</td>
+        <td>9</td>
+        <td>4</td>
+        <td>6</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>12</td>
+        <td>17</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>17</td>
+        <td>12</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Gemini (9) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>9</td>
+        <td>5</td>
+        <td>7</td>
+        <td>10</td>
+        <td>7</td>
+        <td>5</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>8</td>
+        <td>16</td>
+        <td>24</td>
+        <td>16</td>
+        <td>8</td>
+        <td>21</td>
+        <td>20</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>48</td>
+        <td>0</td>
+        <td>48</td>
+        <td>24</td>
+        <td>36</td>
+        <td>25</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Taurus (16) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>6</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>13</td>
+        <td>6</td>
+        <td>13</td>
+        <td>21</td>
+        <td>8</td>
+        <td>9</td>
+        <td>18</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>36</td>
+        <td>24</td>
+        <td>36</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 651
+<page_number>651</page_number>
+
+# Antardasa in the Dasha of Aries (7) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>5</td>
+        <td>8</td>
+        <td>5</td>
+        <td>1</td>
+        <td>7</td>
+        <td>5</td>
+        <td>4</td>
+        <td>7</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>26</td>
+        <td>12</td>
+        <td>26</td>
+        <td>13</td>
+        <td>12</td>
+        <td>19</td>
+        <td>6</td>
+        <td>16</td>
+        <td>13</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>24</td>
+        <td>0</td>
+        <td>24</td>
+        <td>18</td>
+        <td>48</td>
+        <td>12</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+        <td>6</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Pisces (10) in Leo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Month</td>
+        <td>0</td>
+        <td>8</td>
+        <td>7</td>
+        <td>10</td>
+        <td>1</td>
+        <td>6</td>
+        <td>10</td>
+        <td>7</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>12</td>
+        <td>6</td>
+        <td>24</td>
+        <td>6</td>
+        <td>6</td>
+        <td>24</td>
+        <td>6</td>
+        <td>12</td>
+        <td>6</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Aquarius (4) in Virgo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>9</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>7</td>
+        <td>19</td>
+        <td>28</td>
+        <td>1</td>
+        <td>2</td>
+        <td>25</td>
+        <td>24</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>45</td>
+        <td>14</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>45</td>
+        <td>42</td>
+        <td>28</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>53</td>
+        <td>42</td>
+        <td>18</td>
+        <td>32</td>
+        <td>14</td>
+        <td>53</td>
+        <td>21</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Capricorn, (4) in Virgo Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>AQS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>9</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>19</td>
+        <td>28</td>
+        <td>1</td>
+        <td>2</td>
+        <td>25</td>
+        <td>44</td>
+        <td>2</td>
+        <td>7</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>54</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>45</td>
+        <td>42</td>
+        <td>28</td>
+        <td>45</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>42</td>
+        <td>18</td>
+        <td>32</td>
+        <td>14</td>
+        <td>53</td>
+        <td>21</td>
+        <td>14</td>
+        <td>53</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Sagittarius (10) in Virgo Amsa
+
+Page 652
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>9</td>
+        <td>10</td>
+        <td>0</td>
+        <td>5</td>
+        <td>7</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>3</td>
+        <td>26</td>
+        <td>17</td>
+        <td>21</td>
+        <td>19</td>
+        <td>1</td>
+        <td>1</td>
+        <td>19</td>
+        <td>19</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>28</td>
+        <td>38</td>
+        <td>10</td>
+        <td>24</td>
+        <td>45</td>
+        <td>10</td>
+        <td>24</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>46</td>
+        <td>14</td>
+        <td>49</td>
+        <td>35</td>
+        <td>42</td>
+        <td>43</td>
+        <td>35</td>
+        <td>43</td>
+        <td>43</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Aries (7) in Virgo Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>6</td>
+        <td>8</td>
+        <td>8</td>
+        <td>4</td>
+        <td>8</td>
+        <td>3</td>
+        <td>3</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>27</td>
+        <td>24</td>
+        <td>26</td>
+        <td>22</td>
+        <td>28</td>
+        <td>26</td>
+        <td>28</td>
+        <td>28</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>21</td>
+        <td>49</td>
+        <td>35</td>
+        <td>14</td>
+        <td>49</td>
+        <td>35</td>
+        <td>35</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>46</td>
+        <td>10</td>
+        <td>25</td>
+        <td>17</td>
+        <td>7</td>
+        <td>25</td>
+        <td>18</td>
+        <td>IS</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Taurus (16) in Virgo Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>8</td>
+        <td>11</td>
+        <td>11</td>
+        <td>8</td>
+        <td>9</td>
+        <td>9</td>
+        <td>10</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>4</td>
+        <td>9</td>
+        <td>13</td>
+        <td>8</td>
+        <td>9</td>
+        <td>1</td>
+        <td>1</td>
+        <td>17</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>14</td>
+        <td>52</td>
+        <td>3</td>
+        <td>49</td>
+        <td>52</td>
+        <td>3</td>
+        <td>3</td>
+        <td>38</td>
+        <td>21</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>7</td>
+        <td>56</td>
+        <td>32</td>
+        <td>25</td>
+        <td>56</td>
+        <td>32</td>
+        <td>32</td>
+        <td>49</td>
+        <td>11</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Gemini (9) in Virgo Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>2</td>
+        <td>6</td>
+        <td>11</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>20</td>
+        <td>10</td>
+        <td>13</td>
+        <td>2</td>
+        <td>2</td>
+        <td>21</td>
+        <td>26</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>3</td>
+        <td>28</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>28</td>
+        <td>10</td>
+        <td>49</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 653
+
+Palas 32 14 18 32 14 14 35 25 56 0
+
+### Antardasa in the Dasha of Cancer (21) in Virgo Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>5</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>11</td>
+        <td>11</td>
+        <td>5</td>
+        <td>8</td>
+        <td>11</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>24</td>
+        <td>20</td>
+        <td>25</td>
+        <td>25</td>
+        <td>11</td>
+        <td>22</td>
+        <td>13</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>42</td>
+        <td>28</td>
+        <td>45</td>
+        <td>45</td>
+        <td>24</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>21</td>
+        <td>::</td>
+        <td>43</td>
+        <td>43</td>
+        <td>43</td>
+        <td>17</td>
+        <td>22</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Leo (5) in Virgo Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>6</td>
+        <td>2</td>
+        <td>2</td>
+        <td>7</td>
+        <td>4</td>
+        <td>11</td>
+        <td>6</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>15</td>
+        <td>10</td>
+        <td>24</td>
+        <td>24</td>
+        <td>1</td>
+        <td>28</td>
+        <td>8</td>
+        <td>10</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>52</td>
+        <td>35</td>
+        <td>42</td>
+        <td>42</td>
+        <td>45</td>
+        <td>14</td>
+        <td>43</td>
+        <td>35</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>56</td>
+        <td>17</td>
+        <td>21</td>
+        <td>21</td>
+        <td>53</td>
+        <td>7</td>
+        <td>25</td>
+        <td>17</td>
+        <td>21</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Virgo (9) in Virgo Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>8</td>
+        <td>8</td>
+        <td>11</td>
+        <td>2</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>2</td>
+        <td>2</td>
+        <td>21</td>
+        <td>26</td>
+        <td>9</td>
+        <td>13</td>
+        <td>20</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>3</td>
+        <td>28</td>
+        <td>28</td>
+        <td>10</td>
+        <td>49</td>
+        <td>52</td>
+        <td>3</td>
+        <td>28</td>
+        <td>35</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>32</td>
+        <td>14</td>
+        <td>14</td>
+        <td>35</td>
+        <td>25</td>
+        <td>56</td>
+        <td>32</td>
+        <td>14</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Libra (16) in Libra Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>CAP</td>
+        <td>AQS</td>
+        <td>PSC</td>
+        <td>SCP</td>
+        <td>LBR</td>
+        <td>VRG</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 654
+<page_number>654</page_number>
+
+<table>
+  <tbody>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>4</td>
+        <td>11</td>
+        <td>9</td>
+        <td>9</td>
+        <td>11</td>
+        <td>4</td>
+        <td>1</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>5</td>
+        <td>3</td>
+        <td>7</td>
+        <td>7</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>21</td>
+        <td>47</td>
+        <td>58</td>
+        <td>35</td>
+        <td>35</td>
+        <td>58</td>
+        <td>47</td>
+        <td>21</td>
+        <td>34</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>0</td>
+        <td>33</td>
+        <td>25</td>
+        <td>25</td>
+        <td>33</td>
+        <td>0</td>
+        <td>41</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Scorpio (7) in Libra Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>7</td>
+        <td>10</td>
+        <td>4</td>
+        <td>4</td>
+        <td>10</td>
+        <td>7</td>
+        <td>4</td>
+        <td>9</td>
+        <td>4</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>36</td>
+        <td>31</td>
+        <td>47</td>
+        <td>15</td>
+        <td>47</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>48</td>
+        <td>52</td>
+        <td>45</td>
+        <td>45</td>
+        <td>52</td>
+        <td>48</td>
+        <td>0</td>
+        <td>10</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Sagittarius (10) in Libra Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>5</td>
+        <td>2</td>
+        <td>10</td>
+        <td>11</td>
+        <td>1</td>
+        <td>11</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>23</td>
+        <td>23</td>
+        <td>13</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>44</td>
+        <td>29</td>
+        <td>29</td>
+        <td>44</td>
+        <td>36</td>
+        <td>58</td>
+        <td>21</td>
+        <td>58</td>
+        <td>36</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>6</td>
+        <td>38</td>
+        <td>38</td>
+        <td>6</td>
+        <td>52</td>
+        <td>33</td>
+        <td>42</td>
+        <td>33</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Capricorn (4) in Libra Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>9</td>
+        <td>4</td>
+        <td>5</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>9</td>
+        <td>23</td>
+        <td>1</td>
+        <td>7</td>
+        <td>61</td>
+        <td>7</td>
+        <td>1</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gb.</td>
+        <td>23</td>
+        <td>23</td>
+        <td>29</td>
+        <td>26</td>
+        <td>35</td>
+        <td>8</td>
+        <td>35</td>
+        <td>26</td>
+        <td>29</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>52</td>
+        <td>52</td>
+        <td>38</td>
+        <td>45</td>
+        <td>25</td>
+        <td>40</td>
+        <td>25</td>
+        <td>45</td>
+        <td>38</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Aquarius (4) in Libra Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+    </tr>
+  </thead>
+</table>
+
+<page_number>Page 655</page_number>
+
+<table>
+  <tbody>
+    <tr>
+        <td>Lord</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>8</td>
+        <td>4</td>
+        <td>5</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>23</td>
+        <td>1</td>
+        <td>7</td>
+        <td>6</td>
+        <td>7</td>
+        <td>1</td>
+        <td>23</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>23</td>
+        <td>29</td>
+        <td>26</td>
+        <td>35</td>
+        <td>8</td>
+        <td>35</td>
+        <td>26</td>
+        <td>29</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>52</td>
+        <td>38</td>
+        <td>45</td>
+        <td>25</td>
+        <td>40</td>
+        <td>25</td>
+        <td>45</td>
+        <td>38</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Pisces (10) in Libra Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>PSC</td>
+        <td>SCP</td>
+        <td>LBR</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>CAP</td>
+        <td>AQS</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>10</td>
+        <td>11</td>
+        <td>1</td>
+        <td>11</td>
+        <td>10</td>
+        <td>2</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+        <td>3</td>
+        <td>3</td>
+        <td>13</td>
+        <td>23</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>44</td>
+        <td>36</td>
+        <td>58</td>
+        <td>21</td>
+        <td>58</td>
+        <td>36</td>
+        <td>44</td>
+        <td>29</td>
+        <td>29</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>6</td>
+        <td>52</td>
+        <td>33</td>
+        <td>42</td>
+        <td>33</td>
+        <td>52</td>
+        <td>6</td>
+        <td>38</td>
+        <td>38</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Scorpio (7) in Libra Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>SCP</td>
+        <td>LBR</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>CAP</td>
+        <td>AQS</td>
+        <td>PSC</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>7</td>
+        <td>4</td>
+        <td>9</td>
+        <td>4</td>
+        <td>7</td>
+        <td>10</td>
+        <td>4</td>
+        <td>4</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>47</td>
+        <td>15</td>
+        <td>47</td>
+        <td>31</td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>36</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>48</td>
+        <td>0</td>
+        <td>10</td>
+        <td>0</td>
+        <td>48</td>
+        <td>52</td>
+        <td>45</td>
+        <td>45</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Libra (16) in Libra Amsa
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>LBR</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>CAP</td>
+        <td>AQS</td>
+        <td>PSC</td>
+        <td>SCP</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>8</td>
+        <td>1</td>
+        <td>4</td>
+        <td>11</td>
+        <td>9</td>
+        <td>9</td>
+        <td>11</td>
+        <td>4</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+        <td>5</td>
+        <td>3</td>
+        <td>7</td>
+        <td>7</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>21</td>
+        <td>34</td>
+        <td>21</td>
+        <td>47</td>
+        <td>58</td>
+        <td>35</td>
+        <td>35</td>
+        <td>58</td>
+        <td>47</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>42</td>
+        <td>41</td>
+        <td>0</td>
+        <td>32</td>
+        <td>25</td>
+        <td>25</td>
+        <td>33</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 656</page_number>
+
+## Antardasa in the Dasha of Virgo (9) in Libra Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>8</td>
+        <td>9</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>9</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>24</td>
+        <td>3</td>
+        <td>0</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>dh.</td>
+        <td>19</td>
+        <td>34</td>
+        <td>15</td>
+        <td>21</td>
+        <td>8</td>
+        <td>8</td>
+        <td>21</td>
+        <td>15</td>
+        <td>34</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>32</td>
+        <td>42</td>
+        <td>10</td>
+        <td>42</td>
+        <td>40</td>
+        <td>40</td>
+        <td>42</td>
+        <td>10</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Cancer (21) in Scorpio Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>5</td>
+        <td>1</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>2</td>
+        <td>2</td>
+        <td>10</td>
+        <td>8</td>
+        <td>5</td>
+        <td>11</td>
+        <td>11</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>16</td>
+        <td>19</td>
+        <td>11</td>
+        <td>26</td>
+        <td>15</td>
+        <td>9</td>
+        <td>21</td>
+        <td>21</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>2</td>
+        <td>32</td>
+        <td>9</td>
+        <td>30</td>
+        <td>20</td>
+        <td>4</td>
+        <td>37</td>
+        <td>37</td>
+        <td>4</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>47</td>
+        <td>5</td>
+        <td>46</td>
+        <td>42</td>
+        <td>56</td>
+        <td>11</td>
+        <td>41</td>
+        <td>41</td>
+        <td>11</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Leo (5) in Scorpio Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>CR</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>6</td>
+        <td>11</td>
+        <td>4</td>
+        <td>6</td>
+        <td>2</td>
+        <td>2</td>
+        <td>6</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>14</td>
+        <td>8</td>
+        <td>4</td>
+        <td>26</td>
+        <td>29</td>
+        <td>23</td>
+        <td>23</td>
+        <td>29</td>
+        <td>19</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>39</td>
+        <td>22</td>
+        <td>53</td>
+        <td>30</td>
+        <td>18</td>
+        <td>43</td>
+        <td>43</td>
+        <td>18</td>
+        <td>32</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>4</td>
+        <td>20</td>
+        <td>1</td>
+        <td>42</td>
+        <td>9</td>
+        <td>15</td>
+        <td>15</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha Gemini (9) in Scorpio Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>2</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>2</td>
+        <td>23</td>
+        <td>16</td>
+        <td>0</td>
+        <td>0</td>
+        <td>16</td>
+        <td>11</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>4</td>
+        <td>47</td>
+        <td>43</td>
+        <td>44</td>
+        <td>41</td>
+        <td>41</td>
+        <td>44</td>
+        <td>9</td>
+        <td>22</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 657
+
+Palas 11 26 15 40 51 51 40 46 20 0
+
+**Antardasa in the Dasha of Taurus (16) in Scorpio Amsa**
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>TRS</td>
+        <td>ARS</td>
+        <td>PSC</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>GMN</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>3</td>
+        <td>10</td>
+        <td>8</td>
+        <td>8</td>
+        <td>10</td>
+        <td>10</td>
+        <td>11</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>18</td>
+        <td>9</td>
+        <td>27</td>
+        <td>27</td>
+        <td>9</td>
+        <td>26</td>
+        <td>4</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>37</td>
+        <td>50</td>
+        <td>46</td>
+        <td>54</td>
+        <td>54</td>
+        <td>46</td>
+        <td>30</td>
+        <td>53</td>
+        <td>40</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>14</td>
+        <td>2</td>
+        <td>26</td>
+        <td>26</td>
+        <td>2</td>
+        <td>42</td>
+        <td>1</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Aries (7) in Scorpio Amsa**
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>ARS</td>
+        <td>PSC</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>GMN</td>
+        <td>TRS</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>9</td>
+        <td>3</td>
+        <td>3</td>
+        <td>9</td>
+        <td>8</td>
+        <td>4</td>
+        <td>8</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>25</td>
+        <td>23</td>
+        <td>27</td>
+        <td>27</td>
+        <td>23</td>
+        <td>15</td>
+        <td>26</td>
+        <td>23</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>6</td>
+        <td> </td>
+        <td>12</td>
+        <td>12</td>
+        <td>1</td>
+        <td>20</td>
+        <td>30</td>
+        <td>42</td>
+        <td>50</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>59</td>
+        <td>24</td>
+        <td>33</td>
+        <td>33</td>
+        <td>24</td>
+        <td>56</td>
+        <td>42</td>
+        <td>15</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Pisces (10) in Scorpio Amsa**
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>PSC</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>GMN</td>
+        <td>TRS</td>
+        <td>ARS</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>5</td>
+        <td>6</td>
+        <td>0</td>
+        <td>10</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>28</td>
+        <td>10</td>
+        <td>10</td>
+        <td>28</td>
+        <td>9</td>
+        <td>29</td>
+        <td>16</td>
+        <td>9</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>36</td>
+        <td>0</td>
+        <td>18</td>
+        <td>44</td>
+        <td>46</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>16</td>
+        <td>30</td>
+        <td>30</td>
+        <td>16</td>
+        <td>13</td>
+        <td>9</td>
+        <td>40</td>
+        <td>2</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Aquarius (4) in Scorpio Amsa**
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>GMN</td>
+        <td>TRS</td>
+        <td>ARS</td>
+        <td>PSC</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+Page 658
+
+<table>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>8</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>6</td>
+        <td>17</td>
+        <td>21</td>
+        <td>23</td>
+        <td>0</td>
+        <td>27</td>
+        <td>27</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>58</td>
+        <td>58</td>
+        <td>36</td>
+        <td>37</td>
+        <td>43</td>
+        <td>41</td>
+        <td>54</td>
+        <td>12</td>
+        <td>36</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>37</td>
+        <td>37</td>
+        <td>30</td>
+        <td>41</td>
+        <td>15</td>
+        <td>51</td>
+        <td>26</td>
+        <td>33</td>
+        <td>30</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Capricorn (4) in Scorpio Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th colspan="2">ARS</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th colspan="2">SAT</th>
+    </tr>
+    <tr>
+        <th>Total</th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>8</td>
+        <td>3</td>
+        <td>5</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>17</td>
+        <td>21</td>
+        <td>23</td>
+        <td>0</td>
+        <td>27</td>
+        <td>27</td>
+        <td>17</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>58</td>
+        <td>26</td>
+        <td>30</td>
+        <td>43</td>
+        <td>41</td>
+        <td>54</td>
+        <td>12</td>
+        <td>26</td>
+        <td>58</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>37</td>
+        <td>30</td>
+        <td>41</td>
+        <td>15</td>
+        <td>51</td>
+        <td>26</td>
+        <td>23</td>
+        <td>30</td>
+        <td>37</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Sagittarius (10) in Scorpio Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SAG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th colspan="2">CAP</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th colspan="2">SAT</th>
+    </tr>
+    <tr>
+        <th>Total</th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>5</td>
+        <td>6</td>
+        <td>0</td>
+        <td>10</td>
+        <td>9</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>28</td>
+        <td>9</td>
+        <td>29</td>
+        <td>16</td>
+        <td>9</td>
+        <td>23</td>
+        <td>28</td>
+        <td>17</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>4</td>
+        <td>28</td>
+        <td>44</td>
+        <td>46</td>
+        <td>1</td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>16</td>
+        <td>13</td>
+        <td>9</td>
+        <td>40</td>
+        <td>2</td>
+        <td>24</td>
+        <td>16</td>
+        <td>30</td>
+        <td>30</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Aries (7) in Sagittarius Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th colspan="2">SAG</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCR</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th colspan="2">JUP</th>
+    </tr>
+    <tr>
+        <th>Total</th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>5</td>
+        <td>1</td>
+        <td>7</td>
+        <td>5</td>
+        <td>4</td>
+        <td>7</td>
+        <td>1</td>
+        <td>5</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>26</td>
+        <td>3</td>
+        <td>16</td>
+        <td>19</td>
+        <td>6</td>
+        <td>16</td>
+        <td>13</td>
+        <td>26</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>24</td>
+        <td>12</td>
+        <td>48</td>
+        <td>12</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+        <td>24</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Taurus (16) in the Sagittarius Amsa**
+
+Page 659
+
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>5</td>
+        <td>6</td>
+        <td>9</td>
+        <td>5</td>
+        <td>6</td>
+        <td>1</td>
+        <td>6</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>8</td>
+        <td>9</td>
+        <td>18</td>
+        <td>8</td>
+        <td>21</td>
+        <td>13</td>
+        <td>36</td>
+        <td>13</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>G h.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>36</td>
+        <td>2</td>
+        <td>24</td>
+        <td>36</td>
+        <td>12</td>
+        <td>6</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Gemini (9) in Sagittarius Amsa
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+        <td>9</td>
+        <td>5</td>
+        <td>7</td>
+        <td>10</td>
+        <td>7</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>20</td>
+        <td>12</td>
+        <td>31</td>
+        <td>8</td>
+        <td>16</td>
+        <td>24</td>
+        <td>16</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>0</td>
+        <td>36</td>
+        <td>24</td>
+        <td>48</td>
+        <td>0</td>
+        <td>48</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Cancer (21) in Sagittarius Amsa
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>4</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>4</td>
+        <td>0</td>
+        <td>10</td>
+        <td>4</td>
+        <td>5</td>
+        <td>1</td>
+        <td>5</td>
+        <td>4</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>27</td>
+        <td>18</td>
+        <td>20</td>
+        <td>9</td>
+        <td>19</td>
+        <td>6</td>
+        <td>19</td>
+        <td>9</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>0</td>
+        <td>24</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>36</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>Total</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Leo (5) in Sagittarius Amsa
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>5</td>
+        <td>9</td>
+        <td>4</td>
+        <td>6</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>0</td>
+        <td>18</td>
+        <td>6</td>
+        <td>0</td>
+        <td>6</td>
+        <td>18</td>
+        <td>0</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+### Antardasa in the Dasha of Virgo (9) in Sagittarius Amsa
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>VRG</td>
+        <td>LBR</td>
+        <td>SCP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 660</page_number>
+
+<table>
+  <thead>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>9</td>
+        <td>5</td>
+        <td>7</td>
+        <td>10</td>
+        <td>7</td>
+        <td>5</td>
+        <td>9</td>
+        <td>10</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>8</td>
+        <td>16</td>
+        <td>24</td>
+        <td>16</td>
+        <td>8</td>
+        <td>21</td>
+        <td>20</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Ch.</td>
+        <td>36</td>
+        <td>24</td>
+        <td>48</td>
+        <td>0</td>
+        <td>48</td>
+        <td>24</td>
+        <td>36</td>
+        <td>24</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Libra (16) in the Sagittarius Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>A RS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>1</td>
+        <td>7</td>
+        <td>1</td>
+        <td>6</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>13</td>
+        <td>6</td>
+        <td>13</td>
+        <td>21</td>
+        <td>8</td>
+        <td>9</td>
+        <td>10</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>12</td>
+        <td>0</td>
+        <td>12</td>
+        <td>36</td>
+        <td>24</td>
+        <td>36</td>
+        <td>-</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Scorpio (7) in Sagittarius Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JU P</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>5</td>
+        <td>8</td>
+        <td>5</td>
+        <td>1</td>
+        <td>7</td>
+        <td>5</td>
+        <td>4</td>
+        <td>7</td>
+        <td>1</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>26</td>
+        <td>12</td>
+        <td>26</td>
+        <td>13</td>
+        <td>16</td>
+        <td>19</td>
+        <td>6</td>
+        <td>16</td>
+        <td>53</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>24</td>
+        <td>0</td>
+        <td>24</td>
+        <td>12</td>
+        <td>48</td>
+        <td>12</td>
+        <td>0</td>
+        <td>48</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Sagittarius (10) in Sagittarius Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>8</td>
+        <td>7</td>
+        <td>10</td>
+        <td>1</td>
+        <td>6</td>
+        <td>10</td>
+        <td>7</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>12</td>
+        <td>6</td>
+        <td>24</td>
+        <td>6</td>
+        <td>0</td>
+        <td>24</td>
+        <td>6</td>
+        <td>12</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Capricorn (4) in Capricorn Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>M RS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th> </th>
+    </tr>
+  </thead>
+</table>
+
+<page_number>Page 661</page_number>
+
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Aquarius (4) in Capricorn Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>9</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>7</td>
+        <td>7</td>
+        <td>19</td>
+        <td>28</td>
+        <td>1</td>
+        <td>2</td>
+        <td>29</td>
+        <td>24</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>45</td>
+        <td>24</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>45</td>
+        <td>42</td>
+        <td>28</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>53</td>
+        <td>42</td>
+        <td>18</td>
+        <td>32</td>
+        <td>14</td>
+        <td>53</td>
+        <td>21</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Pisces (10) in Capricorn Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>7</td>
+        <td>19</td>
+        <td>28</td>
+        <td> </td>
+        <td>2</td>
+        <td>25</td>
+        <td>24</td>
+        <td>2</td>
+        <td>7</td>
+        <td>q</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>9</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>24</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>45</td>
+        <td>42</td>
+        <td>28</td>
+        <td>45</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>42</td>
+        <td>118</td>
+        <td>32</td>
+        <td>14</td>
+        <td>53</td>
+        <td>21</td>
+        <td>14</td>
+        <td>53</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Scorpio (7) in Capricorn Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>9</td>
+        <td>10</td>
+        <td>0</td>
+        <td>5</td>
+        <td>7</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>3</td>
+        <td>26</td>
+        <td>17</td>
+        <td>21</td>
+        <td>19</td>
+        <td>1</td>
+        <td>21</td>
+        <td>19</td>
+        <td>19</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>28</td>
+        <td>38</td>
+        <td>10</td>
+        <td>24</td>
+        <td>45</td>
+        <td>10</td>
+        <td>24</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>46</td>
+        <td>14</td>
+        <td>49</td>
+        <td>35</td>
+        <td>42</td>
+        <td>53</td>
+        <td>35</td>
+        <td>43</td>
+        <td>43</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Scorpio (7) in Capricorn Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>3</td>
+        <td>8</td>
+        <td>8</td>
+        <td>4</td>
+        <td>8</td>
+        <td>3</td>
+        <td>3</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>27</td>
+        <td>24</td>
+        <td>26</td>
+        <td>22</td>
+        <td>28</td>
+        <td>26</td>
+        <td>28</td>
+        <td>28</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>21</td>
+        <td>49</td>
+        <td>15</td>
+        <td>14</td>
+        <td>49</td>
+        <td>35</td>
+        <td>35</td>
+        <td>28</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>46</td>
+        <td>10</td>
+        <td>25</td>
+        <td>17</td>
+        <td>7</td>
+        <td>25</td>
+        <td>18</td>
+        <td>18</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 662</page_number>
+
+**Antardasa in toe Dasha of Libra (16) in Capricorn Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>8</td>
+        <td>11</td>
+        <td>11</td>
+        <td>8</td>
+        <td>9</td>
+        <td>9</td>
+        <td>10</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>4</td>
+        <td>9</td>
+        <td>13</td>
+        <td>8</td>
+        <td>9</td>
+        <td>1</td>
+        <td>1</td>
+        <td>17</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>14</td>
+        <td>52</td>
+        <td>3</td>
+        <td>49</td>
+        <td>52</td>
+        <td>3</td>
+        <td>3</td>
+        <td>38</td>
+        <td>21</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>7</td>
+        <td>56</td>
+        <td>32</td>
+        <td>35</td>
+        <td>56</td>
+        <td>32</td>
+        <td>32</td>
+        <td>49</td>
+        <td>11</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Virgo (9) in Capricorn Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>2</td>
+        <td>6</td>
+        <td>11</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>20</td>
+        <td>10</td>
+        <td>13</td>
+        <td>2</td>
+        <td>2</td>
+        <td>21</td>
+        <td>26</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>3</td>
+        <td>28</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>28</td>
+        <td>10</td>
+        <td>49</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>32</td>
+        <td>14</td>
+        <td>18</td>
+        <td>32</td>
+        <td>14</td>
+        <td>14</td>
+        <td>35</td>
+        <td>25.</td>
+        <td>56</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Cancer (21) in Capricorn Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>. Rashi</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>5</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>2</td>
+        <td>11</td>
+        <td>11</td>
+        <td>5</td>
+        <td>8</td>
+        <td>11</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>pays</td>
+        <td>7</td>
+        <td>24</td>
+        <td>20</td>
+        <td>25</td>
+        <td>25</td>
+        <td>19</td>
+        <td>22</td>
+        <td>13</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>45</td>
+        <td>42</td>
+        <td>28</td>
+        <td>45</td>
+        <td>45</td>
+        <td>24</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>53</td>
+        <td>31</td>
+        <td>14</td>
+        <td>53</td>
+        <td>53</td>
+        <td>43</td>
+        <td>17</td>
+        <td>32</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+**Antardasa in the Dasha of Leo (5) in Capricorn Amsa**
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LEO</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>3</td>
+        <td>6</td>
+        <td>2</td>
+        <td>2</td>
+        <td>7</td>
+        <td>4</td>
+        <td>11</td>
+        <td>6</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>15</td>
+        <td>10</td>
+        <td>24</td>
+        <td>24</td>
+        <td>1</td>
+        <td>28</td>
+        <td>8</td>
+        <td>10</td>
+        <td>24</td>
+        <td>9</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 663
+
+<table>
+  <tbody>
+    <tr>
+        <td>Gh.</td>
+        <td>52</td>
+        <td>35</td>
+        <td>42</td>
+        <td>42</td>
+        <td>45</td>
+        <td>14</td>
+        <td>49</td>
+        <td>35</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>56</td>
+        <td>18</td>
+        <td>21</td>
+        <td>21</td>
+        <td>53</td>
+        <td>7</td>
+        <td>25</td>
+        <td>18</td>
+        <td>21</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Gemini (9) in Capricorn Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>SCP</th>
+        <th>LBR</th>
+        <th>VRG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>11</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>8</td>
+        <td>8</td>
+        <td>11</td>
+        <td>2</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>2</td>
+        <td>2</td>
+        <td>21</td>
+        <td>26</td>
+        <td>9</td>
+        <td>13</td>
+        <td>20</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>3</td>
+        <td>28</td>
+        <td>28</td>
+        <td>10</td>
+        <td>49</td>
+        <td>52</td>
+        <td>3</td>
+        <td>28</td>
+        <td>35</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>32</td>
+        <td>14</td>
+        <td>14</td>
+        <td>35</td>
+        <td>25</td>
+        <td>56</td>
+        <td>32</td>
+        <td>14</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Taurus (16) in Aquarius Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>Total.</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>1</td>
+        <td>4</td>
+        <td>11</td>
+        <td>9</td>
+        <td>9</td>
+        <td>11</td>
+        <td>4</td>
+        <td>1</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>5</td>
+        <td>3</td>
+        <td>7</td>
+        <td>7</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>21</td>
+        <td>47</td>
+        <td>58</td>
+        <td>35</td>
+        <td>35</td>
+        <td>58</td>
+        <td>47</td>
+        <td>21</td>
+        <td>34</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>0</td>
+        <td>33</td>
+        <td>25</td>
+        <td>25</td>
+        <td>33</td>
+        <td>0</td>
+        <td>41</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Aries (7) In Aquarius Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>7</td>
+        <td>10</td>
+        <td>4</td>
+        <td>4</td>
+        <td>10</td>
+        <td>1</td>
+        <td>4</td>
+        <td>9</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td> </td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>36</td>
+        <td>31</td>
+        <td>47</td>
+        <td>15</td>
+        <td>47</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>48</td>
+        <td>52</td>
+        <td>45</td>
+        <td>45</td>
+        <td>52</td>
+        <td>48</td>
+        <td>0</td>
+        <td>10</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Pisces (10) in Aquarius Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>10</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 664
+
+<table>
+  <tbody>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>5</td>
+        <td>2</td>
+        <td>10</td>
+        <td>11</td>
+        <td>1</td>
+        <td>11</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>23</td>
+        <td>23</td>
+        <td>13</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>44</td>
+        <td>29</td>
+        <td>29</td>
+        <td>44</td>
+        <td>36</td>
+        <td>5</td>
+        <td>1</td>
+        <td>5</td>
+        <td>36</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>6</td>
+        <td>38</td>
+        <td>38</td>
+        <td>6</td>
+        <td>52</td>
+        <td>33</td>
+        <td>42</td>
+        <td>33</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Aquarius (4) in Aquarius Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>9</td>
+        <td>4</td>
+        <td>5</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>9</td>
+        <td>23</td>
+        <td>1</td>
+        <td>7</td>
+        <td>6</td>
+        <td>7</td>
+        <td>1</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>23</td>
+        <td>23</td>
+        <td>29</td>
+        <td>26</td>
+        <td>35</td>
+        <td>8</td>
+        <td>35</td>
+        <td>26</td>
+        <td>29</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>52</td>
+        <td>52</td>
+        <td>38</td>
+        <td>45</td>
+        <td>25</td>
+        <td>40</td>
+        <td>25</td>
+        <td>45</td>
+        <td>38</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Capricorn (4) in Aquarius Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>4</td>
+        <td>9</td>
+        <td>5</td>
+        <td>9</td>
+        <td>4</td>
+        <td>5</td>
+        <td>2</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>23</td>
+        <td>1</td>
+        <td>37</td>
+        <td>6</td>
+        <td>37</td>
+        <td>1</td>
+        <td>23</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>23</td>
+        <td>29</td>
+        <td>26</td>
+        <td>35</td>
+        <td>8</td>
+        <td>35</td>
+        <td>26</td>
+        <td>29</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>52</td>
+        <td>38</td>
+        <td>45</td>
+        <td>25</td>
+        <td>40</td>
+        <td>25</td>
+        <td>45</td>
+        <td>38</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Sagittarius (10) in Aquarius Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>10</td>
+        <td>11</td>
+        <td>1</td>
+        <td>11</td>
+        <td>10</td>
+        <td>2</td>
+        <td>5</td>
+        <td>5</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>3</td>
+        <td>3</td>
+        <td>0</td>
+        <td>3</td>
+        <td>3</td>
+        <td>13</td>
+        <td>23</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>44</td>
+        <td>36</td>
+        <td>58</td>
+        <td>21</td>
+        <td>58</td>
+        <td>36</td>
+        <td>44</td>
+        <td>29</td>
+        <td>29</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>6</td>
+        <td>52</td>
+        <td>33</td>
+        <td>42</td>
+        <td>33</td>
+        <td>52</td>
+        <td>6</td>
+        <td>38</td>
+        <td>38</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Aries (7) in Aquarius Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+    </tr>
+  </thead>
+</table>
+
+Page 665
+
+<table>
+  <thead>
+    <tr>
+        <th>Lords</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>7</td>
+        <td>4</td>
+        <td>9</td>
+        <td>4</td>
+        <td>7</td>
+        <td>10</td>
+        <td>4</td>
+        <td>4</td>
+        <td>10</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>2</td>
+        <td>5</td>
+        <td>3</td>
+        <td>5</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>31</td>
+        <td>47</td>
+        <td>16</td>
+        <td>47</td>
+        <td>31</td>
+        <td>36</td>
+        <td>26</td>
+        <td>21</td>
+        <td>36</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>48</td>
+        <td>0</td>
+        <td>10</td>
+        <td>0</td>
+        <td>48</td>
+        <td>52</td>
+        <td>45</td>
+        <td>45</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha or Taurus (16) in Aquarius Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>TRS</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>VEN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>3</td>
+        <td>1</td>
+        <td>3</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>8</td>
+        <td>1</td>
+        <td>4</td>
+        <td>11</td>
+        <td>9</td>
+        <td>9</td>
+        <td>11</td>
+        <td>4</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>24</td>
+        <td>0</td>
+        <td>5</td>
+        <td>3</td>
+        <td>7</td>
+        <td>7</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>21</td>
+        <td>34</td>
+        <td>21</td>
+        <td>47</td>
+        <td>58</td>
+        <td>35</td>
+        <td>35</td>
+        <td>58</td>
+        <td>47</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>42</td>
+        <td>41</td>
+        <td>0</td>
+        <td>33</td>
+        <td>25</td>
+        <td>25</td>
+        <td>33</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Gemini (9) in Aquarius Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>ARS</th>
+        <th>TRS</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MRS</th>
+        <th>VEN</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>8</td>
+        <td>9</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>9</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>24</td>
+        <td>3</td>
+        <td>0</td>
+        <td>6</td>
+        <td>6</td>
+        <td>0</td>
+        <td>3</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>19</td>
+        <td>34</td>
+        <td>15</td>
+        <td>21</td>
+        <td>8</td>
+        <td>8</td>
+        <td>21</td>
+        <td>15</td>
+        <td>34</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>32</td>
+        <td>42</td>
+        <td>10</td>
+        <td>42</td>
+        <td>40</td>
+        <td>40</td>
+        <td>42</td>
+        <td>10</td>
+        <td>42</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+<table>
+  <thead>
+    <tr>
+        <th colspan="11">Antardasa in the Dasha of Cancer (21) in Pisces Amsa</th>
+    </tr>
+    <tr>
+        <th>Rashi</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>5</td>
+        <td>1</td>
+        <td>2</td>
+        <td>3</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>2</td>
+        <td>21</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>2</td>
+        <td>2</td>
+        <td>10</td>
+        <td>8</td>
+        <td>5</td>
+        <td>11</td>
+        <td>11</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>16</td>
+        <td>19</td>
+        <td>H</td>
+        <td>26</td>
+        <td>15</td>
+        <td>9</td>
+        <td>21</td>
+        <td>21</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>2</td>
+        <td>32</td>
+        <td>9</td>
+        <td>30</td>
+        <td>20</td>
+        <td>4</td>
+        <td>37</td>
+        <td>37</td>
+        <td>4</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 666
+
+Palas 47 5 47 42 56 11 41 41 11 0
+
+# Antardasa lo the Dasha of Leo (5) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>3</td>
+        <td>6</td>
+        <td>11</td>
+        <td>4</td>
+        <td>6</td>
+        <td>2</td>
+        <td>2</td>
+        <td>6</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>14</td>
+        <td>8</td>
+        <td>4</td>
+        <td>26</td>
+        <td>29</td>
+        <td>23</td>
+        <td>23</td>
+        <td>29</td>
+        <td>19</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>19</td>
+        <td>22</td>
+        <td>53</td>
+        <td>30</td>
+        <td>18</td>
+        <td>43</td>
+        <td>43</td>
+        <td>18</td>
+        <td>32</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>4</td>
+        <td>20</td>
+        <td>1</td>
+        <td>42</td>
+        <td>9</td>
+        <td>15</td>
+        <td>b</td>
+        <td>9</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Virgo (9) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Month</td>
+        <td>11</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>2</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>2</td>
+        <td>23</td>
+        <td>16</td>
+        <td>0</td>
+        <td>0</td>
+        <td>16</td>
+        <td>11</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>4</td>
+        <td>47</td>
+        <td>43</td>
+        <td>44</td>
+        <td>41</td>
+        <td>41</td>
+        <td>44</td>
+        <td>9</td>
+        <td>22</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>11</td>
+        <td>26</td>
+        <td>15</td>
+        <td>40</td>
+        <td>51</td>
+        <td>51</td>
+        <td>40</td>
+        <td>46</td>
+        <td>20</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+# Antardasa in the Dasha of Libra (16) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>QS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>YEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>2</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>3</td>
+        <td>0</td>
+        <td>1</td>
+        <td>16</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>11</td>
+        <td>3</td>
+        <td>10</td>
+        <td>8</td>
+        <td>8</td>
+        <td>10</td>
+        <td>10</td>
+        <td>11</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>21</td>
+        <td>18</td>
+        <td>9</td>
+        <td>27</td>
+        <td>27</td>
+        <td>9</td>
+        <td>26</td>
+        <td>4</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>37</td>
+        <td>50</td>
+        <td>46</td>
+        <td>54</td>
+        <td>54</td>
+        <td>46</td>
+        <td>30</td>
+        <td>53</td>
+        <td>47</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>41</td>
+        <td>14</td>
+        <td>2</td>
+        <td>26</td>
+        <td>26</td>
+        <td>2</td>
+        <td>42</td>
+        <td>1</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Rashi Lord
+
+# Antardasa in the Dasha of Scorpio (7) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th> </th>
+    </tr>
+  </thead>
+</table>
+
+Page 667
+
+<table>
+  <thead>
+    <tr>
+        <th>Lord</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>7</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>6</td>
+        <td>9</td>
+        <td>3</td>
+        <td>3</td>
+        <td>9</td>
+        <td>8</td>
+        <td>4</td>
+        <td>8</td>
+        <td>3</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>25</td>
+        <td>23</td>
+        <td>27</td>
+        <td>27</td>
+        <td>23</td>
+        <td>15</td>
+        <td>26</td>
+        <td>23</td>
+        <td>18</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>6</td>
+        <td>1</td>
+        <td>12</td>
+        <td>12</td>
+        <td>1</td>
+        <td>20</td>
+        <td>30</td>
+        <td>43</td>
+        <td>50</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>59</td>
+        <td>24</td>
+        <td>33</td>
+        <td>33</td>
+        <td>20</td>
+        <td>56</td>
+        <td>42</td>
+        <td>15</td>
+        <td>14</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Sagittarius (10) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>1</td>
+        <td>5</td>
+        <td>6</td>
+        <td>0</td>
+        <td>10</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>28</td>
+        <td>17</td>
+        <td>17</td>
+        <td>28</td>
+        <td>9</td>
+        <td>29</td>
+        <td>16</td>
+        <td>9</td>
+        <td>23</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>36</td>
+        <td>4</td>
+        <td>18</td>
+        <td>44</td>
+        <td>44</td>
+        <td> </td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>16</td>
+        <td>30</td>
+        <td>30</td>
+        <td>16</td>
+        <td>13</td>
+        <td>9</td>
+        <td>40</td>
+        <td>9</td>
+        <td>24</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Capricorn (4) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>2</td>
+        <td>5</td>
+        <td>1</td>
+        <td>1</td>
+        <td>5</td>
+        <td>8</td>
+        <td>3</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>6</td>
+        <td>17</td>
+        <td>21</td>
+        <td>13</td>
+        <td>0</td>
+        <td>27</td>
+        <td>27</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>58</td>
+        <td>58</td>
+        <td>26</td>
+        <td>37</td>
+        <td>43</td>
+        <td>41</td>
+        <td>54</td>
+        <td>12</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>37</td>
+        <td>37</td>
+        <td>30</td>
+        <td>41</td>
+        <td>15</td>
+        <td>51</td>
+        <td>26</td>
+        <td>23</td>
+        <td>30</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+## Antardasa in the Dasha of Aquarius (4) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>AQS</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>4</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>2</td>
+        <td>5</td>
+        <td>11</td>
+        <td>2</td>
+        <td>5</td>
+        <td>8</td>
+        <td>3</td>
+        <td>5</td>
+        <td>2</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>6</td>
+        <td>17</td>
+        <td>21</td>
+        <td>23</td>
+        <td>0</td>
+        <td>27</td>
+        <td>27</td>
+        <td>17</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>58</td>
+        <td>26</td>
+        <td>37</td>
+        <td>43</td>
+        <td>41</td>
+        <td>54</td>
+        <td>12</td>
+        <td>26</td>
+        <td>58</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>37</td>
+        <td>30</td>
+        <td>41</td>
+        <td>15</td>
+        <td>51</td>
+        <td>26</td>
+        <td>23</td>
+        <td>30</td>
+        <td>37</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 668
+
+# Antardasa in the Dasha of Pisces (10) in Pisces Amsa
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>PSC</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th>VRG</th>
+        <th>LBR</th>
+        <th>SCP</th>
+        <th>SAG</th>
+        <th>CAP</th>
+        <th>AQS</th>
+        <th rowspan="2">Total</th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>1</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>1</td>
+        <td>5</td>
+        <td>6</td>
+        <td>0</td>
+        <td>10</td>
+        <td>9</td>
+        <td>1</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>28</td>
+        <td>9</td>
+        <td>29</td>
+        <td>16</td>
+        <td>9</td>
+        <td>23</td>
+        <td>28</td>
+        <td>17</td>
+        <td>17</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>36</td>
+        <td>4</td>
+        <td>18</td>
+        <td>44</td>
+        <td>46</td>
+        <td>1</td>
+        <td>36</td>
+        <td>26</td>
+        <td>26</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Palas</td>
+        <td>16</td>
+        <td>13</td>
+        <td>9</td>
+        <td>40</td>
+        <td>9</td>
+        <td>24</td>
+        <td>16</td>
+        <td>30</td>
+        <td>30</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Notes: The above tables show the Antardasa of the Rāśhis in the Savya chakra. In the same manner, the Antardasa in be worked out for the Apsavya chakra. It is not possible to give those tables here for lack of space.
+
+**Effect of Antardasa**
+
+मेषांशे स्वान्तरे भौमे ज्वरश्च व्रणसम्भवः ।
+बुधशुकेन्दुजीवेषु सुखं शत्रुभयं रवौ ॥ २॥
+
+2. Dasha or Aries Amsa-There will be wounds and fever in the Antardasa of Mars (that is Aries or Scorpio) in the Dasha of Aries Amsa. In the same Dasha and Antardasa of the Rāśhis owned by Mercury, Venus, Moon and Jupiter all kinds of happiness will be enjoyed. Danger from enemy will be experience in the Antardasa of the Sun.
+
+वृषांशे स्वान्तरे सौरे कलहो रोगसम्भवः ।
+विद्यालाभस्तनौ सौख्यं गुरौ तत्र गते फलम् ॥ ३॥
+देशत्यागो मृतिर्वापि शस्त्रघातो ज्वरोऽथवा ।
+वृषभस्वांशके विप्र कुजे तत्र गते फलम् ॥ ४॥
+वस्त्राभरणलाभश्च स्त्रीसुयोगो महत् सुखम् ।
+शुकेन्दुसुतचन्द्रेषु वृषभस्वांशके फलम् ॥ ५॥
+
+3-5. Dasha or Taurus Amsa-Effects like quarrels, diseases will be experienced in Antardasa of Saturn (that is Capricorn or Aquarius). There will be gains of education and physical felicity in the Antardasa of Jupiter (Sagittarius or Pisces), going away from home, death or distress from fevers in the Antardasa of Mars (Aries and Scorpio) and gains of garments, happy association with women in the Antardasa of the rāśhis owned by Venus and Mercury. Danger from the king and violent animals may be expected in the Antardasa of rashi (Leo) owned by the Sun.
+
+नृपाद् भयं पितृमृतिः स्ववदाद्यैर्भयं रवौ ।
+मिथुने स्वांशके शुक्रे धनवस्त्रसमागमः ॥ ६॥
+
+Page 669
+
+पितृमातृमृतिर्भीतिर्ज्वरश्च व्रणसम्भवः ।
+दूरदेशप्रयाणं च मिथुने स्वांशके कुजे ॥ ७॥
+बुद्धिविद्याविवृद्धिश्च महाविभवसम्भवः ।
+लोके मानश्च प्रीतिश्च मिथुने स्वांशके गुरौ ॥ ८॥
+विदेशगमनं व्याधिमरणं धननाशनम् ।
+बन्धुनाशोऽथवा विप्र मिथुने स्वांशके शनौ ॥ ९॥
+विद्यावस्त्रादिलाभश्च दारपुत्रादिजं सुखम् ।
+सर्वत्र मानमाप्नोति मिथुने स्वांशके बुधे ॥ १०॥
+
+6-10. Dasha of Gemini Amsa-The effects in the Antardasa of the rāśhis concerned will be as follows-
+
+Venus (Taurus or Libra)-Gain of wealth and garments. Mars (Aries and Scorpio)-Death of parents, danger, fever, wounds and travels to distant places.
+
+Jupiter (Sagittarius or Pisces)-Increase in intelligence, success in education, opulence and glory, popularity and affection towards others.
+
+Saturn (Capricorn or Aquarius)-Foreign journeys, diseases, fear of death, loss of wealth and kinsmen.
+
+Mercury (Gemini or Virgo)-Success in education, gains of garments etc., happiness from the wife and children and reverence from all quarters.
+
+कर्क स्वांशगते चन्द्रे पुत्रदारसुखं महत् ।
+ऐश्वर्यं लभते लोके मानं प्रीतिं तथैव च ॥ ११॥
+शत्रुभ्यश्च पशुभ्यश्च भयं राजकुलात् तथा ।
+आधिव्याधिभयं चैव कर्के स्वांशगते रवौ ॥ १२॥
+पुत्रदारसुहृत्सौख्यं धनवृद्धिस्तथैव च ।
+लोके मानं यशश्चैव कर्कांशे बुधशुक्रयोः ॥ १३॥
+विषशस्त्रमृतिर्भीतिं ज्वररोगादिसम्भवम् ।
+पीडां चैव समाप्नोति कर्के स्वांशगते कुजे ॥ १४॥
+विभवस्यातिलाभश्च शरीरेऽपि सुखं तथा ।
+नृपात् सम्मानलाभश्च कर्के स्वांशगते गुरौ ॥ १५॥
+वादव्याधिभयं घोरं सर्पवृश्चिकतो भयम् ।
+नानाकष्टमवाप्नोति कर्के स्वांशगते शनौ ॥ १६॥
+
+11-16. Dasha of Cancer Amsa - The effects in the various Antardasa of the rāśhis concerned will be as follows-
+
+Moon (Cancer) - Happiness from wife and children, gain of wealth and reverence from the public (popularity).
+
+Page 670
+
+Sun (Leo) - Danger from enemies, animals and the royal family, mental agony and fear of diseases.
+
+Mercury (Gemini or Virgo) and Venus (Taurus and Libra)-Happiness from wife, children and friends, increase in wealth, popularity and name and fame.
+
+Mars (Aries or Scorpio)-Danger from poison, weapons and diseases like fever.
+
+Jupiter (Sagittarius or Pisces)-Gains of wealth, physical felicity, honours from the king.
+
+Saturn (Capricorn or Aquarius) - Rheumatism, danger from snakes, scorpions and distress of all kinds.
+
+सिंहांशे स्वांशगे भौमे मुखरोगभयं दिशेत् ।
+पित्तज्वरकृतां बाधां शस्त्रक्षतमथापि वा ॥ १७॥
+धनवस्त्रादिलाभश्च स्त्रीपुत्रादिसुखं तथा ।
+बुधभार्गवयोर्विप्र सिंहांशे स्वान्तरस्थयोः ॥ १८॥
+उच्चात् पतनभीतिश्च स्वल्पद्रव्यसमागमः ।
+विदेशगमनं चैव सिंहे स्वान्तर्गते विधौ ॥ १९॥
+भयं शत्रुजनेभ्यश्च ज्वरादिव्याधिसम्भवः ।
+ज्ञानहानिर्मृतेर्भीतिः सिंहे स्वान्तर्गते रवौ ॥ २०॥
+धनधान्यादिलाभं च प्रसादं द्विजभूपयोः ।
+विद्यावृद्धिमवाप्नोति सिंहे स्वान्तर्गते गुरौ ॥ २१॥
+
+17-21. Dasha or Leo Amsa--The effects in the various Antardasa of rāśhis concerned will be as follows--
+
+Mars (Aries and Scorpio) --Diseases of the mouth, bilious fever and danger from weapon.
+
+Mercury, (Gemini or Virgo), Venus (Taurus and Libra) Gain of clothes, happiness from wife and children.
+
+Moon (Cancer)-Danger from fall from some height, meagre gains of wealth, foreign journeys.
+
+Sun (Leo) - Danger from enemies, fevers, loss of wisdom, fear of death.
+
+Jupiter (Sagittarius or Pisces)-Gains of wealth and grains, beneficence of the king and Brahmins, progress in education.
+
+Notes: The effects which are being described here are of the Antardasa of the rāśhis concerned. Their lords have been mentioned because they (rāśhis) yield effects according to the characteristics of their lords. For example, when we describe effects of the Antardasa of Jupiter; it means that the effects are of the Antardasa, of rāśhis owned by Jupiter, namely Sagittarius and Pisces. This clarification has been given so that there mal' be no confusion in the mind of the readers.
+
+कन्यायां स्वांशगे सौरे कष्टं प्राप्नोति मानवः ।
+
+Page 671
+<page_number>671</page_number>
+
+प्रयाणं च ज्वरं चैव क्षुद्भयं वैक्लवं तथा ॥ २२॥
+नृपप्रसादमैश्वर्यं सुहृद्बन्धुसमागमम् ।
+विद्यावृद्धिमवाप्नोति कन्यायां स्वांशके गुरौ ॥ २३॥
+पित्तज्वरभवा पीडा विदेशे गमनं तथा ।
+शस्त्रघातोऽग्निभीतिश्च कन्यायां स्वान्तरे कुजे ॥ २४॥
+भृत्यपुत्रार्थलाभश्च नानासुखसमागमः ।
+बन्धुभार्गवचन्द्रेषु कन्यास्वांशगतेषु च ॥ २५॥
+प्रयाणं रोगभीतिश्च कलहो बन्धुभिः सह ।
+शस्त्रघातभयं चैव कन्यांशे स्वांशगे रवौ ॥ २६॥
+
+22-26. Dasha or Virgo Amsa-The effects in the various Antardasa of the rāśhis concerned will be as follows-
+
+Saturn (Capricorn or Aquarius) - Many kinds of troubles, travels to distant places, fevers, distress from hunger.
+
+Jupiter (Sagittarius or Pisces)-Gains of wealth through the beneficence of the king, arrival of friends and kinsmen and success in education.
+
+Mars (Aries or Scorpio)-Bilious fever, travels to distant places, danger from fire and weapons.
+
+Mercury (Gemini or Virgo), Venus (Taurus and Libra) and Moon (Cancer)- Gains of wealth through sons and employees, many enjoyments.
+
+Sun (Leo)-Travel to distant lands, danger from diseases, quarrels with kinsmen, danger of assaults by weapons.
+
+तुले स्वान्तर्गते शुक्रे सद्बुद्धिश्च सुखोदयः ।
+स्त्रीपुत्रधनवस्त्रादिलाभो भवति निश्चितः ॥ २७॥
+पितृकष्टं सुहृद्वैरं शिरोरोगो ज्वरोदयः ।
+विषशस्त्राग्निभीतिश्च तुले स्वान्तर्गते कुजे ॥ २८॥
+द्रव्यरत्नादिलाभश्च धर्मकार्यं नृपादयः ।
+सर्वत्र सुखसम्प्राप्तिस्तुले स्वांशगते गुरौ ॥ २९॥
+प्रयाणं च महाव्याधिः क्षेत्रदेः क्षतिरेव च ।
+शत्रुवाधा च कार्येषु तुले स्वांशगते शनौ ॥ ३०॥
+पुत्रजन्म धनप्राप्तिः स्त्रीसुखं च मनःप्रियम् ।
+भाग्योदयश्च विज्ञेयस्तुले स्वान्तर्गते बुधे ॥ ३१॥
+
+27-31. Dasha of Libra Amsa-The effects in the various Antardasa of the rāśhis concerned will be as follows-
+
+Venus (Taurus and Libra)-Wisdom, comforts, happiness from wife, children, wealth, garments etc.
+
+<page_number>Page 672</page_number>
+
+Mars (Aries or Scorpio)-Distress to father, enmity with friends, danger from disease of forehead, fevers, poison, weapons etc.
+
+Jupiter (Sagittarius or Pisces)-Gain of wealth, acquisition of a kingdom, performance of religious rites, honours from the king and happiness all round.
+
+Saturn (Capricorn or Aquarius)-Travels to distant places, critical diseases, loss in agricultural sphere, danger from enemies.
+
+Mercury (Gemini or Virgo)-Birth of a son, gain of wealth, happiness from wife, joy, dawn of fortune.
+
+शशाङ्कबुधशुक्रेषु वृश्चिके स्वांशगेषु च ।
+नानाधान्यधनप्राप्तिर्व्याधिविनाशो महत् सुखम् ॥ ३२॥
+शत्रुक्षोभभयं व्याधिमर्थनाशं पितृभयम् ।
+श्वापदाद् भयमाप्नोति वृश्चिके स्वांशगे रवौ ॥ ३३॥
+
+32-33. Dasha of Scorpio Amsa-The following effects will be experienced in the Antardasa of the rāśhis concerned-
+
+Moon (Cancer); Mercury (Gemini or Virgo), Venus (Taurus or Libra)-Gain of wealth and grains in different ways, freedom from diseases, enjoyments of many kinds.
+
+Sun (Leo)-Danger from enemies, loss of wealth, distress to father, danger from wild and violent animals.
+
+Mars (Aries or Scorpio)-Troubles from wind and bile, wounds, danger from fire and weapon.
+
+Jupiter (Sagittarius or Pisces)-Gains of wealth, grains and gems, devotion towards deities and Brahmins, beneficence of the king.
+
+Saturn (Capricorn or Aquarius)-Loss of wealth, separation from kinsmen, mental anxiety, danger from enemies, diseases.
+
+वातपित्तभयं चैव मसूरीव्रणमादिशेत् ।
+अग्निशस्त्रादिभीतिश्च वृश्चिके स्वांशगे कुजे ॥ ३४॥
+धनं धान्यञ्च रत्नं च देवब्राह्मणपूजनम् ।
+राजप्रसादमाप्नोति वृश्चिके स्वांशगे गुरौ ॥ ३५॥
+धनबन्धुविनाशश्च जायते मानसी व्यथा ।
+शत्रुवाधा महाव्याधिर्वृश्चिके स्वांशगे शनौ ॥ ३६॥
+अतिदाहं ज्वरं छर्दि मुखरोगं विशेषतः ।
+नानाक्लेशमवाप्नोति चापांशे स्वांशगे कुजे ॥ ३७॥
+श्रियं विद्यां च सौभाग्यं शत्रुनाशं नृपात् सुखम् ।
+भार्गवेन्दुचन्द्राणां चापे स्वस्वांशके दिशेत् ॥ ३८॥
+भार्यावित्तविनाशं च कलहं च नृपाद् भयम् ।
+
+Page 673
+
+दूरयात्रामवाप्नोति चापांशे स्वांशगे रवौ ॥ ३९॥
+दानधर्मतपोलाभं राजपूजनमाप्नुयात् ।
+भार्याविभवलाभं च चापे स्वांशगते गुरौ ॥ ४०॥
+
+34-40. Dasha of Sagittarius Amsa-The following effects will be derived in the various Antardasa or the rāśhis owned by-
+
+Mars (Aries or Scorpio}-Heart burn, fevers, cold, disease of the mouth, many kinds of troubles.
+
+Venus (Taurus or Libra), Mercury (Gemini or Virgo), Moon (Cancer)-increase in wealth and property and fortune, progress in education, destruction of enemies, happiness from the king.
+
+Sun (Leo)-Loss of wife and wealth, quarrels, danger from the king, travels to distant lands.
+
+Jupiter (Sagittarius or Pisces) --Charity, self-mortifications, honours from the king, increase in religious mindedness, happiness from wife, gain of wealth.
+
+द्विजदेवनृपोद्भूतं कोपं बन्धुविनाशनम् ।
+देशत्यागमवाप्नोति मकरस्वांशगे शनौ ॥ ४१॥
+देवार्चनं तपोध्यानं सम्मानं भूपतेः कुले ।
+भार्गवज्ञेन्दुजीवानां मृगांशेऽन्तर्दशाफलम् ॥ ४२॥
+शिरोरोगं ज्वरं चैव करपादक्षतं दिशेत् ।
+रक्तपित्तातिसारांश्च मृगस्वांशगते कुजे ॥ ४३॥
+विनाशं पितृबन्धूनां ज्वररोगादिकं दिशेत् ।
+नृपशत्रुभयं चैव मृगांशस्वांशगे शनौ ॥ ४४॥
+
+41-44. Dasha of Capricorn Amsa-The following effects will be experienced in the various Antardasa of the rāśhis owned by-
+
+Saturn (Capricorn or Aquarius)-Wrath of Brahmins, deities and the king, loss of kinsmen, abandonment of the homeland.
+
+Venus (Taurus or Libra), Mercury (Gemini or Virgo), Moon (Cancer), Jupiter (Sagittarius or Pisces)-Devotion towards deities, self-mortification, honours from government.
+
+Mars (Aries or Scorpio)-Disease of the forehead, assaults on hands and feet, danger from dysentery, blood pollution and bilious troubles.
+
+Saturn (Capricorn or Aquarius) - Loss of father and kinsmen, fevers, danger from the king and the enemies.
+
+नानाविद्यार्थलाभश्च पुत्रस्त्रीमित्रजं सुखम् ।
+शरीरारोग्यमैश्वर्यं कुम्भे स्वांशगते भृगौ ॥ ४५॥
+ज्वराग्निचोरजा पीडा शत्रूणां च महद् भयम् ।
+
+Page 674
+
+मनोव्यथामवाप्नोति घटांशस्वान्तरे कुजे ॥ ४६॥
+नैरुज्यं च सुखं चैव सम्मानं भूपतेः द्विजात् ।
+मनःप्रसादमाप्नोति कुम्भांशस्वांशगे गुरौ ॥ ४७॥
+धातुत्रयप्रकोपं च कलहं देशविभ्रमम् ।
+क्षयव्याधिमवाप्नोति कुम्भांशस्वांशगे शनौ ॥ ४८॥
+पुत्रमित्रधनस्त्रीणां लाभं चैव मनःप्रियम् ।
+सौभाग्यवृद्धिमाप्नोति कुम्भांशस्वांशगे बुधे ॥ ४९॥
+
+45-49. Dasha of Aquarius Amsa-The following effects will be experienced in the Antardasa of the rāśhis owned by-
+
+Venus (Taurus or Libra)-Many kinds of educational attainments, gains of property, happiness from wife and children, sound health and increase in wealth.
+
+Mars (Aries or Scorpio)-Fevers, danger from fire and enemies, distress from enemies and mental agony.
+
+Saturn (Capricorn or Aquarius)-Danger of troubles from wind, bile and phlegm, quarrels, foreign journey, danger of suffering from tuberculosis.
+
+Jupiter (Sagittarius or Pisces) - Freedom from ill health, happiness honours from the king and joy.
+
+Mercury (Gemini or Virgo)-Happiness from wife, children and Wealth, joy, increase in good fortune.
+
+विद्यावृद्धिमवाप्नोति स्त्रीसुखं व्याधिनाशनम् ।
+सुहृत्सङ्गं मनःप्रीतिं मीनांशस्वांशगे विधौ ॥ ५०॥
+बन्धुभिः कलहं चैव चौरभीतिं मनोव्यथाम् ।
+स्थानभ्रंशमवाप्नोति मीनांशस्वांशगे रवौ ॥ ५१॥
+रणे विजयमाप्नोति पशुभूमिसुतागमम् ।
+धनवृद्धिश्च मीनांशे स्वांशयोर्बुधशुक्रयोः ॥ ५२॥
+पित्तरोगं विवादञ्च स्वजनैरपि मानवः ।
+शत्रूणां भयमाप्नोति मीनांशस्वांशगे कुजे ॥ ५३॥
+धनवस्त्रकलत्राणां लाभो भूपसमादरः ।
+प्रतिष्ठा बहुधा लोके मीनांशस्वांशगे गुरौ ॥ ५४॥
+धननाशो मनस्तापो वेश्यादीनां च सङ्गमात् ।
+देशत्यागो भवेद्वापि मीनांशस्वांशगे शनौ ॥ ५५॥
+
+50-55. Dasha or Pisces Amsa-The following will be the effects in the various Antardasa of the rāśhis owned by-
+
+Moon (Cancer)-Increase in wisdom and educational attainments, happiness from wife, freedom from disease, association with friends, joy and happiness.
+
+Page 675
+
+Sun (Leo)-Quarrels with kinsmen, danger from thieves, mental agony, loss of position.
+
+Mercury (Virgo or Gemini) and Venus (Taurus or Libra) Victory in war, birth of a son, gains of land and cattle, increase in wealth.
+
+Mars (Aries or Scorpio) --Bilious troubles, dissension with members of the family, danger from enemies.
+
+Jupiter (Sagittarius or Pisces) - Gain of wealth and grains, happiness from wife, honours from the king, name and fame.
+
+Saturn (Capricorn or Aquarius)-Loss of wealth, mental agony, abandonment of the home land on account of association with prostitutes.
+
+एवं प्राज्ञैश्च विज्ञेयं कालचक्रदशाफलम् ।
+अन्तर्दशाफलं चैव वामर्क्षेऽप्येवमेव च ॥ ५६॥
+इदं फलं मया प्रोक्तं धर्माऽधमकृतं पुरा ।
+तत्सर्वं पाणिभिर्नित्यं प्राप्यते नाऽत्र संशयः ॥ ५७॥
+सुहृदोऽन्तर्दशा भव्या पापस्यापि द्विजोत्तम ।
+शुभस्यापि रिपोश्चैवमशुभा च प्रकीर्तिता ॥ ५८॥
+
+56-58. The Sage said to Maitreya- O Brahmin! The effects of Antardasa in the Kalachakra Dasha which have been described above are based on Savya chakra. The effects of Antardasa in the Dasha of rāśhis in Apsavya chakra have to be assessed after taking into account the benefice and malefic natures of the lords of the rāśhis. People have to enjoy the good or suffer the bad results according to their good or bad actions in the previous births. Everybody suffers or enjoys accordingly. The peculiarity in this respect is that inauspicious results have been ascribed to malefic. But if during the Antardasa if the planet concerned be a friend of the lord of the Dasha, the results of the Antardasa will be favourable. If the planet concerned be a benefice but an enemy of the lord of the Dasha, his Antardasa effects will not prove favourable. This is how the Antardasa effects have to be analysed and conclusion arrived at.
+
+<page_number>Page 676</page_number>
+

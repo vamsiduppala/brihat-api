@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "originalFilesChecked": 314,
+  "changedOriginalFiles": [],
+  "missingOriginalFiles": [],
+  "workspaceLinks": [
+    {
+      "name": "@aura/api",
+      "target": "C:\\Users\\vamsi\\Documents\\proj\\cosmicmentor\\brihat-backend\\apps\\api",
+      "insideCopy": true
+    },
+    {
+      "name": "@aura/book",
+      "target": "C:\\Users\\vamsi\\Documents\\proj\\cosmicmentor\\brihat-backend\\packages\\book",
+      "insideCopy": true
+    },
+    {
+      "name": "@aura/engine",
+      "target": "C:\\Users\\vamsi\\Documents\\proj\\cosmicmentor\\brihat-backend\\packages\\engine",
+      "insideCopy": true
+    },
+    {
+      "name": "@aura/knowledge",
+      "target": "C:\\Users\\vamsi\\Documents\\proj\\cosmicmentor\\brihat-backend\\packages\\knowledge",
+      "insideCopy": true
+    },
+    {
+      "name": "@vim/vectors",
+      "target": "C:\\Users\\vamsi\\Documents\\proj\\cosmicmentor\\brihat-backend\\packages\\vectors",
+      "insideCopy": true
+    }
+  ]
+}

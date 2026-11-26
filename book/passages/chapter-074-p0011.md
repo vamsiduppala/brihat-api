@@ -1,0 +1,91 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+        <th>10</th>
+        <th>11</th>
+        <th>12</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>10</td>
+        <td>11</td>
+        <td>0</td>
+        <td>2</td>
+        <td>2</td>
+        <td>3</td>
+        <td>4</td>
+        <td>5</td>
+        <td>6</td>
+        <td>8</td>
+        <td>8</td>
+        <td>9</td>
+        <td>Sign</td>
+    </tr>
+    <tr>
+        <td>Amsa</td>
+        <td>26</td>
+        <td>27</td>
+        <td>29</td>
+        <td>0</td>
+        <td>29</td>
+        <td>27</td>
+        <td>26</td>
+        <td>27</td>
+        <td>29</td>
+        <td>0</td>
+        <td>29</td>
+        <td>27</td>
+        <td>Degree</td>
+    </tr>
+    <tr>
+        <td>Kala</td>
+        <td>28</td>
+        <td>44</td>
+        <td>0</td>
+        <td>16</td>
+        <td>0</td>
+        <td>44</td>
+        <td>28</td>
+        <td>44</td>
+        <td>0</td>
+        <td>16</td>
+        <td>0</td>
+        <td>44</td>
+        <td>Minute</td>
+    </tr>
+    <tr>
+        <td>Vikala</td>
+        <td>5</td>
+        <td>21</td>
+        <td>36</td>
+        <td>52</td>
+        <td>36</td>
+        <td>21</td>
+        <td>5</td>
+        <td>21</td>
+        <td>36</td>
+        <td>21</td>
+        <td>36</td>
+        <td>21</td>
+        <td>Second</td>
+    </tr>
+  </tbody>
+</table>
+
+Saptavarga of planets
+
+Page 743
+

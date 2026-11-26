@@ -1,0 +1,55 @@
+<table>
+  <tbody>
+    <tr>
+        <td>5th</td>
+        <td>Leo</td>
+        <td>Sagittarius</td>
+        <td>Aries</td>
+    </tr>
+    <tr>
+        <td>6th</td>
+        <td>Virgo</td>
+        <td>Capri</td>
+        <td>Taurus</td>
+    </tr>
+    <tr>
+        <td>7th</td>
+        <td>Libra</td>
+        <td>Aqua</td>
+        <td>Gemini</td>
+    </tr>
+    <tr>
+        <td>8th</td>
+        <td>Scorpio</td>
+        <td>Pisces</td>
+        <td>Cancer</td>
+    </tr>
+    <tr>
+        <td>9th</td>
+        <td>Sagittarius</td>
+        <td>Aries</td>
+        <td>Leo</td>
+    </tr>
+    <tr>
+        <td>10th</td>
+        <td>Capri</td>
+        <td>Taurus</td>
+        <td>Virgo</td>
+    </tr>
+    <tr>
+        <td>11th</td>
+        <td>Aqua</td>
+        <td>Gemini</td>
+        <td>Libra</td>
+    </tr>
+    <tr>
+        <td>12th</td>
+        <td>Pisces</td>
+        <td>Cancer</td>
+        <td>Scorpio</td>
+    </tr>
+  </tbody>
+</table>
+
+Example: The 16 Shodashamsa for Aries or Cancer, or Libra or Capricorn (movable signs) are distributed to the 16 signs (12 + 4) commencing from Aries. Similarly, for fixed signs from Leo and for dual signs from Sagittarius as shown in the above Speculum.
+

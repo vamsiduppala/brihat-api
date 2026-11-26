@@ -1,0 +1,13 @@
+node_modules/
+dist/
+apps/api/data/
+data/
+*.log
+*.tsbuildinfo
+.DS_Store
+
+# Secrets. The DeepSeek key must never be committed — it is already compiled into the
+# bundle and shipped in the APK, which is bad enough without it also being in git history.
+.env
+.env.local
+.env.*.local

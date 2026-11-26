@@ -1,0 +1,87 @@
+<table>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>GMN</td>
+        <td>CR</td>
+        <td>LEO</td>
+        <td>VRG</td>
+        <td>AQS</td>
+        <td>CAP</td>
+        <td>SAG</td>
+        <td>ARS</td>
+        <td>TRS</td>
+        <td>Total</td>
+    </tr>
+    <tr>
+        <td>Lord</td>
+        <td>MCY</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>SAT</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td> </td>
+    </tr>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>2</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>2</td>
+        <td>6</td>
+        <td>11</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>13</td>
+        <td>20</td>
+        <td>10</td>
+        <td>13</td>
+        <td>2</td>
+        <td>2</td>
+        <td>21</td>
+        <td>26</td>
+        <td>9</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>3</td>
+        <td>28</td>
+        <td>35</td>
+        <td>3</td>
+        <td>28</td>
+        <td>28</td>
+        <td>10</td>
+        <td>49</td>
+        <td>52</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 653
+
+Palas 32 14 18 32 14 14 35 25 56 0
+

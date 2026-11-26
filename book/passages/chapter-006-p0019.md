@@ -1,0 +1,136 @@
+<table>
+  <thead>
+    <tr>
+        <th>Signs</th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+        <th>10</th>
+        <th>11</th>
+        <th colspan="2">12</th>
+    </tr>
+    <tr>
+        <th>DIVISIONS</th>
+        <th>1st</th>
+        <th>1</th>
+        <th>10</th>
+        <th>3</th>
+        <th>12</th>
+        <th>5</th>
+        <th>2</th>
+        <th>7</th>
+        <th>4</th>
+        <th>9</th>
+        <th>6</th>
+        <th>11</th>
+        <th>8</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td>2nd</td>
+        <td>2</td>
+        <td>11</td>
+        <td>4</td>
+        <td>1</td>
+        <td>6</td>
+        <td>3</td>
+        <td>8</td>
+        <td>5</td>
+        <td>10</td>
+        <td>7</td>
+        <td>12</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>3rd</td>
+        <td>3</td>
+        <td>12</td>
+        <td>5</td>
+        <td>2</td>
+        <td>7</td>
+        <td>4</td>
+        <td>9</td>
+        <td>6</td>
+        <td>11</td>
+        <td>8</td>
+        <td>1</td>
+        <td>10</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>4th</td>
+        <td>4</td>
+        <td>1</td>
+        <td>6</td>
+        <td>3</td>
+        <td>8</td>
+        <td>5</td>
+        <td>10</td>
+        <td>7</td>
+        <td>12</td>
+        <td>9</td>
+        <td>2</td>
+        <td>11</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>5th</td>
+        <td>5</td>
+        <td>2</td>
+        <td>7</td>
+        <td>4</td>
+        <td>9</td>
+        <td>6</td>
+        <td>11</td>
+        <td>8</td>
+        <td>1</td>
+        <td>10</td>
+        <td>3</td>
+        <td>12</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>6th</td>
+        <td>6</td>
+        <td>3</td>
+        <td>8</td>
+        <td>5</td>
+        <td>10</td>
+        <td>7</td>
+        <td>12</td>
+        <td>9</td>
+        <td>2</td>
+        <td>11</td>
+        <td>4</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>7th</td>
+        <td>7</td>
+        <td>4</td>
+        <td>9</td>
+        <td>6</td>
+        <td>11</td>
+        <td>8</td>
+        <td>1</td>
+        <td>#</td>
+        <td>3</td>
+        <td>12</td>
+        <td>5</td>
+        <td>2</td>
+    </tr>
+  </tbody>
+</table>
+
+Example: For odd sings, the Dashamsas are the 10 signs counted successively therefrom. For even signs, these falls in 10 successive signs counted from the 9th thereof.
+

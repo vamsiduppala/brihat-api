@@ -1,0 +1,91 @@
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>GMN</th>
+        <th>TRS</th>
+        <th>ARS</th>
+        <th>PSC</th>
+        <th>AQS</th>
+        <th>CAP</th>
+        <th>SAG</th>
+        <th>CR</th>
+        <th>LEO</th>
+        <th> </th>
+    </tr>
+    <tr>
+        <th>Lord</th>
+        <th>MCY</th>
+        <th>VEN</th>
+        <th>MRS</th>
+        <th>JUP</th>
+        <th>SAT</th>
+        <th>SAT</th>
+        <th>JUP</th>
+        <th>MN</th>
+        <th>SN</th>
+        <th>Total</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>1</td>
+        <td>0</td>
+        <td>0</td>
+        <td>1</td>
+        <td>2</td>
+        <td>0</td>
+        <td>9</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>11</td>
+        <td>8</td>
+        <td>8</td>
+        <td>0</td>
+        <td>5</td>
+        <td>5</td>
+        <td>0</td>
+        <td>2</td>
+        <td>6</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>9</td>
+        <td>2</td>
+        <td>23</td>
+        <td>16</td>
+        <td>0</td>
+        <td>0</td>
+        <td>16</td>
+        <td>11</td>
+        <td>8</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Gh.</td>
+        <td>4</td>
+        <td>47</td>
+        <td>43</td>
+        <td>44</td>
+        <td>41</td>
+        <td>41</td>
+        <td>44</td>
+        <td>9</td>
+        <td>22</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 657
+
+Palas 11 26 15 40 51 51 40 46 20 0
+
+**Antardasa in the Dasha of Taurus (16) in Scorpio Amsa**
+

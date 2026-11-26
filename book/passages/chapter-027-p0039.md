@@ -1,0 +1,26 @@
+<table>
+  <tbody>
+    <tr>
+        <td>25</td>
+        <td>10</td>
+        <td>32.2</td>
+        <td>27</td>
+        <td>50</td>
+        <td>35.6</td>
+        <td>30</td>
+        <td>29</td>
+        <td>39.0</td>
+    </tr>
+    <tr>
+        <td>25</td>
+        <td>15</td>
+        <td>32.3</td>
+        <td>27</td>
+        <td>54</td>
+        <td>35.7</td>
+        <td>30</td>
+        <td>34</td>
+        <td>39.1</td>
+    </tr>
+  </tbody>
+</table>

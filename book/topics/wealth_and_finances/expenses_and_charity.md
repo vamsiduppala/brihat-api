@@ -1,0 +1,4145 @@
+# wealth_and_finances → expenses_and_charity
+
+Verbatim source passages. Topic labels are navigation metadata. Conditions, qualifications, tables and original wording are retained.
+
+- [volume-1-front-matter-p0004: 1. THE CREATION](#volume-1-front-matter-p0004) — chapter front matter, lines 29–248
+- [chapter-007-p0019: 37-38. NAMES OF BHAVAS: The 12 houses are: Thanu, Dhana, Sahaja, Bandhu, Putra, Ari (अरि), Yuvati, Randhra, Dharma, Karma, Laabba and Vyaya are in order the names of houses. I expl](#chapter-007-p0019) — chapter 7, lines 4725–4764
+- [chapter-009-p0004: 3-6. SHORT-LIFE COMBINATIONS (up to shloka 23): Should the Moon be in the 6 th - 8 th , or the 12 th from the ascendant and be in aspect to a malefic, the child will die soon. If i](#chapter-009-p0004) — chapter 9, lines 5003–5021
+- [chapter-011-p0014: 13. TWELFTH HOUSE: From the 12th house, one can know about expenses, history of enemies, doe's own death etc.](#chapter-011-p0014) — chapter 11, lines 5418–5422
+- [chapter-013-p0008: 9. EXPENSES ON GOOD ACCOUNTS: Jupiter in the 11th, Venus in the 2nd, and a benefice in the 12th while the 2nd lord is conjunct a benefice there will be expenses on religious or cha](#chapter-013-p0008) — chapter 13, lines 5774–5782
+- [chapter-023-p0002: 1-4. O Brahmin, now I tell you about the effects of the 12th house. There will be expenses on good accounts if the 12th lord is with a benefice, or be in own house or be exalted or](#chapter-023-p0002) — chapter 23, lines 7162–7172
+- [chapter-023-p0003: 5-6. And if the 12th lord is in the 6th/8th or be in enemy's Navamsha, debilitation Navamsha or in 8th in Navamsha, one will be devoid of happiness from wife, be troubled by expens](#chapter-023-p0003) — chapter 23, lines 7173–7179
+- [chapter-023-p0004: 7. Just as these effects are derived from the ascendant in regard to the native, similar deductions be made about co-born etc. from the 3rd and other houses.](#chapter-023-p0004) — chapter 23, lines 7180–7192
+- [chapter-023-p0011: 14. If the ascendant lord is in the 12th while the 12th lord is in the ascendant with Venus, expense will be on religious grounds.](#chapter-023-p0011) — chapter 23, lines 7242–7250
+- [chapter-024-p0040: 39. If the 4th lord is in the 3rd, the native will be valorous. He will have servants, be liberal, virtuous and charitable and will possess self-earned wealth. He will be free from](#chapter-024-p0040) — chapter 24, lines 7550–7560
+- [chapter-024-p0048: 47. If the 4th lord is in the 11th, the native will have fear of secret disease, be liberal, virtuous, charitable and helpful to others.](#chapter-024-p0048) — chapter 24, lines 7613–7619
+- [chapter-024-p0091: 84. If the 7th lord is in the 12th, the Native will incur penury, be a miser and his livelihood will be related to clothes. His wife will be a spendthrift.](#chapter-024-p0091) — chapter 24, lines 8113–8118
+- [chapter-024-p0108: 101. If the 9th lord is in the 5th the native will be endowed with sons and prosperity, devoted to elders, bold, charitable and learned.](#chapter-024-p0108) — chapter 24, lines 8246–8256
+- [chapter-024-p0118: 110. If the 10th lord is in the 2nd, the native will be wealthy, virtuous, honoured by the king, charitable and will enjoy happiness from father and others.](#chapter-024-p0118) — chapter 24, lines 8364–8378
+- [chapter-024-p0119: Effects of the Bhava Lords — complete table](#chapter-024-p0119) — chapter 24, lines 8379–8408
+- [chapter-024-p0130: 120. If the 10th lord is in the 12th, the native will spend through royal abodes (i e, kings), will have fear from enemies and will be worried in spite of being skilful.](#chapter-024-p0130) — chapter 24, lines 8495–8507
+- [chapter-024-p0132: 122. If the 11th lord is in the 2nd, the native will be endowed with all kinds of wealth and all kinds of accomplishments, be charitable, religious and always happy.](#chapter-024-p0132) — chapter 24, lines 8515–8519
+- [chapter-024-p0137: 127. If the 11th lord is in the 7th, the Dative will always gain through his wife's relatives, be liberal, virtuous, sensuous and will remain at the command of his spouse.](#chapter-024-p0137) — chapter 24, lines 8549–8555
+- [chapter-024-p0144: 133. EFFECTS OF THE 12TH LORD IN VARIOUS HOUSES (up to shloka 144): If the 12th lord is in the ascendant, the native will be a spendthrift, be weak in constitution, will suffer fro](#chapter-024-p0144) — chapter 24, lines 8626–8632
+- [chapter-024-p0150: 139. If the 12th lord is in the 7th, the native will incur expenditure on account of his wife, will not enjoy conjugal bliss and will be bereft of learning and strength.](#chapter-024-p0150) — chapter 24, lines 8658–8666
+- [chapter-024-p0153: 142. If the 12th lord is in the 10th, the native will incur expenditure through royal persons and will enjoy only moderate paternal bliss.](#chapter-024-p0153) — chapter 24, lines 8679–8683
+- [chapter-024-p0155: 144. If the 12th lord is in the 12th, the native will only face heavy expenditure, will not have physical felicity, be irritable and spiteful.](#chapter-024-p0155) — chapter 24, lines 8691–8695
+- [chapter-025-p0027: 26. EFFECTS OF PARIDHI (OR PARIVESHA) IN VARIOUS HOUSES (up to shloka 37): If Paridhi is in the ascendant, the native will be learned, truthful, peaceful, rich, endowed with sons, ](#chapter-025-p0027) — chapter 25, lines 8876–8880
+- [chapter-025-p0038: 37. If Paridhi is in the 12th, the native will always be a spendthrift, be miserable, firm and will dishonour elders.](#chapter-025-p0038) — chapter 25, lines 8936–8940
+- [chapter-025-p0060: 59. O Brahmin, if Dhwaja is in the 10 th , the native will be endowed with happiness and fortunes, be fond of females, be charitable, and will befriend Brahmins.](#chapter-025-p0060) — chapter 25, lines 9066–9070
+- [chapter-029-p0013: 16-17. PADA AND FINANCIAL LOSSES (up to shloka 21): If the 12th from Lagna Pada is aspected by conjunct both benefices and malefic, there will be abundant earnings but plenty of ex](#chapter-029-p0013) — chapter 29, lines 14018–14026
+- [chapter-029-p0015: 19. If Mercury is in the 12th from the Lagna Pada and be with or aspected by benefice similarly there will be expenses through paternal relatives. A malefic so related to the said ](#chapter-029-p0015) — chapter 29, lines 14032–14041
+- [chapter-029-p0016: 20. O Brahmin, if Jupiter is in the 12th from Lagna Pada, aspected by others, the expenses will be through taxes and on one's own.](#chapter-029-p0016) — chapter 29, lines 14042–14046
+- [chapter-029-p0017: 21. O Brahmin, if Saturn is in the 12th from the Lagna Pada along with Mars and is aspected by others, the expenses will be through one's co-born.](#chapter-029-p0017) — chapter 29, lines 14047–14051
+- [chapter-029-p0018: 22. GAINFUL SOURCES: Whatever sources of expenses are indicated above with reference to the 12th from Lagna Pada, gains through similar sources will occur if the 11th house so feat](#chapter-029-p0018) — chapter 29, lines 14052–14056
+- [chapter-031-p0007: 11-17. ARGALA EFFECTS: Should there be Argala for the Arudha Pada, for the natal ascendant, and for the 7th from both, the native will be famous and fortunate. A malefic or a benef](#chapter-031-p0007) — chapter 31, lines 14452–14483
+- [chapter-032-p0014: 31-34. HOUSE SIGNIFICANCE: I now narrate the significance or the houses. The first house denotes the soul (and self), the 2nd house wife, the 11th pre-born, the 3rd younger brother](#chapter-032-p0014) — chapter 32, lines 14855–14900
+- [chapter-033-p0021: 63-74. EFFECTS OF THE 12TH FROM KARAKAMSA: If the 12th from Karakamsa has a benefice, the expenses will be on good account while a malefic will cause bad expenses. If the said 12th](#chapter-033-p0021) — chapter 33, lines 15154–15184
+- [chapter-035-p0023: 29. YAVA YOGA: One born in Yava yoga will observe fasts and other religious rules, will do auspicious acts, will obtain happiness, wealth and sons in his mid-life, be charitable an](#chapter-035-p0023) — chapter 35, lines 15754–15758
+- [chapter-036-p0004: 5-6. AMALA YOGA: If there be exclusively a benefice in the 10 th from the ascendant or the Moon, Amala yoga exists. Amala yoga will confer fame lasting till the moon and stars exis](#chapter-036-p0004) — chapter 36, lines 15948–15964
+- [chapter-036-p0005: Many Other Yogas — complete table](#chapter-036-p0005) — chapter 36, lines 15965–15992
+- [chapter-036-p0006: 7-8. PARVATA YOGA: Benefices in angles will produce Parvatha yoga, as the 7th and 8th are vacant or are occupied by only benefices. One born in Parvatha](#chapter-036-p0006) — chapter 36, lines 15993–16025
+- [chapter-036-p0018: 29-30 KUSUMA YOGA: Venus in an angle, the Moon in a trine along with a benefice and Saturn in the 10 th -these planets thus cause Kusuma yoga for one born in a fixed sign ascending](#chapter-036-p0018) — chapter 36, lines 16136–16142
+- [chapter-037-p0006: 7-10. SUNAPHA, ANAPHA AND DURADHARA: If there is a planet, other than the Sun, in the 2nd from the Moon Sunapha yoga, in the 12th Anapha yoga and planets in both places Duradhara y](#chapter-037-p0006) — chapter 37, lines 16433–16447
+- [chapter-038-p0002: 2-3. EFFECTS OF THESE YOGAS: One born in Vesi yoga will be even sighted, truthful, long-bodied, indolent, happy and endowed with negligible wealth. One born with Vesi yoga will be ](#chapter-038-p0002) — chapter 38, lines 16471–16477
+- [chapter-043-p0009: 1. If “d" is less than 180°, then "c" = f - (d X f ÷ 360)](#chapter-043-p0009) — chapter 43, lines 17410–17521
+- [chapter-043-p0020: 45-46. RECTIFICATIONS: if the contributor is in the beginning of a sign, his donation will be full and it will be nil if he is at the end. For intermediary placements, rule of thre](#chapter-043-p0020) — chapter 43, lines 17801–17820
+- [chapter-045-p0015: 64-75. EFFECTS OF AVASTHAS OF MARS AT BIRTH: If Mars is in Sayanavastha, the native will be troubled by wounds, itch and ulcer. If Mars be in Upavesanavastha, the native will be st](#chapter-045-p0015) — chapter 45, lines 18570–18625
+- [chapter-045-p0016: 76-86.: EFFECTS OF MERCURY 'S AVASTHAS AT BIRTH: Should Mercury in Sayanavastha be in the ascendant, the native will be lame and will have reddish eyes (like the black bee); if Mer](#chapter-045-p0016) — chapter 45, lines 18626–18668
+- [chapter-045-p0018: 99-110. EFFECTS OF AVASTHAS OF VENUS AT BIRTH: If Venus be in Sayanavastha, the native although strong will incur dental diseases, be very short-tempered, bereft of wealth, will se](#chapter-045-p0018) — chapter 45, lines 18716–18760
+- [chapter-045-p0020: 123-134. EFFECTS OF RAHU'S AVASTHAS AT BIRTH: If Rahu be in Sayanavastha, the native will experience miseries galore; but if Rahu in the said Avastha be in Taurus, Gemini, Virgo or](#chapter-045-p0020) — chapter 45, lines 18801–18842
+- [chapter-045-p0021: 135-146. EFFECTS OF KETU'S AVASTHAS AT BIRTH: If Ketu is in Sayanavastha in Aries, Taurus, Gemini or Virgo, there will be plenty of wealth while in other signs increased die eases ](#chapter-045-p0021) — chapter 45, lines 18843–18875
+- [chapter-047-p0031: 85-87. Should Venus be in the 4th, as lord of the 9th or the 10th, there will be during his Dasha, attainment of ruler-ship of a country or village, performance of pious deeds like](#chapter-047-p0031) — chapter 47, lines 25088–25095
+- [chapter-047-p0032: 88-89. Similar are the effects of Venus in his sub-periods. If Venus be lord of the 2 nd or the 7 th (two maraka houses), there will be during his Dasha, physical pains and trouble](#chapter-047-p0032) — chapter 47, lines 25096–25110
+- [chapter-052-p0002: 1-3. Good effects like acquisition of wealth and grains etc. are derived in the Antardasa of the Sun in his own Dasha, if the Sun be exalted, in his own house, the 11th, Kendra or ](#chapter-052-p0002) — chapter 52, lines 26410–26420
+- [chapter-052-p0006: 13-14. Unpalatable food or course food, exile to outside places etc. will be the effects in the Antardasa, if the Moon be in the 6th, the 8th or the 12th from the lord of the Dasha](#chapter-052-p0006) — chapter 52, lines 26453–26465
+- [chapter-052-p0012: 30-31. Adverse effects like premature death, a danger from snakes, will be derived if Rahu be in the 2nd or 7th or be associated with the lords of either of these house. Worship of](#chapter-052-p0012) — chapter 52, lines 26517–26535
+- [chapter-052-p0014: 37-39. Distress to wife and children, pains in the body, displeasure of the King (government), non-achievement of desired goals, loss of wealth due to sinful deeds,](#chapter-052-p0014) — chapter 52, lines 26544–26556
+- [chapter-052-p0018: 45-47: There will be loss of friends at the commencement, good effects during the middle part and distress at the end of the Dasha. In addition to other evil effects,](#chapter-052-p0018) — chapter 52, lines 26575–26589
+- [chapter-052-p0021: 52-53½: Marriage, offering of oblations, charity, performance of religious rites, name and fame, becoming famous by assuming another name, good food, becoming happy like Indra by a](#chapter-052-p0021) — chapter 52, lines 26605–26611
+- [chapter-052-p0022: 54-57. Body distress, disturbance of peace of mind, distress to wife and children, will be the evil effects in the Antardasa of Mercury, if he be in the 6th, the 8th or the 12th fr](#chapter-052-p0022) — chapter 52, lines 26612–26623
+- [chapter-052-p0026: 62-64. Beneficial effects like happiness from wife and children, satisfaction, increase of friends, gain of clothes etc. and renown, will be derived if Ketu be in the 3 rd , the 6 ](#chapter-052-p0026) — chapter 52, lines 26640–26651
+- [chapter-052-p0029: 69-73. Displeasure of the king mental agony and distress to wife and children, will be the effects in the Antardasa of Venus if he be in the 6th, the 8th or the 12th from the lord ](#chapter-052-p0029) — chapter 52, lines 26665–26685
+- [chapter-053-p0003: 3-6. Loss of wealth, loss of position, lethargy, agony, antagonism towards the king and ministers, distress to mother, imprisonment and loss of kinsmen, will be the evil effects in](#chapter-053-p0003) — chapter 53, lines 26700–26711
+- [chapter-053-p0009: 19-21. Pilgrimage to holy places, visits to sacred shrines, beneficence, inclination towards charitable deeds etc., will be the results, if Rahu be in Kendra, Trikona, 3rd or 11th ](#chapter-053-p0009) — chapter 53, lines 26759–26767
+- [chapter-053-p0013: 29-31. Effects like unpalatable food, journeys to places away from the homeland will be derived, if Jupiter be weak and be in the 6th, the 8th or the 12th from the Moon. There will](#chapter-053-p0013) — chapter 53, lines 26793–26806
+- [chapter-053-p0017: 36-38. Effects like enjoyments, and gains of wealth some times while opposition or quarrels with wife and children at other times, will be realised, if Saturn be in Kendra or Triko](#chapter-053-p0017) — chapter 53, lines 26824–26833
+- [chapter-053-p0021: 44-46. Pains in the body, loss in agricultural venture, imprisonment, distress to wife and children, will be the inauspicious effects, if Mercury be in the 6th, the 8th or the 12th](#chapter-053-p0021) — chapter 53, lines 26857–26868
+- [chapter-053-p0030: 63-64. There will be danger of premature death, if Venus be the lord of the 2nd or 7th.](#chapter-053-p0030) — chapter 53, lines 26939–26949
+- [chapter-054-p0005: 6-8: There will be mental agony and body pains if Mars be the lord of the 2nd or the 7th Lord Shiva will give relief by restoring health and providing gains of wealth and happiness](#chapter-054-p0005) — chapter 54, lines 27004–27016
+- [chapter-054-p0020: 46-47: There will be possibility of critical illness in the Antardasa of Mercury if he be the lord of the 2nd or the 7th.](#chapter-054-p0020) — chapter 54, lines 27162–27173
+- [chapter-054-p0023: 52-54. Effects like quarrels, oath trouble, distress from thieves and tigers, fever, dysentery, leprosy and distress to wife and children, etc., will be experienced if Ketu be in t](#chapter-054-p0023) — chapter 54, lines 27193–27207
+- [chapter-054-p0025: 57-60. Gain of property, celebrations on the birth of a son, gain of wealth from the employer, acquisition of a house, land, villages etc. by the beneficence of the sovereign, will](#chapter-054-p0025) — chapter 54, lines 27216–27225
+- [chapter-054-p0027: 63. If Venus be the lord of the 2nd or the 7th, there will he pains in the body in his Antardasa.](#chapter-054-p0027) — chapter 54, lines 27235–27243
+- [chapter-055-p0004: 7. If Rahu be the lord of the 2nd or the 7th or be in any of those houses, there will be distress and diseases.](#chapter-055-p0004) — chapter 55, lines 27325–27334
+- [chapter-055-p0006: 15-17: There will be gains of land, good food, gains of cattle etc., inclination towards charitable and religious work, etc. if Jupiter be in Kendra, Trikona, the 11th, the 2nd or ](#chapter-055-p0006) — chapter 55, lines 27362–27369
+- [chapter-055-p0011: 27-29: There will be heart disease, defamation, quarrels, danger from enemies, foreign journeys, affliction with Gulma (enlargement of skin), unpalatable food and sorrows etc., if ](#chapter-055-p0011) — chapter 55, lines 27405–27415
+- [chapter-055-p0020: 43-45, Effects like danger from thieves, and snakes, distress from wounds, separation from parents, antagonistic relations with kinsmen, mental agony etc., will, be derived if Ketu](#chapter-055-p0020) — chapter 55, lines 27474–27483
+- [chapter-055-p0023: 48-50½: Construction of a new house, availability of sweet preparations, happiness from wife and children, association with friend s, giving of grains etc., in charity, beneficence](#chapter-055-p0023) — chapter 55, lines 27498–27510
+- [chapter-055-p0034: 73-75: There will be creation of disturbances at home and in the agricultural activities by evil spirits, leopards and other wild animals, danger from thieves during journeys and s](#chapter-055-p0034) — chapter 55, lines 27602–27612
+- [chapter-055-p0039: 83. There will be lethargy and danger of death, if Mars be the lord of the 2nd or the 7th.](#chapter-055-p0039) — chapter 55, lines 27649–27658
+- [chapter-056-p0009: 18-19: There will be fear of premature death, if Saturn be lord of the 2nd or the 7th.](#chapter-056-p0009) — chapter 56, lines 27728–27738
+- [chapter-056-p0026: 48-50. Loss of wealth, fear of premature death, antagonism with wife etc., will be experienced if Venus be the lord of the, 2nd or the 7th.](#chapter-056-p0026) — chapter 56, lines 27859–27870
+- [chapter-056-p0030: 58-60½: Effects like reverence from the king (government), opulence and glory, happiness from wife and children, availability of good food, gain of reputation by performance or goo](#chapter-056-p0030) — chapter 56, lines 27900–27908
+- [chapter-056-p0036: 69-71. Loss of wealth and house, eye trouble and other inauspicious effects will be the results, if Mars be in the 8th or the 12th from the lord of the Dasha (Jupiter) or be in his](#chapter-056-p0036) — chapter 56, lines 27944–27960
+- [chapter-056-p0039: 79-80: There will be physical distress if Rahu be in the 2nd or the 7th from the Ascendant.](#chapter-056-p0039) — chapter 56, lines 27981–27993
+- [chapter-057-p0007: 14-15: There will be physical distress if Mercury be the lord of the 2nd or the 7th.](#chapter-057-p0007) — chapter 57, lines 28050–28060
+- [chapter-057-p0012: 22-23: There will be physical distress, if Ketu be in the 2nd or the 7th from the Ascendant.](#chapter-057-p0012) — chapter 57, lines 28085–28096
+- [chapter-057-p0017: 35-36: There will be physical distress if Venus be the lord of the 2nd or the 7th from the Ascendant.](#chapter-057-p0017) — chapter 57, lines 28135–28143
+- [chapter-057-p0026: 53-54: There will be lethargy and physical distress if the Moon be the lord of the 2nd or the 7th from the Ascendant.](#chapter-057-p0026) — chapter 57, lines 28211–28224
+- [chapter-057-p0028: 58-60: There will be loss. of wealth, danger of wounds, danger from thieves, snakes, weapons, gout and other similar diseases, distress to father and brothers, quarrels with co-par](#chapter-057-p0028) — chapter 57, lines 28234–28242
+- [chapter-057-p0029: 61-62. Great distress, dependence, mothers and fear of premature death, may be expected if Mars be in the 2nd or be the lord of the 7th or the 8th from the Ascendant.](#chapter-057-p0029) — chapter 57, lines 28243–28253
+- [chapter-057-p0031: 63-64. Effects like quarrels, mental agony, physical distress, agony, antagonism with the sons, danger from diseases, unnecessary expenditure, discord with close relations, danger ](#chapter-057-p0031) — chapter 57, lines 28256–28262
+- [chapter-057-p0034: 69-70: There will be physical distress, if Rahu be associated with the lord of the 2nd or the 7th.](#chapter-057-p0034) — chapter 57, lines 28283–28292
+- [chapter-057-p0037: 76-78. There will be opulence and glory, happiness to wife, gains through the king (government), comforts of good food and clothes, religious mindedness, name and fame in the count](#chapter-057-p0037) — chapter 57, lines 28310–28321
+- [chapter-057-p0039: 81-82: There will be physical distress, agony, death of the native or any member of family, if Jupiter be the lord of the 2nd or the 7th (from the Ascendant).](#chapter-057-p0039) — chapter 57, lines 28329–28340
+- [chapter-058-p0006: 12. There will be physical distress if Ketu be the lord of the 2nd or the 7th (from the Ascendant).](#chapter-058-p0006) — chapter 58, lines 28388–28416
+- [chapter-058-p0015: 34-35: There will be physical distress if the Moon be the lord of the 2nd or the 7th (from the Ascendant).](#chapter-058-p0015) — chapter 58, lines 28485–28495
+- [chapter-058-p0020: 45-46: There will be fear of premature death if Mars be the lord of the 2nd or the 7th from the Ascendant.](#chapter-058-p0020) — chapter 58, lines 28535–28547
+- [chapter-058-p0025: 54-55: There will be fear of premature death if Rahu be in the 2 nd or the 6 th from the Ascendant.](#chapter-058-p0025) — chapter 58, lines 28577–28587
+- [chapter-058-p0028: 62-63½: There will be happiness from kinsmen and son, enthusiasm, increase in wealth and name and fame, giving grains etc., in charity, if Jupiter be in Kendra, Trikona or the 11th](#chapter-058-p0028) — chapter 58, lines 28611–28618
+- [chapter-058-p0030: 65-66: There will be physical distress if Jupiter be the lord of the 2nd or the 7th or be in the 2nd or the 7th.](#chapter-058-p0030) — chapter 58, lines 28624–28633
+- [chapter-058-p0033: 71.72. There will be fear of premature death if Saturn be the lord of the 2 nd or the 7 th from the Ascendant.](#chapter-058-p0033) — chapter 58, lines 28652–28661
+- [chapter-059-p0007: 15. Physical distress and mental agony will be caused if Venus be the lord of the 2nd or the 7th.](#chapter-059-p0007) — chapter 59, lines 28721–28733
+- [chapter-059-p0011: 22-24. Obstacles in availability of food, fears, loss of wealth and cattle, will be the results if the Sun be associated with evil planets in the 8th or the 12th from the lord of t](#chapter-059-p0011) — chapter 59, lines 28755–28769
+- [chapter-059-p0016: 34-36. Loss of wealth, anxiety, enmity with kinsmen and distress to brother, will be the results, if the Moon be in the 6th, the 8th or the 12th from the lord of the Dasha (Ketu). ](#chapter-059-p0016) — chapter 59, lines 28803–28813
+- [chapter-059-p0021: 43-44. High fever, danger from poison, distress to wife, mental agony and fear of premature death, will be the results, Mars be the lord of the 2nd or the 7th from the Ascendant.](#chapter-059-p0021) — chapter 59, lines 28841–28851
+- [chapter-059-p0031: 66-68: There will be physical distress, agony, obstacles in ventures, lethargy, defamation, death of parents, if Saturn be associated with a malefic, in the 6 th , 8 th or the 12 t](#chapter-059-p0031) — chapter 59, lines 28937–28949
+- [chapter-060-p0003: 3-6. Construction of a new house, availability of sweet preparations, happiness to wife and children, companionship with a friend, giving grains etc. in charity, beneficence of the](#chapter-060-p0003) — chapter 60, lines 29013–29022
+- [chapter-060-p0006: 11. There will be fear of death, if Venus be the lord of the 2nd or the 7th from the Ascendant.](#chapter-060-p0006) — chapter 60, lines 29044–29054
+- [chapter-060-p0017: 32-34. There win be fever from cold, diseases like fever to parents, loss of position, quarrels, antagonism with the king (government) and government officials, extravagant expendi](#chapter-060-p0017) — chapter 60, lines 29145–29153
+- [chapter-060-p0018: 35. Physical distress, losses in profession, Joss of village, land etc., will be the results, if Mars be the lord of the 2nd or the 7th from the Ascendant.](#chapter-060-p0018) — chapter 60, lines 29154–29160
+- [chapter-060-p0028: 55-57: There will be lethargy and more expenditure than income, if Saturn be in his sign of debilitation. Many kinds of distresses and troubles at the commencement of the Antardasa](#chapter-060-p0028) — chapter 60, lines 29253–29270
+- [chapter-060-p0034: 70-72. There will be danger from snakes, thieves, wounds, loss of power of thinking, headache, agony, quarrels without any cause or reason, diabetes, excessive expenditure, antagon](#chapter-060-p0034) — chapter 60, lines 29317–29324
+- [chapter-060-p0035: 73-74: There will be physical distress if Ketu be the lord of the 2nd or the 7th from the Ascendant.](#chapter-060-p0035) — chapter 60, lines 29325–29336
+- [chapter-061-p0135: 52. Saturn-Moon-Development of intelligence, inauguration of big venture, loss of lustre, extravagant expenditure, association with many women.](#chapter-061-p0135) — chapter 61, lines 33097–33101
+- [chapter-064-p0204: 34-40. Dasha of Sagittarius Amsa-The following effects will be derived in the various Antardasa or the rāśhis owned by-](#chapter-064-p0204) — chapter 64, lines 46088–46115
+- [chapter-072-p0008: 11-28. There will be danger of death in the month of the rashi (during the period the Sun transits that rashi) which has 7 or less than 7 rekhas in the samudaya Ashtaka Varga. To w](#chapter-072-p0008) — chapter 72, lines 52141–52236
+- [chapter-073-p0006: Effects of the Rays of the Planets — complete table](#chapter-073-p0006) — chapter 73, lines 52395–52471
+- [chapter-074-p0014: 1st](#chapter-074-p0014) — chapter 74, lines 52870–53024
+- [chapter-074-p0018: 24-26. At the time of commencement of a Dasha if there be benefice in the 1st, 4th, 7th, 10th, 5th 9th and 8th, favourable effects will be experienced in the concerned year, month ](#chapter-074-p0018) — chapter 74, lines 53053–53070
+- [chapter-074-p0019: SaptaVarga of Bhavas (houses) — complete table](#chapter-074-p0019) — chapter 74, lines 53071–53139
+- [chapter-074-p0020: SaptaVarga of Bhavas (houses) — complete table](#chapter-074-p0020) — chapter 74, lines 53140–53178
+- [chapter-074-p0021: SaptaVarga of Bhavas (houses) — complete table](#chapter-074-p0021) — chapter 74, lines 53179–53213
+- [chapter-076-p0010: 10. The characteristic features of a person with airy temperament (वायु प्रकृति) are-charitable, full of anger, fair complexion, fond of wandering, victorious over enemies, king an](#chapter-076-p0010) — chapter 76, lines 53437–53441
+- [chapter-078-p0012: Lost Horoscopy — complete table](#chapter-078-p0012) — chapter 78, lines 53692–53768
+- [chapter-083-p0008: 9-16: There will be no male issue due to the curse of a serpent if at birth-](#chapter-083-p0008) — chapter 83, lines 54757–54805
+- [chapter-083-p0010: 31-33: To get deliverance form the curse of the father the remedial measures are-](#chapter-083-p0010) — chapter 83, lines 54860–54882
+- [chapter-083-p0011: 34-50: A person will be without a male issue as a result or curse of the mother, if at birth-](#chapter-083-p0011) — chapter 83, lines 54883–54958
+- [chapter-083-p0013: 62-64: The person concerned will, without doubt, get release from the curse, will be blessed with a son and the prolongation of his family lineage will be ensured if the following ](#chapter-083-p0013) — chapter 83, lines 55010–55035
+- [chapter-083-p0017: 79-81: To obtain relief from the evil effects of the above yogas the remedial measures are-](#chapter-083-p0017) — chapter 83, lines 55109–55130
+- [chapter-083-p0018: 82-92: A person does not beget a male issue, as a result of the curse of the wife, if at birth -](#chapter-083-p0018) — chapter 83, lines 55131–55194
+- [chapter-083-p0020: 106-108: The person concerned gets release from the curse and is blessed with a son if he undertakes the following remedial measures-](#chapter-083-p0020) — chapter 83, lines 55240–55286
+- [chapter-084-p0003: 2. The Sage replied-I have already described the names and characteristic features and qualities of the planets. Joys and sorrows of all the creatures in the world are dependent on](#chapter-084-p0003) — chapter 84, lines 55296–55300
+- [chapter-084-p0019: 25. To appease the Sun and other planets the things to be given in charity are (1) cow with calf, (2) conch, (3) bullock (4) gold, (5) robes, (6) horse, (7) black cow, (8) weapons ](#chapter-084-p0019) — chapter 84, lines 55458–55464
+- [chapter-086-p0002: 1-9. The Sage Parāśara said-O Maitreya! The person born on Amavasya is always poverty stricken. It is therefore essential to adopt remedial measures to obtain relief from the evil ](#chapter-086-p0002) — chapter 86, lines 55496–55526
+- [chapter-092-p0007: 6-8: Now I will tell you the remedial measures to be adopted to release the child born during gandanta from its evil effects. The father should see the child born only on the morni](#chapter-092-p0007) — chapter 92, lines 55874–55892
+- [chapter-094-p0004: 7. In case the performance of remedial sites described above is beyond the means of any person, he should give a cow in charily. This will also appease the deities and promote reli](#chapter-094-p0004) — chapter 94, lines 56033–56040
+- [chapter-094-p0005: 8-9. According to prescribed remedial measures, 3 cows, are to be given in charity in the case of Jyeshtha Moola and Ashlesha, Makha gandantas, 2 cows in Relief Ashwini gandantas a](#chapter-094-p0005) — chapter 94, lines 56041–56047
+- [chapter-094-p0006: 10. A girl born in Jyeshtha Nakshatra destroys (is the cause of death of) the elder brother of her husband and a girl born in fourth quarter of Visakha Nakshatra destroys (is the c](#chapter-094-p0006) — chapter 94, lines 56048–56052
+
+<a id="volume-1-front-matter-p0004"></a>
+
+## 1. THE CREATION
+
+Source: [volume-1-front-matter-p0004](../../passages/volume-1-front-matter-p0004.md), brihat.md lines 29–248.
+
+Read with source context: [volume-1-front-matter-p0003](../../passages/volume-1-front-matter-p0003.md).
+
+<table>
+  <thead>
+    <tr>
+        <th>CH. DETAILS</th>
+        <th>PAGE</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>PREFACE BY TRANSLATOR</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>1. THE CREATION</td>
+        <td>2</td>
+    </tr>
+    <tr>
+        <td>2. GREAT INCARNATIONS (OF THE LORD)</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>3. PLANETARY CHARACTERS AND DESCRIPTION</td>
+        <td>8</td>
+    </tr>
+    <tr>
+        <td colspan="2">Names of planets, benefices and malefics, planetary governances, cabinet, complexions, deities, sex, compounds, castes, description or planets from Sun to Ketu, Saptha Dhatus, Ritus, planetary tastes, strengths, trees, Dhatu, Moola &amp; Jeeva divisions, exaltation and debilitation, additional dignities, natural relationships, temporary relationships, Upagrahas, effects thereof, calculation of Gulika etc., Gulika's exact position, Prana-Pada, etc.</td>
+    </tr>
+    <tr>
+        <td>4. ZODIACAL SIGNS DESCRIBED</td>
+        <td>27</td>
+    </tr>
+    <tr>
+        <td colspan="2">Importance of Horā, Names of signs, Limbs of Kalapurusha, classification of signs, 12 signs described, and Nisheka Lagna.</td>
+    </tr>
+    <tr>
+        <td>5. SPECIAL ASCENDANTS</td>
+        <td>38</td>
+    </tr>
+    <tr>
+        <td colspan="2">Bhava Lagna, Ghatika Lagna, Horā Lagna, Use of special ascendants, Yamada Dasha and effects or Varnada.</td>
+    </tr>
+    <tr>
+        <td>6. THE SIXTEEN DIVISIONS OF A SIGN</td>
+        <td>43</td>
+    </tr>
+    <tr>
+        <td colspan="2">Names of the 16 Vargas, Rai and Horā, Decanato, Chaturthamsa, Sapthamsa, Navamsha, Dashamsa, Dvadashamsa, Shodashamsa, Vimsamsa, Siddhamsa, Bhamsa, Trimsamsa, Chatvarimsamsa, Akshavedamsa, Shashtiamsa, Varga classification, etc.</td>
+    </tr>
+    <tr>
+        <td>7. DIVISIONAL CONSIDERATION</td>
+        <td>62</td>
+    </tr>
+    <tr>
+        <td colspan="2">Use of the 16 divisions, Horā, Decanate and Trimsamsa effects, Vimsopaka strength, Vimsopka proportional evaluation, other sources of strength, Dasha effects with Vimsopaka strength, names of Bhavas, indications from houses, etc.</td>
+    </tr>
+    <tr>
+        <td>8. ASPECTS OF THE SIGNS</td>
+        <td>74</td>
+    </tr>
+    <tr>
+        <td colspan="2">Sign aspects, planetary aspects, aspectual diagram etc.</td>
+    </tr>
+    <tr>
+        <td>9. EVILS AT BIRTH</td>
+        <td>77</td>
+    </tr>
+    <tr>
+        <td colspan="2">Short life combinations, evils to mother, evils to father, and about parents.</td>
+    </tr>
+    <tr>
+        <td>10. ANTIDOTES FOR EVILS</td>
+        <td>85</td>
+    </tr>
+    <tr>
+        <td>11. JUDGEMENT OF HOUSES</td>
+        <td>87</td>
+    </tr>
+    <tr>
+        <td colspan="2">Indications of houses from 1st to 12th, prosperity or annihilation of a house.</td>
+    </tr>
+    <tr>
+        <td>12. EFFECTS OF FIRST HOUSE</td>
+        <td>92</td>
+    </tr>
+    <tr>
+        <td colspan="2">Physical comforts, bodily beauty, other benefits, coiled birth, birth of twins, to be nurtured by three mothers, Moon equated to ascendant, decanate and bodily limbs and affectation to limbs.</td>
+    </tr>
+    <tr>
+        <td>13. EFFECTS OF SECOND HOUSE</td>
+        <td>97</td>
+    </tr>
+    <tr>
+        <td colspan="2">Combinations for wealth, and for poverty, loss of wealth through the king, expenses on good accounts, fame, effortless acquisition, eyes, truthlessness.</td>
+    </tr>
+  </tbody>
+</table>
+
+# 14. EFFECTS OF THE THIRD HOUSE 101
+Female and male co-born, number of brothers and sisters, adverse planets.
+
+# 15. EFFECTS OF THE FOURTH HOUSE 105
+
+Housing comforts, miscellaneous, relatives, long living mother, happiness to mother, quadrupeds, dumbness, conveyances.
+
+# 16. EFFECTS OF THE FIFTH HOUSE 108
+
+Happiness through children, no offspring, death of first child, difficult progeny, adopted issues, 3 mothers and 2 fathers, many children, obtaining daughters, questionable birth, mean children, child at the age of 30, 36, 40, 32, 33 and 56 and number of children.
+
+# 17. EFFECTS OF THE SIXTH HOUSE 114
+
+Ulcer/bruises, relatives affected, facial diseases, leprosy, diseases in general, timing of illness, unfortunate years, loss through enemies, inimical sons, and fear from dogs.
+
+# 18. EFFECTS OF THE SEVENTH HOUSE 121
+
+Sick wife, excessive libidinousness, death or wife, many wives, miscellaneous matters, worthy spouse, evils to spouse, loss of spouse, lack of conjugal felicity, time of marriage, timing of wife's death, three marriages and short-lived wife.
+
+# 19. EFFECTS OF THE EIGHTH HOUSE 129
+
+Long life, short life, Saturn and 10<sup>th</sup> lord in longevity.
+
+# 20. EFFECTS OF THE NINTH HOUSE 132
+
+Combinations for fortunes, fortunate father, indigent father, long living father, wealthy and famous father, virtuous and devoted to father, fortunes, inimical to father, begged food, combinations for father's death, fortunate periods, lack of fortunes.
+
+# 21. EFFECTS OF THE TENTH HOUSE 137
+
+Paternal happiness, performing religious sacrifices, royal patronage, carnal pleasures, ornaments, cessation of duties, learned, wealthy, lack of virtuous acts, obstructions to activities, combinations for fame.
+
+# 22. EFFECTS OF THE ELEVENTH HOUSE 142
+
+Many gains, income in Nishkas, no gains, wealth through co-born.
+
+# 23. EFFECTS OF THE TWELFTH HOUSE 144
+
+Expenses on good account, beautiful houses and bed, begetting a spouse, planets in visible and invisible halves, going to hell, final emancipation, wandering in the country, earning through sinful measures, expenditure on religious grounds.
+
+# 24. EFFECTS OF THE BHAVA LORDS 147
+
+Effects of the 12 Bhava lords in various houses (total 144 combinations), clues to sort out mutually contradictory effects.
+
+# 25. EFFECTS OF NON-LUMINOUS PLANETS 184
+
+Dhuma in various houses, Vyatipata in various houses, Paridbi in various houses, Chapa in various houses, Dhwaja in various houses, Gulika in various house, Prana-Pada's positional effects with reference to natal Ascendant.
+
+# 26. EVALUATION OF PLANETARY ASPECTS 199
+
+Planetary aspects, aspectual evaluations, Special rules for aspects of Saturn, Mars and Jupiter.
+
+# 27. EVALUATION OF STRENGTHS 208
+
+Sthaana bala, SapthaVargajabala, Ojhayugmarasiamsabala, Kendradibaill, Drekkana bala, Digbala, Kaalabala, Paksha bala, Tribhagabala, Varsha-MasaDina-Horā bala, Naisargika bala, Ayana bala, Motional strength of Sun and Moon, Drigbala, planetary war, motional strength for Mars etc., Bhavabalas, shadbala requirements, Bhava effects, Eligibility to issue predictions.
+
+# 28. ISHTA AND KASHTA BALA 230
+
+Exaltation rays, Cheshta Rasmi, beneficial and malefic, rays, benefice and malefic tendencies, nature of effect due to dig-bala etc.; SaptaVargaja bala and ishta kashta, effects of a bhava.
+
+# 29. BHAVA PADAS 233
+
+Method of Pada calculations, special exceptions, Padas for planets, Pada and finance, Pada and financial losses, Gainful sources, 7th house from Pada, General.
+
+# 30. UPA PADA 242
+
+Upa pada calculation, effect of 2nd from Upa Pada, wife from the 2nd of Upa pada, about sons, obtainment of many sons and many daughters, co-born from Lagna Pada, other matters from Lagna Pada.
+
+# 31. ARGALA OR PLANETARY INTERVENTION 249
+
+Formation of Argala, Argala effects.
+
+# 32. PLANETARY KARAKATWA (INDICATIONS) 254
+
+Atmakaraka defined, importance of Atmakaraka, other Karakas, Yoga-karakas or mutual co-workers, house significance.
+
+# 33. EFFECTS OF KARAKAMSA 263
+
+Karakamsa in various signs, effects of planets in Karakamsa, Rah-Sun in Karakamsa, Gulika in Karakamsa, effects of aspects on Ketu in Karakamsa, effects of 2nd from Karakamsa, 3rd from Karakamsa, 4th from Karakamsa, 5th from Karakamsa, 6th from Karakamsa, 7th from Karakamsa, 8th from Karakamsa, 9th from Karakamsa, 10th from Karakamsa, 11th from Karakamsa, 12th from Karakamsa, planets in 5th from Karakamsa.
+
+# 34. YOGA KARAKAS 275
+
+Nature due to lordships of planets, natural benefice and malefic, angular and trinal lordships, angular lordship, Rahu and Ketu, Planets & Aries ascendant,
+Taurus ascendant, Gemini ascendant, Cancer ascendant, Leo ascendant, Virgo ascendant, Libra ascendant, Scorpio ascendant, Sagittarius ascendant, Capricorn ascendant, Aquarius ascendant, and Pisces ascendant, General,
+
+# 35. NABHASA YOGAS 288
+
+Formation and effects of Rajju, Musala, Nala, Maala Sarpa, Gada, Sakata, Vihaga, Sringataka, Hala, Vajra, Yava, Kamala, Vapi, Yupa, Sara, Sakthi, Danda, Nauka, Koota, Chatra, Chapa, Chakra, Samudra, Gola, Yuga, Soola, Kedara, Pasa, Dama and Veena Yogas.
+
+# 36. MANY OTHER YOGAS 296
+
+Subha, Asubha, Gajakesari, Amala, Parvatha, Kahala, Chamara, Sankha, Bheri, Mridanga, Srinatha, Sarada, Matsya, Koorma, Khadga,
+
+Lakshmi, Kusuma, Kalanidhi, Kalpadru ma, Trimurlhi, and Lagnadhi Yogas.
+
+## 37. LUNAR YOGAS **310**
+Adhiyoga from the Moon, Dhana Yoga, Sunapha, Anapha, Duradhura and Kemadruma Yogas.
+
+## 38. SOLAR YOGAS **312**
+Vesi, Vosi and Ubbayachari Yogas, effects of these Yogas.
+
+## 39. RAJA YOGAS **313**
+Kingly Yogas forming in various manners.
+
+## 40. YOGAS FOR ROYAL ASSOCIATION **323**
+
+## 41. COMBINATIONS FOR WEALTH **326**
+Yogas for affluence, effects of angular lord's divisional dignities, effects of 5th lord's divisional dignities, effects of 9th lord's divisional dignities, angular and trinal lords related, effects of divisional dignities of the two planets related.
+
+## 42. Combinations for Penury **334**
+
+## 43. LONGEVITY **337**
+Pindayu, rectifications, deductions for planets in the visible half, malefic in ascendant, ascendant's contribution, Naisargayu, Amsayu, longevity for other living beings, full life span of various living beings, choice of longevity, doubtful cases clarified, other clues to longevity, further clarifications, rectifications, special rules for Saturn and Jupiter, increase and fall in class of longevity, limitless longevity, supernatural longevity, living till the end of yuga, living the life span of a sage.
+
+## 44. MARAKA (KILLER) PLANETS **355**
+Marakas based on lordship, maraka Dasha, star groups related to death, Rahu Ketu as Marakas, 3rd house and death, occupants of the 8th house, fate of the corpse, serpent decanate, prenatal abode, ascent after death,
+
+## 45. AVASTHAS OF PLANETS **362**
+Infant state etc. Awakening, dreaming and sleeping states, Deepta and other 8 states, Lajjitadi Avasthas, calculation of Sayana and other 11 Avasthas, effects of Cheshta etc. effects of Sayanadi Avasthas for planets from the Sun to Ketu,
+
+**ERRATA** **388**
+
+Preface
+
+
+
+<a id="chapter-007-p0019"></a>
+
+## 37-38. NAMES OF BHAVAS: The 12 houses are: Thanu, Dhana, Sahaja, Bandhu, Putra, Ari (अरि), Yuvati, Randhra, Dharma, Karma, Laabba and Vyaya are in order the names of houses. I expl
+
+Source: [chapter-007-p0019](../../passages/chapter-007-p0019.md), brihat.md lines 4725–4764.
+
+Page 70
+<page_number>70</page_number>
+
+# Divisional Consideration
+
+तनुधनं च सहजो बन्धुपुत्रारयस्तथा।
+युवतीरन्ध्रधर्माख्यकर्मलाभव्ययाः क्रमात्॥ ३७॥
+संक्षेपेणैतदुदितमन्यद् बुद्ध्यनुसारतः।
+किञ्चिद्विशेषं वक्ष्यामि यथा ब्रह्ममुखाच्छ्रुतम्॥ ३८॥
+
+37-38. NAMES OF BHAVAS: The 12 houses are: Thanu, Dhana, Sahaja, Bandhu, Putra, Ari (अरि), Yuvati, Randhra, Dharma, Karma, Laabba and Vyaya are in order the names of houses. I explained these briefly and leave it to you to grasp more according to your intelligence. As delivered by Lord Brahma, some further information is added thus (le. in the following verses). '
+
+Notes: Each house is given a special name for easy identity. The indications are known thus:
+
+**Thanu**: physique
+
+**Dhaoa**: wealth
+
+**Sahaja**: younger brother/sister
+
+**Bandhu**: relatives
+
+**Putra**: progeny
+
+**Ari**: enemies
+
+**Yuvati**: wife
+
+**Randhra**: longevity
+
+**Dharma**: religion
+
+**Karma**: acts (or livelihood)
+
+**Laabha**: gains
+
+**Vyaya**: expenditure
+
+"Randhra" actually means a vulnerable or assailable point. If planet in the 8th becomes vulnerably placed. The various houses in a nativity are related to various spheres of life. Ch. 11 deals with the houses in this context.
+
+
+
+<a id="chapter-009-p0004"></a>
+
+## 3-6. SHORT-LIFE COMBINATIONS (up to shloka 23): Should the Moon be in the 6 th - 8 th , or the 12 th from the ascendant and be in aspect to a malefic, the child will die soon. If i
+
+Source: [chapter-009-p0004](../../passages/chapter-009-p0004.md), brihat.md lines 5003–5021.
+
+षष्ठाष्टरिष्फगश्चन्द्रः क्रूरैः खेटैश्च वीक्षितः।
+जातस्य मृत्युदः सद्यस्त्वष्टभिः शुभक्षितः॥३॥
+शशिवन्मृत्युदाः सौम्याश्चेद्वक्राः क्रूरवीक्षिताः।
+शिशोर्जातस्य मासेन लग्ने सौम्यविवर्जिते॥४॥
+यस्य जन्मनि धीस्थाः स्युः सूर्यार्कीन्दुकुजाभधाः।
+तस्य त्वाशु जनित्री च भ्राता च निधनं व्रजेत्॥५॥
+पापेक्षितो युतो भौमो लग्नगो न शुभेक्षितः।
+मृत्युदस्त्वष्टमस्थोऽपि सौरेणार्केण वा युतः॥६॥
+
+Page 77
+
+Evils at Birth
+
+3-6. SHORT-LIFE COMBINATIONS (up to shloka 23): Should the Moon be in the 6<sup>th</sup> - 8<sup>th</sup>, or the 12<sup>th</sup> from the ascendant and be in aspect to a malefic, the child will die soon. If in the process there be a benefice's aspect, it may live up to 8. If a benefice is retrograde in the 6<sup>th</sup>, 8<sup>th</sup> or the 12<sup>th</sup> being in aspect to a malefic, death will occur within a month of birth. This is true only when the ascendant is unoccupied by a benefice. Should the 5<sup>th</sup> be occupied by Saturn, Mars and the Sun jointly, (early) death of mother and brother will come - to pass. Mars placed in the ascendant or in the 8<sup>th</sup> and be conjunct Saturn or Sun or be in aspect to a malefic, being bereft of benefice aspect will prove a source of (immediate) death.
+
+Notes: Here a pertinent query may emerge as to why the sage mentions combinations for premature death while longevity cannot be decidedly declared up to the 24<sup>th</sup> year of age as per his own statement. These yogas will guide us to detect the immediate defects for longevity and resort to remedial measures like fire sacrifice, prayers, donations, medicine etc. and save them from Akala Mrityu or premature death, vide Ch. 5 of Horāsara.
+
+The Moon in an evil house at 'birth and in aspect to a malefic will cause early death. Even a benefice’s aspect on the Moon, in the said Yoga, will cause the end at the age of 8, suggests the sage. If she is increasing, this need not be feared.
+
+
+
+<a id="chapter-011-p0014"></a>
+
+## 13. TWELFTH HOUSE: From the 12th house, one can know about expenses, history of enemies, doe's own death etc.
+
+Source: [chapter-011-p0014](../../passages/chapter-011-p0014.md), brihat.md lines 5418–5422.
+
+व्ययं च वैरिदृत्तान्तररिःफमन्त्यादिकं तथा।
+व्ययाच्चैष हि ज्ञातव्यमिति सर्वत्र धीमता॥१३॥
+
+13. TWELFTH HOUSE: From the 12th house, one can know about expenses, history of enemies, doe's own death etc.
+
+
+
+<a id="chapter-013-p0008"></a>
+
+## 9. EXPENSES ON GOOD ACCOUNTS: Jupiter in the 11th, Venus in the 2nd, and a benefice in the 12th while the 2nd lord is conjunct a benefice there will be expenses on religious or cha
+
+Source: [chapter-013-p0008](../../passages/chapter-013-p0008.md), brihat.md lines 5774–5782.
+
+<page_number>Page 98</page_number>
+
+# Effects of Second House
+
+लाभे जीवे धने शुक्रे धनेशे शुभसंयुते।
+व्यये च शुभसंयुक्ते धर्मकार्ये धनव्ययः॥९॥
+
+9. EXPENSES ON GOOD ACCOUNTS: Jupiter in the 11th, Venus in the 2nd, and a benefice in the 12th while the 2nd lord is conjunct a benefice there will be expenses on religious or charitable grounds.
+
+
+
+<a id="chapter-023-p0002"></a>
+
+## 1-4. O Brahmin, now I tell you about the effects of the 12th house. There will be expenses on good accounts if the 12th lord is with a benefice, or be in own house or be exalted or
+
+Source: [chapter-023-p0002](../../passages/chapter-023-p0002.md), brihat.md lines 7162–7172.
+
+कर्मभावफलं चाऽथ कथयामि तवाग्रतः।
+शृणु मैत्रेय तत्त्वेन ब्रह्मगर्गादिभाषितम्॥१॥
+सबले कर्मभावेशे स्वोच्चे स्वांशे स्वराशिगे।
+जातस्तातसुखेनाढ्यो यशस्वी शुभकर्मकृत्॥२॥
+कर्माधिपो बलान्वितश्चेत् कर्मवैकल्यमादिशेत्।
+सैंहिः केन्द्रत्रिकोणस्थो ज्योतिष्टोमादियागकृत्॥३॥
+कर्मेशे शुभसंयुक्ते शुभस्थानगते तथा।
+राजद्वारे च वाणिज्ये सदा लाभोऽन्यथान्यथा॥४॥
+
+1-4. O Brahmin, now I tell you about the effects of the 12th house. There will be expenses on good accounts if the 12th lord is with a benefice, or be in own house or be exalted or if a benefice occupies the 12th. One will own beautiful houses and beds and be endowed with superior scented articles and pleasures if the Moon happens to be the 12th lord and be exalted or be in own sign/Navamsha or in the 11th/9th/5th in Rashi/Navamsha. The said native will live with rich clothes, and ornaments, be learned and lordly.
+
+
+
+<a id="chapter-023-p0003"></a>
+
+## 5-6. And if the 12th lord is in the 6th/8th or be in enemy's Navamsha, debilitation Navamsha or in 8th in Navamsha, one will be devoid of happiness from wife, be troubled by expens
+
+Source: [chapter-023-p0003](../../passages/chapter-023-p0003.md), brihat.md lines 7173–7179.
+
+दशमे पापसंयुक्ते लाभे पापसमन्विते।
+दुष्कृतिं लभते मर्त्यः स्वजनानां विदूषकः॥५॥
+कर्मेशे नाशराशिस्थे राहुणा संयुते तथा।
+जनद्वेषी महामूर्खो दुष्कृतिं लभते नरः॥६॥
+
+5-6. And if the 12th lord is in the 6th/8th or be in enemy's Navamsha, debilitation Navamsha or in 8th in Navamsha, one will be devoid of happiness from wife, be troubled by expenses and deprived of general happiness. If he be in an angle/trine, the native will beget a spouse.
+
+
+
+<a id="chapter-023-p0004"></a>
+
+## 7. Just as these effects are derived from the ascendant in regard to the native, similar deductions be made about co-born etc. from the 3rd and other houses.
+
+Source: [chapter-023-p0004](../../passages/chapter-023-p0004.md), brihat.md lines 7180–7192.
+
+कर्मेशे द्यूनराशिस्थे मन्दभौमसमन्विते।
+द्यूनेशे पापसंयुक्ते शिश्नोदरपरायणः॥७॥
+
+7. Just as these effects are derived from the ascendant in regard to the native, similar deductions be made about co-born etc. from the 3rd and other houses.
+
+Notes: Hints are given here to know from the native's horoscope the effects related to his co-born, uncles etc. For example, brother's finances from the 4th house
+
+<page_number>Page 144</page_number>
+
+Effects of the Twelfth House
+
+(2nd from the 3rd), brother's marriage from the 9th house (7th from the 3rd), father's health from the 2nd house (6th from the 9th), mother's health from the 9th (6th from the 4th), wife's spending nature from the 6th house (i.e. 12th from the 7th) and so on and so forth. Proceeding on these lines, we can see the possibility of predicting many important events for other relatives from the native’s horoscope itself.
+
+
+
+<a id="chapter-023-p0011"></a>
+
+## 14. If the ascendant lord is in the 12th while the 12th lord is in the ascendant with Venus, expense will be on religious grounds.
+
+Source: [chapter-023-p0011](../../passages/chapter-023-p0011.md), brihat.md lines 7242–7250.
+
+केन्द्रत्रिकोणगे कर्मनाथे स्वोच्चसमाश्रिते।
+गुरुणा सहिते दृष्टे स कर्मसहितो भवेत्॥१४॥
+
+14. If the ascendant lord is in the 12th while the 12th lord is in the ascendant with Venus, expense will be on religious grounds.
+
+<page_number>Page 146</page_number>
+
+Effects of the Bhava Lords
+
+
+
+<a id="chapter-024-p0040"></a>
+
+## 39. If the 4th lord is in the 3rd, the native will be valorous. He will have servants, be liberal, virtuous and charitable and will possess self-earned wealth. He will be free from
+
+Source: [chapter-024-p0040](../../passages/chapter-024-p0040.md), brihat.md lines 7550–7560.
+
+Page 154
+<page_number>154</page_number>
+
+Effects of the Bhava Lords
+
+सुखेशे सहजे जातो विक्रमी भृत्यसंयुतः।
+
+उदारोऽरुग् गुणी दाता स्वभुजार्जितवित्तवान्॥३९॥
+
+39. If the 4th lord is in the 3rd, the native will be valorous. He will have servants, be liberal, virtuous and charitable and will possess self-earned wealth. He will be free from diseases.
+
+
+
+<a id="chapter-024-p0048"></a>
+
+## 47. If the 4th lord is in the 11th, the native will have fear of secret disease, be liberal, virtuous, charitable and helpful to others.
+
+Source: [chapter-024-p0048](../../passages/chapter-024-p0048.md), brihat.md lines 7613–7619.
+
+सुखेशे लाभगे जातो गुप्तरोगभयान्वितः।
+उदारी गुणवान् दाता परोपकरणे रतः॥४७॥
+
+47. If the 4th lord is in the 11th, the native will have fear of secret disease, be liberal, virtuous, charitable and helpful to others.
+
+Notes: Some say that the 11th house having the 4th lord will ensure freedom from diseases while our sage attributes secret diseases (like venereal affliction or any other diseases caused by physical union). Apparently, the sage does not prefer the 4th lord (lord of happiness) getting relegated to the 11th (the 8th from the 4th).
+
+
+
+<a id="chapter-024-p0091"></a>
+
+## 84. If the 7th lord is in the 12th, the Native will incur penury, be a miser and his livelihood will be related to clothes. His wife will be a spendthrift.
+
+Source: [chapter-024-p0091](../../passages/chapter-024-p0091.md), brihat.md lines 8113–8118.
+
+दारेशे व्ययगे जातो दरिद्रः कृपणोऽपि वा।
+
+भार्यापि व्ययशीलाऽस्य वस्त्राजीवी नरो भवेत्॥८४॥
+
+84. If the 7th lord is in the 12th, the Native will incur penury, be a miser and his livelihood will be related to clothes. His wife will be a spendthrift.
+
+
+
+<a id="chapter-024-p0108"></a>
+
+## 101. If the 9th lord is in the 5th the native will be endowed with sons and prosperity, devoted to elders, bold, charitable and learned.
+
+Source: [chapter-024-p0108](../../passages/chapter-024-p0108.md), brihat.md lines 8246–8256.
+
+भाग्येशे सुतभावस्थे सुतभाग्यसमन्वितः।
+
+Page 171
+<page_number>171</page_number>
+
+Effects of the Bhava Lords
+
+गुरुभक्तरतो धीरो धर्मात्मा पण्डितो नरः॥१०१॥
+
+101. If the 9th lord is in the 5th the native will be endowed with sons and prosperity, devoted to elders, bold, charitable and learned.
+
+
+
+<a id="chapter-024-p0118"></a>
+
+## 110. If the 10th lord is in the 2nd, the native will be wealthy, virtuous, honoured by the king, charitable and will enjoy happiness from father and others.
+
+Source: [chapter-024-p0118](../../passages/chapter-024-p0118.md), brihat.md lines 8364–8378.
+
+> राज्येशे धनभावस्थे धनवान् गुणसंयुतः।
+> राजमान्यो वदान्यश्च पित्रादिसुखसंयुतः॥११०॥
+
+110. If the 10th lord is in the 2nd, the native will be wealthy, virtuous, honoured by the king, charitable and will enjoy happiness from father and others.
+
+Notes: The placement of the 10th lord in the 2nd will give immeasurable financial success through one's own profession or calling, apart from a large-scale patrimony. (This will be more effective for Gemini ascendant having the 10th lord Jupiter in the 2nd in exaltation). His fame will spread in all comers, according to other classical exponents.
+
+The horoscope of Mr. Morarji Desai, an erstwhile Prime Minister of India, as given below, is a perfect example to depict professional fame etc.
+
+Born on 29.2.1896 at l 258 hrs (LMT) in Bulsar (Gujrat).
+
+Page 174
+
+# Effects of the Bhava Lords
+
+
+
+<a id="chapter-024-p0119"></a>
+
+## Effects of the Bhava Lords — complete table
+
+Source: [chapter-024-p0119](../../passages/chapter-024-p0119.md), brihat.md lines 8379–8408.
+
+Read with source context: [chapter-024-p0118](../../passages/chapter-024-p0118.md).
+
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th> </th>
+        <th> </th>
+        <th colspan="2">Lagna</th>
+    </tr>
+    <tr>
+        <th>Sun<br/>Rahu</th>
+        <th colspan="2" rowspan="2"> </th>
+        <th colspan="2" rowspan="2">Jupiter</th>
+    </tr>
+    <tr>
+        <th>Mars<br/>Mercury<br/>Venus</th>
+        <th>Moon<br/>Ketu</th>
+    </tr>
+    <tr>
+        <th> </th>
+        <th> </th>
+        <th colspan="2">Saturn</th>
+        <th> </th>
+    </tr>
+  </thead>
+</table>
+
+The 10th lord is in the 2nd house speaking for the wide political fame he earned through a number of years. He also occupied the coveted position of Prime Minister. He has been a successful person both financially and professionally. The exaltation of Saturn in a trine, and of Jupiter in the 2nd have been key factors in the nave's success. The 11th house receives its own lord's aspect from exaltation sign giving gains in a better manner.
+
+Also, refer to the birth chart of Mrs Indira Gandhi, where Mars ruling the 10th house is in tire 2nd house. Except for a brief period, she continues to be the Prime Minister from 1966 onwards. Her fame has spread in all corners and she is considered to be one of the most skilful administrators.
+
+
+
+<a id="chapter-024-p0130"></a>
+
+## 120. If the 10th lord is in the 12th, the native will spend through royal abodes (i e, kings), will have fear from enemies and will be worried in spite of being skilful.
+
+Source: [chapter-024-p0130](../../passages/chapter-024-p0130.md), brihat.md lines 8495–8507.
+
+राज्येशे व्ययभावस्थे तस्य राजगृहे व्ययः।
+शत्रुतोऽपि भयं नित्यं चतुरश्चापि चिन्तितः॥१२०॥
+
+120. If the 10th lord is in the 12th, the native will spend through royal abodes (i e, kings), will have fear from enemies and will be worried in spite of being skilful.
+
+Notes: Expenditure through royal abodes possibly indicates that the native will lose on taxes, fines etc. to the government as the 12th house is involved. Otherwise,
+
+Page 177
+
+Effects of the Bhava Lords
+
+this can mean luxurious political expenses. This placement will cause troubles in financial matters through the Government.
+
+
+
+<a id="chapter-024-p0132"></a>
+
+## 122. If the 11th lord is in the 2nd, the native will be endowed with all kinds of wealth and all kinds of accomplishments, be charitable, religious and always happy.
+
+Source: [chapter-024-p0132](../../passages/chapter-024-p0132.md), brihat.md lines 8515–8519.
+
+लाभेशे धनभावस्थे जातः सर्वधनान्वितः।
+सर्वसिद्धिपुतो दाता धार्मिकश्च सुखी सदा॥१२२॥
+
+122. If the 11th lord is in the 2nd, the native will be endowed with all kinds of wealth and all kinds of accomplishments, be charitable, religious and always happy.
+
+
+
+<a id="chapter-024-p0137"></a>
+
+## 127. If the 11th lord is in the 7th, the Dative will always gain through his wife's relatives, be liberal, virtuous, sensuous and will remain at the command of his spouse.
+
+Source: [chapter-024-p0137](../../passages/chapter-024-p0137.md), brihat.md lines 8549–8555.
+
+लाभेशे दारभावस्थे लाभो दारकुलात् सदा।
+उदारश्च गुणी कामी जनो भार्यावशानुगः॥१२७॥
+
+127. If the 11th lord is in the 7th, the Dative will always gain through his wife's relatives, be liberal, virtuous, sensuous and will remain at the command of his spouse.
+
+Notes: Should the 7th house be occupied by the 11th lord, the native will always look up to and receive help from his wife's relatives. He will be quite affluent as well. He will lack in wisdom. Judgement will lack in him in the matter of expenses and he cannot make out where to spend and where not a strong urge to seek union with others' females will always be prevalent in him but none will bother for him. Even his own spouse will boss over him.
+
+
+
+<a id="chapter-024-p0144"></a>
+
+## 133. EFFECTS OF THE 12TH LORD IN VARIOUS HOUSES (up to shloka 144): If the 12th lord is in the ascendant, the native will be a spendthrift, be weak in constitution, will suffer fro
+
+Source: [chapter-024-p0144](../../passages/chapter-024-p0144.md), brihat.md lines 8626–8632.
+
+व्ययेशे लग्नगे जातो व्ययशीलो जतो भवेत्।
+दुर्बलः कफरोगी च धनविद्याविवर्जितः॥१३३॥
+
+133. EFFECTS OF THE 12TH LORD IN VARIOUS HOUSES (up to shloka 144): If the 12th lord is in the ascendant, the native will be a spendthrift, be weak in constitution, will suffer from phlegmatic disorders, and be devoid of wealth and learning.
+
+Notes: Phlegmatic disorders relate to breathing troubles, lung disorders, tuberculosis etc. With the 12th lord going to the rising sign, the native will always suffer from one disease or the other. He will ever be in the grip of fear of death. He will acquire many vices. His undertakings will not yield success.
+
+
+
+<a id="chapter-024-p0150"></a>
+
+## 139. If the 12th lord is in the 7th, the native will incur expenditure on account of his wife, will not enjoy conjugal bliss and will be bereft of learning and strength.
+
+Source: [chapter-024-p0150](../../passages/chapter-024-p0150.md), brihat.md lines 8658–8666.
+
+Page 181
+
+Effects of the Bhava Lords
+
+व्ययेशे दारभावस्थे व्यो दारकृतः सदा।
+तस्य भार्यासुखं नैव बलविद्याविवर्जितः॥१३९॥
+
+139. If the 12th lord is in the 7th, the native will incur expenditure on account of his wife, will not enjoy conjugal bliss and will be bereft of learning and strength.
+
+
+
+<a id="chapter-024-p0153"></a>
+
+## 142. If the 12th lord is in the 10th, the native will incur expenditure through royal persons and will enjoy only moderate paternal bliss.
+
+Source: [chapter-024-p0153](../../passages/chapter-024-p0153.md), brihat.md lines 8679–8683.
+
+व्ययेशे राज्यभावस्थे व्ययो राजकुलाद्भवेत्।
+पितृतोऽपि सुखं तस्य स्वल्पमेव हि जायते॥१४२॥
+
+142. If the 12th lord is in the 10th, the native will incur expenditure through royal persons and will enjoy only moderate paternal bliss.
+
+
+
+<a id="chapter-024-p0155"></a>
+
+## 144. If the 12th lord is in the 12th, the native will only face heavy expenditure, will not have physical felicity, be irritable and spiteful.
+
+Source: [chapter-024-p0155](../../passages/chapter-024-p0155.md), brihat.md lines 8691–8695.
+
+व्ययेशे व्ययभावस्थे व्ययाधिक्यं हि जायते।
+न शरीरसुखं तस्य क्रोधी द्वेषपरो नृणाम्॥१४४॥
+
+144. If the 12th lord is in the 12th, the native will only face heavy expenditure, will not have physical felicity, be irritable and spiteful.
+
+
+
+<a id="chapter-025-p0027"></a>
+
+## 26. EFFECTS OF PARIDHI (OR PARIVESHA) IN VARIOUS HOUSES (up to shloka 37): If Paridhi is in the ascendant, the native will be learned, truthful, peaceful, rich, endowed with sons, 
+
+Source: [chapter-025-p0027](../../passages/chapter-025-p0027.md), brihat.md lines 8876–8880.
+
+विद्वान् सत्यरतः शान्तो धनवान् पुत्रवाञ्छुचिः।
+परिधौ तनुगे दाता जायते गुरुवत्सलः॥२६॥
+
+26. EFFECTS OF PARIDHI (OR PARIVESHA) IN VARIOUS HOUSES (up to shloka 37): If Paridhi is in the ascendant, the native will be learned, truthful, peaceful, rich, endowed with sons, pure, charitable and dear to elders.
+
+
+
+<a id="chapter-025-p0038"></a>
+
+## 37. If Paridhi is in the 12th, the native will always be a spendthrift, be miserable, firm and will dishonour elders.
+
+Source: [chapter-025-p0038](../../passages/chapter-025-p0038.md), brihat.md lines 8936–8940.
+
+व्ययस्ते परिधौ जातो व्ययकृत् मानवः सदा।
+दुःखभाग् दुष्टबुद्धिश्च गुरुनिन्दापरायणः॥३७॥
+
+37. If Paridhi is in the 12th, the native will always be a spendthrift, be miserable, firm and will dishonour elders.
+
+
+
+<a id="chapter-025-p0060"></a>
+
+## 59. O Brahmin, if Dhwaja is in the 10 th , the native will be endowed with happiness and fortunes, be fond of females, be charitable, and will befriend Brahmins.
+
+Source: [chapter-025-p0060](../../passages/chapter-025-p0060.md), brihat.md lines 9066–9070.
+
+सुखसौभाग्यसम्पन्नः कामिनीनां च वल्लभः।
+दाता द्विजैः समायुक्तः कर्मस्थे शिखिनि द्विज॥५९॥
+
+59. O Brahmin, if Dhwaja is in the 10<sup>th</sup>, the native will be endowed with happiness and fortunes, be fond of females, be charitable, and will befriend Brahmins.
+
+
+
+<a id="chapter-029-p0013"></a>
+
+## 16-17. PADA AND FINANCIAL LOSSES (up to shloka 21): If the 12th from Lagna Pada is aspected by conjunct both benefices and malefic, there will be abundant earnings but plenty of ex
+
+Source: [chapter-029-p0013](../../passages/chapter-029-p0013.md), brihat.md lines 14018–14026.
+
+पदस्थानाद् व्यये विप्र शुभपापयुतेक्षिते।
+व्ययबाहुल्यमित्येवं विशेषोपार्जनात् सदा॥१६॥
+शुभग्रहे सुमार्गेण कुमार्गात् पापखेचरे।
+मिश्रे मिश्रफलं वाच्यमेवं लाभोऽपि लाभगे॥१७॥
+
+16-17. PADA AND FINANCIAL LOSSES (up to shloka 21): If the 12th from Lagna Pada is aspected by conjunct both benefices and malefic, there will be abundant earnings but plenty of expenses. The benefice will cause through fair means, malefic through unfair means and mixed planets through both fair and unfair means.
+
+Notes: In the standard nativity, the 12th house from Arudhapada is aspected by Mars (8th aspect). Hence the expenses are equally high.
+
+
+
+<a id="chapter-029-p0015"></a>
+
+## 19. If Mercury is in the 12th from the Lagna Pada and be with or aspected by benefice similarly there will be expenses through paternal relatives. A malefic so related to the said 
+
+Source: [chapter-029-p0015](../../passages/chapter-029-p0015.md), brihat.md lines 14032–14041.
+
+पदारूढाद् व्यये सौम्ये शुभखेटयुतेक्षिते।
+
+Page 238
+
+Bhava Padas
+
+ज्ञातिमध्ये व्ययो नित्यं पापद्दक् कलहाद् व्ययः॥१९॥
+
+19. If Mercury is in the 12th from the Lagna Pada and be with or aspected by benefice similarly there will be expenses through paternal relatives. A malefic so related to the said Mercury will cause loss of wealth through disputes.
+
+
+
+<a id="chapter-029-p0016"></a>
+
+## 20. O Brahmin, if Jupiter is in the 12th from Lagna Pada, aspected by others, the expenses will be through taxes and on one's own.
+
+Source: [chapter-029-p0016](../../passages/chapter-029-p0016.md), brihat.md lines 14042–14046.
+
+पदाद् व्यये सुराचार्ये वीक्षिते चान्यखेचरैः।
+करमूलाद् व्ययो वाच्यः स्वस्यैव द्विजसत्तम॥२०॥
+
+20. O Brahmin, if Jupiter is in the 12th from Lagna Pada, aspected by others, the expenses will be through taxes and on one's own.
+
+
+
+<a id="chapter-029-p0017"></a>
+
+## 21. O Brahmin, if Saturn is in the 12th from the Lagna Pada along with Mars and is aspected by others, the expenses will be through one's co-born.
+
+Source: [chapter-029-p0017](../../passages/chapter-029-p0017.md), brihat.md lines 14047–14051.
+
+आरूढाद् द्वादशे सौरे धरापुत्रेण संयुते।
+अन्यग्रहेक्षिते विप्र भ्रातृवर्गाद् धनव्ययः॥२१॥
+
+21. O Brahmin, if Saturn is in the 12th from the Lagna Pada along with Mars and is aspected by others, the expenses will be through one's co-born.
+
+
+
+<a id="chapter-029-p0018"></a>
+
+## 22. GAINFUL SOURCES: Whatever sources of expenses are indicated above with reference to the 12th from Lagna Pada, gains through similar sources will occur if the 11th house so feat
+
+Source: [chapter-029-p0018](../../passages/chapter-029-p0018.md), brihat.md lines 14052–14056.
+
+आरूढाद् द्वादशे स्थाने ये योगाः कथिता यथा।
+लाभभावे च ते योगा लाभयोगकरास्तथा॥२२॥
+
+22. GAINFUL SOURCES: Whatever sources of expenses are indicated above with reference to the 12th from Lagna Pada, gains through similar sources will occur if the 11th house so features with reference to Lagna Pada.
+
+
+
+<a id="chapter-031-p0007"></a>
+
+## 11-17. ARGALA EFFECTS: Should there be Argala for the Arudha Pada, for the natal ascendant, and for the 7th from both, the native will be famous and fortunate. A malefic or a benef
+
+Source: [chapter-031-p0007](../../passages/chapter-031-p0007.md), brihat.md lines 14452–14483.
+
+पदे लग्ने मंदे वापि निराभासार्गला यदा।
+तदा जातोऽतिविख्यातो बहुभाग्ययुतो भवेत्॥११॥
+यस्य पापः शुभो वापि ग्रहस्तिष्ठेत् शुभार्गले।
+तेन द्रष्ट्रेक्षितं लग्नं प्राबल्यायोपकल्प्यते॥१२॥
+सार्गले च धने विप्र धनधान्यसमन्वितः।
+तृतीये सोदरादीनां सुखमुक्तं मनीषिभिः॥१३॥
+चतुर्थे सार्गले गेहपशुबन्धुकुलैर्युतः।
+पञ्चमे पुत्रपौत्रादिसंयुतो बुद्धिमान्नरः॥१४॥
+षष्ठे रिपुभयं कामे धनदारसुखं बहु।
+अष्टमे जायते कष्टं धर्मे भाग्योदयो भवेत्॥१५॥
+दशमे राजसम्मानं लाभे लाभसमन्वितः।
+सार्गले च व्यये विप्र व्ययाधिक्यं प्रजायते॥१६॥
+शुभग्रहार्गलायां तु सौख्यं बहुविधं भवेत्।
+मध्यं पापार्गलायां च मिश्रायामपि चोत्तमम्॥१७॥
+
+11-17. ARGALA EFFECTS: Should there be Argala for the Arudha Pada, for the natal ascendant, and for the 7th from both, the native will be famous and fortunate. A malefic or a benefice causing unobstructed Argala aspecting the ascendant will make one famous. Similarly, aspect on the 2nd house denotes acquisition of wealth and grains, 3rd house-happiness from co born; the 4th house-residences, quadrupeds and relatives; the 5th house- sons, grandsons and intelligence, the 6th house-fear from enemies; the 7th house- abundant wealth and marital happiness, the 8th house- difficulties, the 9th house-fortunes; the 10th house-royal honour; the 11th house-gains, and the 12th house- expenses. The Argala by benefices will give various kinds of happiness, while benefice effects will be meddling with malefic Argala. Argala by both benefices and malefic will yield mixed results.
+
+Notes: For our own benefit, we should understand the word 'Argala in a suitable manner apart from the manner the Argala functions vis-a-vis Argala elimination.
+
+I. Argala can be caused by a benefice which is known as Subhargala. This Argala can be from a malefic also, so that the benefice causing Argala stalls the malefic role going against the native. If the benefice's Argala is obstructed by another,
+
+Page 252
+<page_number>252</page_number>
+
+Argala or Planetary Intervention
+
+then the benefice will become ineffective in Argala and the first mentioned malefic will operate freely.
+
+2. Argala can be by a malefic with reference to a benefice so that the native does not enjoy good effects due to the benefice. This is Papargala (or malefic Argala) If the Argala is eliminated by a benefice or a malefic, then again, the first mentioned benefice will be at liberty to act according to his own disposition.
+
+3. Argala is operable with reference to Bhavas (or houses) as well. Other relative rules need be well understood before application of the Argala.
+
+
+
+<a id="chapter-032-p0014"></a>
+
+## 31-34. HOUSE SIGNIFICANCE: I now narrate the significance or the houses. The first house denotes the soul (and self), the 2nd house wife, the 11th pre-born, the 3rd younger brother
+
+Source: [chapter-032-p0014](../../passages/chapter-032-p0014.md), brihat.md lines 14855–14900.
+
+अथाऽहं सम्प्रवक्ष्यामि विशेषं भावकारकान्।
+जनस्य जन्मलग्नं यत् विन्द्यादात्मकारकम्॥३१॥
+धनभावं विजानीयाद् दारकारकमेव हि।
+एकादशेऽग्रजातस्य तृतीये तु कनीयसः॥३२॥
+सुते सुतं विजानीयात् पत्नीं सप्तमभावतः।
+सुतभवे ग्रहो यः स्यात् सोऽपि कारक उच्यते॥३३॥
+
+<page_number>Page 260</page_number>
+
+Planetary Karakatwa (Indications)
+
+सूर्यो गुरुः कुजः सोमो गुरुभौभः सितः शनिः।
+गुरुश्चन्द्रसुतो जीवो मन्दश्च भवकारकाः॥३४॥
+
+31-34. HOUSE SIGNIFICANCE: I now narrate the significance or the houses. The first house denotes the soul (and self), the 2nd house wife, the 11th pre-born, the 3rd younger brother/sisters, the 5th progeny and the 7th house wife. It is also said that a planet in the 5th becomes a karaka for wife. The significator of the house in order are: The Sun, Jupiter, Mars, the Moon, Jupiter, Mars, Venus, Saturn, Jupiter, Mercury, Jupiter and Saturn.
+
+Notes: The Karakatwa of each house are better signified in Ch. II supra. The reader may consult the said chapter as well. Certain indications are additional in the present case.
+
+The significator of each Bhava is enunciated in shloka 34 above. For an easy grasp, these are:
+
+1. The Sun 1st house (self, soul, constitution etc.)
+
+2. Jupiter: 2nd house (family, finance. wife etc.)
+
+3. Mars: 3rd house (courage, later-born etc.)
+
+4. The Moon: 4th house (mother)
+
+5. Jupiter: 5th house (progeny)
+
+6. Mars: 6th house (enemies)
+
+7. Venus: 7th house (wife, conjugal bliss etc.)
+
+8. Saturn 8th house (longevity)
+
+9. Jupiter 9th house (fortunes, religion etc.)
+
+10. Mercury 10th house (honour)
+
+11. Jupiter 11th house (pre-born)
+
+12. Saturn: 12th house (expenditure)
+
+Although we have stated the significator of the Bhavas to be certain planets, each Bhava signifies more than what is stated above. In that case the significator can also be different. For example, Jupiter is karaka for the 9th house which means that be is holding the portfolio of the native's fortunes. When the question of father arises from the 9th house, the significator then is the Sun. Or take the case of 12th house. The significator is Saturn. The 12th house indicates final emancipation as well for which Saturn is not the indicator but Ketu. Thus, a detailed approach to significance through Bhavas is required.
+
+
+
+<a id="chapter-033-p0021"></a>
+
+## 63-74. EFFECTS OF THE 12TH FROM KARAKAMSA: If the 12th from Karakamsa has a benefice, the expenses will be on good account while a malefic will cause bad expenses. If the said 12th
+
+Source: [chapter-033-p0021](../../passages/chapter-033-p0021.md), brihat.md lines 15154–15184.
+
+कारकांशाद् व्ययस्थाने सद्ग्रहे सद्व्ययो भवेत्।
+असद्व्ययोऽशुभे ज्ञयो ग्रहाभावे च सत्फलम्॥६३॥
+कारकांशाद् व्ययस्थाने स्वभोच्चस्थे शुभग्रहे।
+सद्गतिर्जायते तस्य शुभलोकमवाप्नुयात्॥६४॥
+कारकांशाद् व्यये केतौ शुभखेटयुतेक्षिते।
+तदा तु जायते मुक्तिः सायुज्यपदमाप्नुयात्॥६५॥
+मेषे धनुषि वा केतौ कारकांशात् व्यये स्थिते।
+
+Page 270
+
+Effects of Karakamsa
+शुभखेटेन सन्दृष्टे सायुज्यपदमाप्नुयात्॥६६॥
+व्यये च केवले केतौ पापयुक्तेक्षितेपि वा।
+न तदा जायते मुक्तिः शुभलोकं न पश्यति॥६७॥
+रविणा संयुते केतौ कारकांशाद् व्ययस्थिते।
+शिवभक्तिर्भवेस्यत्त निर्विशंकं द्विजोत्तम॥६८॥
+चन्द्रेण संयुते केतौ कारकांशाद् व्ययस्थिते।
+गौर्यां भक्तिर्भवेत्तस्य शाक्तिको जायते नरः॥६९॥
+शुक्रेण संयुते केतौ कारकांशाद् व्ययस्थिते।
+लक्ष्म्यां सञ्जायते भक्तिर्जातको सौ समृद्धिमान्॥७०॥
+कुजेन संयुते केतौ स्कन्दभक्तौ भवेन्नरः।
+वैष्णवो बुधसौरिभ्यां गुरुणा शिवभक्तिमान्॥७१॥
+राहुणा तामसीं दुर्गां सेवते क्षुद्रदेवताम्।
+भक्तिः स्कन्देऽथ हेरुम्भे शिखिना केवलेन वा॥७२॥
+कारकांशाद् व्यये सौरिः पापराशौ यदा भवेत्।
+तदाऽपि क्षुद्रदेवस्य भक्तिस्तस्य न संशयः॥७३॥
+पापर्क्षेऽपि शनौ सुक्रे तदाऽपि क्षुद्रसेवकः।
+अमात्यकारकात् षष्ठेप्तेवमेव फलं वदेत्॥७४॥
+
+63-74. EFFECTS OF THE 12TH FROM KARAKAMSA: If the 12th from Karakamsa has a benefice, the expenses will be on good account while a malefic will cause bad expenses. If the said 12th be vacant then also good effects (in respect of expenses) will follow. If there be a benefice planet in exaltation or in own house in the 12th from Karakamsa or if Ketu is so placed and aspected by or conjunct a benefice one will attain heavens after death. One will attain final emancipation if Ketu is in the 12th (from Karakamsa) identical with Aries/Sagittarius and is aspected by a benefice. If Ketu in the 12th from Karakamsa and be with aspect conjunction of a malefic one will not attain final emancipation. If the Sun and Ketu are in the said 12th the native will worship Lord Siva. The Moon and Ketu in the said 12th denotes a worshipper of Gauri (a con-sort of Lord Siva) Venus and Ketu in the said 12th denotes a worshipper of Lakshmi (a consort of Lord Vishnu) and a wealthy person. Mars and Ketu in the said 12th denotes a worshipper of Lord Subramanya (an offspring of Lord Siva). Rahu in the 12th from Karakamsa will make one worship Durga or some mean deity. Ketu alone in the said 12th denotes Subrarnanya's or Ganesh’s worshipper. If Saturn is in the mid, 12th in a malefics sign one will worship mean deities. Venus and Saturn in the said 12th in a malefics sign will also make one worship mean deities. Similar inferences can be drawn from the 6th Navamsha counted from Amatya Karaka's Navamsha.
+
+
+
+<a id="chapter-035-p0023"></a>
+
+## 29. YAVA YOGA: One born in Yava yoga will observe fasts and other religious rules, will do auspicious acts, will obtain happiness, wealth and sons in his mid-life, be charitable an
+
+Source: [chapter-035-p0023](../../passages/chapter-035-p0023.md), brihat.md lines 15754–15758.
+
+व्रतनियममङ्गलपरा वयसो मध्ये सुखार्थपुत्रयुता ।
+दातारः स्थिरचित्ता यवयोगभवाः सदा पुरुषाः॥२९॥
+
+29. YAVA YOGA: One born in Yava yoga will observe fasts and other religious rules, will do auspicious acts, will obtain happiness, wealth and sons in his mid-life, be charitable and firm.
+
+
+
+<a id="chapter-036-p0004"></a>
+
+## 5-6. AMALA YOGA: If there be exclusively a benefice in the 10 th from the ascendant or the Moon, Amala yoga exists. Amala yoga will confer fame lasting till the moon and stars exis
+
+Source: [chapter-036-p0004](../../passages/chapter-036-p0004.md), brihat.md lines 15948–15964.
+
+दशमेऽङ्गात्तथा चन्द्रात् केवलैश्च शुभैर्युते।
+स योगोऽमलकीर्त्त्याख्यः कीर्तिराचन्द्रतारकी॥५॥
+राजपूज्ये महाभोगी दाता बन्धुजनप्रियः।
+परोपकारी धर्मात्मा गुणढ्योऽमलकीर्तिजः॥६॥
+
+5-6. AMALA YOGA: If there be exclusively a benefice in the 10<sup>th</sup> from the ascendant or the Moon, Amala yoga exists. Amala yoga will confer fame lasting till the moon and stars exist and will make the native honoured by the king, enjoy abundant pleasures, be charitable; fond of relatives, helpful to others, pious and virtuous.
+
+Notes: The 10<sup>th</sup> house from the Moon or from the ascendant should contain a benefice and be without a malefic occupation. If a malefic join in the 10<sup>th</sup>
+
+Page <page_number>298</page_number>
+
+Many Other Yogas
+
+simultaneously, the efficacy of the yoga will be void. A pure Amala Yoga gives name and fame lasting for decades and decades. Wealth is not indicated as a result of the yoga by the sage. Phala Deepika for example denotes wealth for this position.
+
+It may be noted for what it is worth that the yoga mentioned by Bhava positions should be reckoned with reference to Bhava chart while dignity of the participant planets will depend on their sign position. An example chart for Amala Yoga is given below whose owner was born on 16th May, 1959 at 11gh 29vi at 26N29 80E21.
+
+
+
+<a id="chapter-036-p0005"></a>
+
+## Many Other Yogas — complete table
+
+Source: [chapter-036-p0005](../../passages/chapter-036-p0005.md), brihat.md lines 15965–15992.
+
+Read with source context: [chapter-036-p0004](../../passages/chapter-036-p0004.md).
+
+<table>
+  <tbody>
+    <tr>
+        <td>Ketu<br/>17-36</td>
+        <td>Mercury<br/>12-18</td>
+        <td>Sun<br/>1-17</td>
+        <td>Mars<br/>27-17<br/>Venus<br/>12-57</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td colspan="2" rowspan="2"> </td>
+        <td>Lagna<br/>6-09</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Moon<br/>5-29</td>
+    </tr>
+    <tr>
+        <td>Saturn<br/>13-06</td>
+        <td>Jupiter<br/>04-10</td>
+        <td> </td>
+        <td>Rahu<br/>17-36</td>
+    </tr>
+  </tbody>
+</table>
+
+This horoscope of a female was given by me in Doctrines of Suka Nadi-Retold on p. 37 in different context. There is a clear cut Amala Yoga caused by Mercury in the 10th from ascendant. Note that there is no planet accompanying Mercury, nor is there any adverse aspect on him. Further, there is an exchange between Mars and Mercury. This augurs the good effects of the yoga in the matter of wealth. As stated in Doctrines of Suka Nadi Retold, the native started a business in the United States in sub period of Mercury during the major period of Venus. She has a well-settled show making steady progress.
+
+
+
+<a id="chapter-036-p0006"></a>
+
+## 7-8. PARVATA YOGA: Benefices in angles will produce Parvatha yoga, as the 7th and 8th are vacant or are occupied by only benefices. One born in Parvatha
+
+Source: [chapter-036-p0006](../../passages/chapter-036-p0006.md), brihat.md lines 15993–16025.
+
+सप्तमे चाऽष्टमे शुद्धे शुभग्रहयुतेऽथवा।
+केन्द्रेषु शुभयुक्तेषु योगः पर्वतसंज्ञकः॥७॥
+भाग्यवान् पर्वतोत्पन्नः वाग्मी दाता च शास्त्रवित्।
+हास्यप्रियो यशस्वी च तेजस्वी पुरनायकः॥८॥
+
+7-8. PARVATA YOGA: Benefices in angles will produce Parvatha yoga, as the 7th and 8th are vacant or are occupied by only benefices. One born in Parvatha
+
+Page 299
+
+Many Other Yogas
+
+yoga will be wealthy, eloquent, charitable, learned in Shastra, fond of mirth, famous, splendorous and be the leader of a city.
+
+Notes: This yoga is formed at least in many ways according to different classical authors.
+
+1. According to our version, there need be benefices in angles while the 7<sup>th</sup> and 8<sup>th</sup> are unoccupied or be in occupation by benefices alone. Then the yoga formed is known as Parvatha yoga.
+
+2. The Tamil edition of Parāśara Horā (translated by C.G. Rajan) bas this yoga in two manners: That is, Benefices in angles and 6<sup>th</sup> and 8<sup>th</sup>. Alternatively, benefices should be in angles and 9<sup>th</sup>.
+
+3. The Sanskrit edition of Sri Venkateswara Press gives this yoga again in two forms thus: (1) As per our version. (2) The lords of the ascendant and of the 12<sup>th</sup> in mutual angles and be aspected by friendly planets. These two are exactly followed by Sata Yoga Manjari (English translation by Prof. B. S. Rao).
+
+4. Whereas the Sanskrit text of Sata Manjari Raja yoga (Hindi translation by Pt. G. K. Ojha) puts it thus: The dispositor of ascendant lord should be in his own sign or in his Moola-Trikona sign which is identical with an angle or a trine reckoned from the ascendant. Phala Deepika exactly describes this yoga in this very manner.
+
+5. Coming to Jataka desa Marga, we find yet another version thus: If the ascendant, 4<sup>th</sup>, 7<sup>th</sup> and 10<sup>th</sup> are occupied by planets while the 8<sup>th</sup> and 12<sup>th</sup> are unoccupied, Parvata Yoga occurs. There is no mention of benefices or malefic in angles. That is these houses should remain occupied. Horā-Sara (p. 233) has an identical version.
+
+6. Chaukambha edition bas it as given by C G. Rajan's first mentioned yoga.
+
+7. The edition of Thakur Prasad Pustak Bhandar describes this yoga as per our version.
+
+8. Now see Jataka Parijata. It has again two forma of this Yoga. The first one is formed in a manner identical with one mentioned in the Tamil version of Parāśara Horā. The second type is formed as per the second yoga related to Bombay series of Parāśara Horā. However, the Tamil version of Jataka Parijata (1926 edition by Shastra Sanieevani Press) has it as our text has.
+
+9. A version of Yavana’s forms this yoga thus: The ascendant, 7<sup>th</sup> and 10<sup>th</sup> be occupied by benefices. So, simple and no more pre-requisites. Note the 4<sup>th</sup> among angles is omitted by Yavanas. Thus, there are so many varieties of Parvata Yoga. When we consider the version given in our text, the maturity of this yoga will be during the Dasha periods of the benefices in the angles.
+
+
+
+<a id="chapter-036-p0018"></a>
+
+## 29-30 KUSUMA YOGA: Venus in an angle, the Moon in a trine along with a benefice and Saturn in the 10 th -these planets thus cause Kusuma yoga for one born in a fixed sign ascending
+
+Source: [chapter-036-p0018](../../passages/chapter-036-p0018.md), brihat.md lines 16136–16142.
+
+लग्ने स्थिरे भृगौ केन्द्रे चन्द्रकोणे शुभान्विते।
+मानस्थानगते सौरे योगोऽयं कुसुमाभिधः॥२९॥
+भूपो वा भूपतुल्यो वा दाता भोगी सुखी जनः।
+कुलमुख्यो गुणी विद्वान् जायते कुसुमाह्वये॥३०॥
+
+29-30 KUSUMA YOGA: Venus in an angle, the Moon in a trine along with a benefice and Saturn in the 10<sup>th</sup>-these planets thus cause Kusuma yoga for one born in a fixed sign ascending. Such a native will be a king or equal to him, be charitable, will enjoy pleasures, be happy, prime among his race men, virtuous and red-lettered
+
+
+
+<a id="chapter-037-p0006"></a>
+
+## 7-10. SUNAPHA, ANAPHA AND DURADHARA: If there is a planet, other than the Sun, in the 2nd from the Moon Sunapha yoga, in the 12th Anapha yoga and planets in both places Duradhara y
+
+Source: [chapter-037-p0006](../../passages/chapter-037-p0006.md), brihat.md lines 16433–16447.
+
+<page_number>Page 310</page_number>
+
+Lunar Yogas
+
+चन्द्रात् स्वान्त्योभयस्थे हि ग्रहे सूर्य विना क्रमात्।
+सुनफाख्तोऽनफाख्यश्च योगो दुरधराह्वयः॥७॥
+राजा वा राजतुल्यो वा धीधनख्यातिमाञ्जनः।
+स्वभुजार्जितवित्तश्च सुनफायोगसम्भवः॥८॥
+भूपोऽगदशरीरश्च शीलवान् ख्यातकीर्तिमान्।
+सुरूपश्चाऽनफाजातो सुखैः सर्वैः समन्वितः॥९॥
+उत्पन्नसुखभुग् दाता धनवाहनसंयुतः।
+सद्भृत्यो जायते नूनं जनो दुरधराभवः॥१०॥
+
+7-10. SUNAPHA, ANAPHA AND DURADHARA: If there is a planet, other than the Sun, in the 2nd from the Moon Sunapha yoga, in the 12th Anapha yoga and planets in both places Duradhara yoga are caused. One with Sunapha yoga will be a king or equal to a king endowed with intelligence, wealth, fame and self-earned wealth. One born in Anapha yoga will be a king, be free from diseases, virtuous, famous charming and happy. One born in Duradhara yoga will enjoy pleasures, be charitable and end owed with wealth, conveyances and excellent serving force.
+
+
+
+<a id="chapter-038-p0002"></a>
+
+## 2-3. EFFECTS OF THESE YOGAS: One born in Vesi yoga will be even sighted, truthful, long-bodied, indolent, happy and endowed with negligible wealth. One born with Vesi yoga will be 
+
+Source: [chapter-038-p0002](../../passages/chapter-038-p0002.md), brihat.md lines 16471–16477.
+
+समदृक् सत्यवाङ् मर्त्यो दीर्घकायोऽलसस्तथा।
+सुखभागत्वल्पवित्तोऽपि वेशियोगसमुद्भवः॥२॥
+वोशौ च निपुणो दाता यशोविद्याबलावान्वितः।
+तथोभयचरे जातो भूपो वा तत्समः सुखी॥३॥
+
+2-3. EFFECTS OF THESE YOGAS: One born in Vesi yoga will be even sighted, truthful, long-bodied, indolent, happy and endowed with negligible wealth. One born with Vesi yoga will be skilful, charitable and endowed with fame, learning and strength. The Ubhayachari native will be a king or equal to a king and be happy.
+
+
+
+<a id="chapter-043-p0009"></a>
+
+## 1. If “d" is less than 180°, then "c" = f - (d X f ÷ 360)
+
+Source: [chapter-043-p0009](../../passages/chapter-043-p0009.md), brihat.md lines 17410–17521.
+
+Read with source context: [chapter-043-p0007](../../passages/chapter-043-p0007.md).
+
+<table>
+  <tbody>
+    <tr>
+        <td> </td>
+        <td>Mercury</td>
+        <td>Moon<br/>Venus Sun</td>
+        <td>Saturn</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td colspan="2" rowspan="2"> </td>
+        <td>Rahu Mars</td>
+    </tr>
+    <tr>
+        <td>Ketu</td>
+        <td>Jupiter</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td>Lagna</td>
+        <td> </td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+The planetary longitudes in the, respective signs as per Lahiri Ayanamsa (23-4-12) are: The Sun 7-12-18, the Moon 27-35-46, Mars 6-18-46, Mercury 14-54-13, Jupiter 26-7-13,
+Venus 27-17-50, Saturn 3-9-41 and ascendant 0-48-34. The Bhava starting points are 1st-Libra 15-48-15, 2nd-Scorpio 15-48-15, 3rd-Sagittarius 15-47-39, 4th-Capricorn 15-47-2, 5th-Aquarius 15-47-1, 6th-Pisces 15-47-38, 7th-Aries 1 5-48-15, 8th Taurus 15-48-15, 9th-Gemini 15-47-38, 10th-Cancer 15-47-1, 11th-Leo 15-47-1 and Virgo 15-47-38.
+Based on the sage's instructions, we may device the following simple and common formula to know the number of years contributed by any of the 7 planets. (All concerned longitudes should be converted into decimals. The minutes and seconds be also considered. For example, 21° 32' 49" is converted into 21.547 degrees for easy calculation.) The formula to find out the basic planetary contribution is:
+
+1. If “d" is less than 180°, then "c" = f - (d X f ÷ 360)
+
+2- If "d" is above 180' 'c' = d X f ÷ 360
+
+Where "d" is distance between the planet's deep exaltation degree and its actual placement; "f” is the full number of years grantable by the planet and 'c' is the basic years actually granted by it due to its placement.
+Take Saturn's case as an example. He can at best contribute 20 years. In the horoscope under evaluation, he is 223.1613 degrees away from his deep exaltation (Libra 20°). Hence to find out the basics contribution of Saturn, we use rule 2 above, thus:
+
+Page 340
+<page_number>340</page_number>
+
+# Longevity
+
+$$ 223.1613 \times 20 \div 360 = 12.3979 \text{ years} $$
+
+On this basis, we have for the example nativity, the following basic donations of yean by the 7 planets:
+The Sun : 17.5642 years
+The Moon : 24.6247 years
+Mars : 8.4036 years
+Mercury : 6.9968 years
+Jupiter : 14.1200 years
+Venus : 19.2327 years
+Saturn : 12.3979 years
+
+These basic contributions will undergo the following reductions, as applicable.
+
+1. Astangata Harana 2. Satru Kshetra Harana 3. Vyayadi Harana 4. Kroorodaya Harana. These may be understood from the following paragraphs.
+
+1. Astangata Haraua: If a planet is combust, reduce the span by half. However, this does not affect Venus and Saturn in combustion.
+
+2. Satru Kshetra Haraoa: If a planet is in its enemy's sign, reduce one third of the basic years and take only two third. An exception is that a retrograde planet, although placed in inimical sign, does not incur this liability. 'Vakrachara' is the expression made by Maharishi Parāśara and hence it accepts a retrograde planet. Mars also does lose in an enemy's sign. Needless to mention, a planet in neutral's Sign (or in friend's sign) is not subjected to this reduction.
+
+3. Vyayadi Haraoa: Planets entail reduction if placed anywhere between the 12th and 7th (reckoned in descending order).
+
+This need not be mistaken to be Drisyardha Hani. Drisyardha means that half of the zodiac which is visible. Hence it is J 8'0° behind the ascendantal cusp, i.e. up to descendant via meridian. Vyayadi Harana figures are: full, half, 1/3, 1/4, 1/5 and 1/6th according to the planet being in 12th, 11th, 10th, 9th, 8th and 7th. These are for malefic planets while a benefice in this connection loses only half of what is noted for a malefic. The Moon is ever a benefice for longevity calculations, as per Maharishi Parāśara. (Mercury although joining a malefic be treated as a benefice only, for all longevity calculations.) We find here that there is harmonic progression in these deductions and hence we ought to have a scientific and logical approach to the quantum, of correction, rather than resorting to a flat check arbitrarily. There is no justification in straightaway eliminating the whole, for example, for a malefic in the 12th not giving heed to his actual degree wise placement. It should be full at the 12th Bhava ending point, proportionately less on the 12th cusp and still lesser on the beginning point of 12th Bhava or 11th Bhava ending point. That is, starting with a 100% less on the 12th Bhava ending we gradually arrive for a 50% reduction at the point where the 11th Bhava ends. Thus, it will be one sixth reduction at the end of 7th Bhava while it will be 1/7th at the beginning of the 7th Bhava (or end of the 6th Bhava). The reduction obtained by this method should be half in the case of a benefice (i.e. Jupiter, Venus, Mercury and the Moon). Without going through any difficult process, for each Bhava, a common formula is given with which one can rectify the basic contributions of a planet in one of these houses.
+
+The formula is:
+
+Page 341
+<page_number>341</page_number>
+
+Longevity
+
+$$ 'C' \div ((14 - House) - (DP \div BL)) = Loss of Years $$
+
+(DP=Distance of planet from Bhava start; BL=Bhava length and 'House' is the Bhava occupied by the planet under rectification.
+
+To understand this formula, we will rectify Saturn's contribution He is in the 8th Bhava and hence attracts this reduction. He is in Gemini 3-9-4-1 while the 8th house begins in Taurus at 15-48-15 and ends at 15-47-38 in Gemini. Thus, the length of the 8th Bhava is 29-59-33 or 29.9925 degrees, which is 'BL' for our purpose. The basic contribution of Saturn is 12.3979 years. He is 17.3572 degree ahead of the 8th Bhava beginning. Therefore, his reduction is:
+
+12.3979 $\div$ ((14 - 8) - (17.3572 $\div$ 29.9925)) = 2.2869 years
+
+Thus, on account of Vyayadi Harana, Saturn entails a check of 2.2869 years. In the example horoscope, Mercury is not liable to this reduction as he is quite prior to the beginning of the 7th Bhava. Others that attract this check are: The Sun, the Moon, Venus, Mars and Jupiter. The figures for these planets based on the present formula are
+
+* Venus (7th Bhava) : 1.4533 years
+* The Sun (7th Bhava) : 2.7939 years
+* The Moon (7th Bhava) : 1.8636 years
+* Saturn (8th Bhava) : 2.2869 years
+* Mars (9th Bhava) : 1.9472 years
+* Jupiter (10th Bhava) : 1.9314 years
+
+4. Kroorodaya Harana: Only malefic (i.e. Saturn, the Sun and Mars) entail this check if in the ascendant. Mercury, though joining a natural malefic will not be liable to this reduction. We do not require this reduction to any planet in the example horoscope, as there is none in the ascendant. Here the ascendant means the area between the starting and ending points of the sign rising. To find out this reduction, the ascendantal cusp in degrees, minutes and seconds be multiplied by the number of basic years donated by the malefic concerned and divided by 21600. The divider is 21600 as these are the total minutes of arc in the zodiac. The figure so arrived should be reduced from the said malefics basic contribution. However, if a benefice aspects the said malefic, reduce only half of the figure so suggested.
+
+5. We have thus seen four types of reductions. At every stage the reduction should not be done instantaneously. After obtaining the reduction figures, wherever permitted, check-up if there is more than one reduction for one and the same planet under various headings. The following may be remembered in this connection.
+
+(a) If a planet attracts more than one reduction, the highest reduction is only to be done ignoring the then. For example, assume Mercury attracts a reduction of 7.5 years due to rule, 1, followed by 2.3 years due to rule 2 and 4.35 years due to rule 3. The highest reduction is due to rule 1 and hence only 7.5 is to be deducted and the other two figures be ignored in toto.
+
+(b) In case of Vyayadi Harana (rule 3), two or three planets may be in one Bhava. In that case, the strongest loses and the other (or others) will not lose.
+
+Page 342
+<page_number>342</page_number>
+
+Longevity
+
+Not only the planets, but the ascendant also grants a certain number of years. This figure should also be found out before adding to the planetary contributions. To know the number of years granted by the ascendant, firstly note the number of signs intervening between Aries and the sign before the ascendant. That is, if Sagittarius is the ascendant, count up to Scorpio beginning from Aries. This denotes 8 years. The degrees in the ascendant be also proportionately converted into years treating 30 degrees as one year, or 2.5 degrees as a month. The contribution of ascendant will be so calculated if the ascendant lord is stronger than the Navamsha Lagna lord.
+
+In case the Navamsha Lagna lord is stronger than his counterpart, a different computation is to be resorted to, thus. Count from Aries till you reach a sign before Navamsha Lagna in the case under study, the Navamsha Lagna lord, Moon, is stronger than the ascendant lord. Hence, we compute Navamsha Lagna's contribution for our own use. The Navamsha Lagna is Cancer. Hence from Aries to Cancer we have three completed Navamsha which give 3 year. The ascending degree is 0-48-34 whereas one Navamsha is 3° 20'. Proportionately thus we get another 0.2428 years and have the total contribution of 3.2428 years as Ascendant's contribution. In case of Navamsha treat 3' 20' as one full year: The ascendant's contribution undergoes no check.
+
+Now we are ready for final reductions. There are 3 planets in the 7th house, viz. the Sun, the Moon and Venus. The Sun is the strongest and hence Vyayadi Barna (rule 3) applies to only the Sun while Venus and the Moon are rid of reduction on this score. The Sun is in enemy's camp and on this score, he loses a third of 17.5642, which reduction is equal to 5.8547. This figure is higher than the one obtained for the Sun as per rule 3 (i.e. Vyayadi Harana). Hence his final contribution turns to be 11.7095 years (i.e. basic years minus Satru kshetra Harana). In the matter of Vyayadi Harana (rule 3) there is no other Bhava where there is more than one planet.
+
+Though the Moon has not lost on account of rule 3 (Vyayadi Harana), she is liable to reduction on account of her combustion (rule I), Thus when her basic contribution (24 627) is halved, she is left with a net donation of 12 3124 years.
+
+Except the Sun, no other planet is in enemy's sign. So, Satru Kshetra Harana (rule 2) does not apply to others. Now the final contributions may be noted as below:
+
+
+
+<a id="chapter-043-p0020"></a>
+
+## 45-46. RECTIFICATIONS: if the contributor is in the beginning of a sign, his donation will be full and it will be nil if he is at the end. For intermediary placements, rule of thre
+
+Source: [chapter-043-p0020](../../passages/chapter-043-p0020.md), brihat.md lines 17801–17820.
+
+पूर्ण राश्यादिगे चान्ते हानिर्मध्येऽनुपाततः ।
+
+योगकारकखेटांशयोगस्तत्संख्यया हृतः॥४५॥
+
+लब्धांशास्तु यथाप्राप्तखण्डघ्नास्त्रिंशतोद्धताः ।
+
+लब्धवर्षादिभिर्हीनं प्राप्तायुः प्रस्फुटं भवेत्॥४६॥
+
+<page_number>Page 349</page_number>
+
+Longevity
+
+45-46. RECTIFICATIONS: if the contributor is in the beginning of a sign, his donation will be full and it will be nil if he is at the end. For intermediary placements, rule of three process will apply. Add the longitudes of the contribution (devoid of signs) and the sum so arrived at be divided by the number of contributors. The latest product be multiplied by the number of basic years and divided by 30. This will yield the net longevity,
+
+Notes: If the contributor is in the zero degree of the sign, his share will be full and if he is at the end, it will be zero. In between, his contribution is proportionately known. The longitudes of the contributors, according to being 2 or 4 or 6 as the case may be should be added together, devoid of signs. The resultant product be divided by 2 or 4 or 6 depending on the contributors. This figure should be multiplied by basic years and divided by 30 which will be net span of life. Basic years will also depend on whether one, two or three spans are being considered. When we are considering short life by 3 pairs, such figure will be 96 (i.e. 32 x 3) or when medium life by 2 pairs are being considered it will be 144, (i.e. 72 x 2) and so on and so forth.
+
+In the example horoscope, we have short life contributed by 2 pairs and hence basic years for the time being be taken as 72 (i.e. 36 plus 36). The contributors are Moon, Saturn, Mars and Mercury. Their longitudes devoid of signs added denote 51° 58' 26". This is to be divided by 4, as there are 4 contributors. Thus, we get 12° 59' 37". This is to be multiplied by 72 (basic years) and divided by 30. The net longevity in this process is 31.18 years.
+
+Though Pindayu applies to the said horoscope, we have simply taken the same as an example in regard to the application of the current system.
+
+
+
+<a id="chapter-045-p0015"></a>
+
+## 64-75. EFFECTS OF AVASTHAS OF MARS AT BIRTH: If Mars is in Sayanavastha, the native will be troubled by wounds, itch and ulcer. If Mars be in Upavesanavastha, the native will be st
+
+Source: [chapter-045-p0015](../../passages/chapter-045-p0015.md), brihat.md lines 18570–18625.
+
+शयने वसुधापुत्रे व्रणयुक्तो जनो भवेत् ।
+बहुना कण्डुना युक्तो दद्रुणा च विशेषतः॥६४॥
+
+<page_number>
+
+Page 372
+</page_number>
+
+# Avasthas of Planets
+
+बली सदा पापरतो नरः स्यादसत्यवादी नितरां प्रगल्भः ।
+धनेन पूर्णो निजधर्महीनो धरासुतश्चेदुुपवेशनस्थः॥६५॥
+यदा भूमिसुतो लग्ने नेत्रपाणिमुपागतः ।
+दरिद्रता तदा पुंसामन्यभे नगरेशता॥६६॥
+प्रकाशो गुणस्यापि वासः प्रकाशे धराधीशभ्रतुः सदा मानवृद्धिः ।
+सुते भूसुते पुत्रकान्तावियोगो भवेद्राहणा दारुणो वा निपातः॥६७॥
+गमने गमनं कुरुतेऽनुदिनं व्रणजालभयं वनिताकलहः ।
+बहुदद्रुककण्डुभयं बहुधा वसुधातनयो वसुहानिकरः॥६८॥
+आगमने गुणशाली मणिमालीवा करालकरवाली ।
+गजहन्ता रिपुहन्ता परिजनसन्तापहारको भौमे॥६९॥
+तुङ्गे युद्धकलाकलापकुशलो धर्मध्वजो वित्तपः ।
+कोणे भूमिसुते सभामुपगते विद्याविहीनः पुमान् ।
+अन्तेऽपत्यकलत्रमित्ररहितः प्रोक्तेतरस्थानगे ।
+ऽवश्यं राजसभाबुधो बहुधनी मानी च दानी जनः॥७०॥
+आगमे भवति भूमिजे जनो धर्मकर्मरहितो गदातुरः ।
+कर्णमूलगुरुशूलरोगवानेव कातरमतिः कुसङ्गमी॥७१॥
+ भोजने मिष्टभोजी च जनने सबले कुजे ।
+नीचकर्मकरो नित्यं मनुजो मानवर्जितः॥७२॥
+नृत्यलिप्सागते भूसुते जन्मिनामिन्दिराराशिरायाति भूमीपतेः ।
+स्वर्णरत्नप्रवालैः सदा मण्डिता वासशाला नराणां भवेत्सर्वदा॥७३॥
+कौतुकी भक्ति कौतुके कुजे मित्रपुत्रप्रपूरितो जनः ।
+उच्चगे नृपतिगेहमण्डितः पूजितो गुणवरैर्गुणाकरैः॥७४॥
+निद्रावस्थां गते भौमे क्रोधी धीधनवर्जितः ।
+धूर्तो धर्मपरिभ्रष्टो मनुष्यो गदपीडितः॥७५॥
+
+64-75. EFFECTS OF AVASTHAS OF MARS AT BIRTH: If Mars is in Sayanavastha, the native will be troubled by wounds, itch and ulcer. If Mars be in Upavesanavastha, the native will be strong, sinful, untruthful, eminent, wealthy and bereft of virtues. If Mars be in the ascendant and be in Netrapani Avastha there will be penury; in other houses this state will confer ruler-ship of a city. Should Mars be in Prakasavastha, the native will shine with virtues and will be honoured by the king. Mars in Prakasavastha in the 5<sup>th</sup> house will, however, cause loss of children and of wife. If Mars is in the said state and be with Rahu a severe (positional) fall will descend on the native. Should Mars be in Gamanavastha the native will be always roaming,
+
+Page 373
+<page_number>373</page_number>
+
+Avasthas of Planets
+
+will have fear of multiple ulcers, will incur misunderstandings with females, will be afflicted by boils, itches etc. and will incur financial decline. If Mars be in Agamanavastha, the native will be virtuous, endowed with precious gems, will adore a sharp sword, will walk with the (majestic) gait of an elephant (imparting surprise in the onlooker), will destroy his enemies and will remove the miseries of his people. If Mars be in Sabhavastha and be in exaltation the native will be skilful in conducting wars, will hold the flag of righteousness aloft and be wealthy; if Mars be in the said state in the 5<sup>th</sup> or 9<sup>th</sup>, the native will be bereft of learning, if in the 12<sup>th</sup> childlessness and no wife and no friends will result, and if Mars be in other houses than these in the said Avastha, the native will be a scholar in a king's court (i.e. be a poet laureate), be very wealthy, honourable and charitable. If Mars be in Agamavastha, the native will be devoid of virtues and good deeds, will be distressed by diseases, will acquire diseases of the root of the ears (कर्णमूल रोगः & C पादमूलं ऊरुमूलं etc.), and severe gout pains, be timid and will befriend evil lot. If Mars be with strength while in Bhojanavastha, the native will eat sweet-food and if be devoid of strength, the native will indulge in base acts and be dishonourable. If Mars be Nrityalipsavastha, the native will earn wealth through king and will be endowed with fullness of gold, diamonds and corals in his house. If Mars be in Kautukavastha the native will be curious in disposition and be endowed with friends and sons, if Mars be simultaneously exalted, the native will be honoured by the king and the virtuous and be himself virtuous. If Mars be in Nidravastha, the native will be short-tempered devoid of intelligence and wealth, be wicked, fallen from virtuous path and troubled by diseases.
+
+Notes: If Mars is in Sayanavastha at birth, the native will be libidinous, learned, intelligent and irritable. Should this Avastha in particular occur in the 5<sup>th</sup> or in the 7<sup>th</sup>, the native will lose his first wife and first child as well. If Mars in 5<sup>th</sup> being in Sayanavastha is related to Saturn or Rahu, the native's bead will be severed while with other malefic related to Mars in the said state ears/hand will be cut off.
+
+Should Mars be in Upavesanavastha in the ascendant, the native will be extremely sinful, will incur several diseases, indigent and most un peaceful. If the said Avastha occurs for Mars in the 9<sup>th</sup> house, the native will lose whole of his wealth apart from his wife and progeny. Mars in Netrapani Avastha in the ascendant will give poverty and will destroy the native's wife and progeny; in other houses this confers on the native all kinds of wealth and happiness from wife and children. However, the 2<sup>nd</sup> house position or the 7<sup>th</sup> house position of Mars in Netrapani Avastha will cause fear from lions and snakes apart from giving earnings from lands. Further the native's wife will predecease him. Should Mars be in Prakasavastha in the 5<sup>th</sup> or in the 7<sup>th</sup> house, the native will lose his wife and all children. Placed in the 5<sup>th</sup> house in Prakasavastha if Mars is conjunct Saturn, the native will kill cows. Should Mars be in Gamanavastha, the native will be active in his assignments, will incur diseases of the joints, burning pains in eyes, dental afflictions and the like, will have fear from dogs and will adore the guise of a female. These effects are for the placement of Man in the ascendant. In other houses, Mars in Gamanavastha will bring royal favour, leader ship and luxuries of the life.
+
+Page <page_number>374</page_number>
+
+Avasthas of Planets
+
+Shifting over to shloka 69 of our text, in the context of Mars being in Agamanavastha, the sage uses "गजहन्ता" which has been, however, interpreted as 'elephant killer' by some commentators. It is actually an indeclinable particle and conveys the meaning that the native will walk with the majestic gait of an elephant (imparting surprise in the onlookers Mars in Agamanavastha will cause piles and diseases of rectum.
+
+If Mars is in Bhojanavastha or in Sayanavastha in the 5th house, or in the 8th house, there will be untimely death for the native. In other houses, Bhojanavastha of Mars will confer wealth. Should Mars be in Nrityalipsavastha and be in the ascendant, 2nd, 7th or 10th, the native will receive all kinds of happiness; there will be miseries galore if Mars is in the 8th or 9th a part from incurring untimely death. In other houses, this state of Mars will make the native akin to Kubera. Mars in the 7th or in the 9th in Kautukavastha will give several diseases and death of first child and wife. In other houses, this state will confer scholarship, various kinds of wealth, two wives and more female children. In Nidravastha, Mars in the ascendant, 2nd, 3rd, 9th, 10th or 11th, will give scholarship, foolishness and poverty. The 5th house or 7th house placement of Mars in this Avastha will give many miseries and many male children. Should Rahu join Mars in Nidravastha in any house the native will have many wives, be miserable, and will suffer from some diseases on the surface of feet.
+
+
+
+<a id="chapter-045-p0016"></a>
+
+## 76-86.: EFFECTS OF MERCURY 'S AVASTHAS AT BIRTH: Should Mercury in Sayanavastha be in the ascendant, the native will be lame and will have reddish eyes (like the black bee); if Mer
+
+Source: [chapter-045-p0016](../../passages/chapter-045-p0016.md), brihat.md lines 18626–18668.
+
+क्षुधातुरो भवेद्ंगे खञ्जो गुञ्जानिभेक्षणः ।
+अन्यभे लम्पटो धूर्तो मनुजः शयने बुधे॥७६॥
+शशांकपुत्रे जनुरर्णगेहे यदोपवेशे गुणराशिपूर्णः ।
+पापेक्षिते पापयुते दरिद्रो हिते शुभे वित्तसुखी मनुष्यः॥७७॥
+विद्याविवेकसहितो हिततोषहीनो मनी ।
+जनोभवति चन्द्रसुतेऽक्षि पाणौ ।
+पुत्रालये सुतकलत्रसुखेन हीनः कन्या ।
+प्रजा नृपतिगेहबुधो वरार्थः॥७८॥
+दाता दयालुः खलु पुण्यकर्ता विकाशने चन्द्रसुते मनुष्यः ।
+अनेकविद्यार्णवपारङ्गता विवेकपूर्णः खलवर्गहन्ता॥७९॥
+गमनागमने भवतो गमने बहुधा वसुधाधिपतेर्भवेने ।
+भवनं च विचित्रमलं रमया विदि नुश्च जनुःसमये नितराम्॥८०॥
+सपदि विदि जनानामुच्चगे जन्मकाले ।
+सदसि धनसमृद्धिः सर्वदा पुण्यवृद्धिः ।
+धनपतिसमता वा भूपता मंत्रिता वा ।
+हरिहरपदभक्तिः सात्त्विकी मुक्तिलब्धिः॥८१॥
+आगमे जनुषि जन्मिनां यदा चन्द्रजे भवति हीनसेवया ।
+
+Page 375
+<page_number>375</page_number>
+
+Avasthas of Planets
+
+अर्थसिद्धिरपि पुत्रयुग्मता बालिका भवति मानदायिका॥८२॥
+भोजने चन्द्रजे जन्मकाले यदा जन्मिनोऽनर्थहानिः सदा वादतः ।
+राजभीत्या कृशत्वंचलं मतेरङ्गसङ्गो न जाया न जायासुखम्॥८३॥
+नृत्यलिप्सागते चन्द्रजे मानवो मानयानप्रवालव्रजैः संयुतः ।
+मित्रपुत्रप्रतापैः सभापण्डितः पापभे वारवामारतो लम्पटः॥८४॥
+कौतुके चन्द्रजे जन्मकाले नृणामंगभे गीतविद्याऽनवद्या भवेत् ।
+सप्तमे नैधने वारवध्वा रतिः पुण्यभे पुण्ययुक्ता मतिः सद्गतिः॥८५॥
+निद्राश्रिते चन्द्रसुते न निद्रासुखं सदा व्याधिसमाधियोगः ।
+सहोत्थवैकल्यमनल्पतापो निजेन वादो धनमाननाशः॥८६॥
+
+76-86.: EFFECTS OF MERCURY 'S AVASTHAS AT BIRTH: Should Mercury in Sayanavastha be in the ascendant, the native will be lame and will have reddish eyes (like the black bee); if Mercury be in the said Avastha in other houses, the native will be addicted to licentious pleasures and be wicked. If Mercury be in Upavesanavastha in the ascendant, the native will possess (the seven principle) virtues; if aspected by or conjunct malefic, penury will result and if by benefices financial happiness will follow. If Mercury be in Netapani Avastha, the native will be devoid of learning, wisdom, well-wishers and satisfaction but be honourable; if Mercury be in the 5th house in the said Avastha, the subject will be bereft of happiness from wife and sons, be endowed with (more) female children and. will gain abundant finance through royal patronage. If Mercury be in Parsvanatha, the native will be charitable, merciful, meritorious, will cross the boundaries of ocean in respect of many branches of learning, be endowed with great faculty of discrimination and will destroy evil people. If Mercury be in Sayanavastha the native will visit the court of kings on many occasions and Goddess Lakshmi (denoting wealth) will dwell in his abode. If Mercury be in Agamanavastha, the same effects due to his being in Gamanavastha will fructify. If Mercury be in Sabhavastha and be in exaltation, the native will be affluent and meritorious at all times, be equal to Kubera (the lord of wealth in Hindu mythology) or be a king or a minister, be devoted to Lord Vishnu and Lord Shiva, be virtuous and will attain final emancipation. Should Mercury be in Agamavastha, the native will serve base men and gain wealth thereby and will have two sons and one fame-bringing daughter if Mercury be in Bhojanavastha, the native will face financial losses through litigations, will physically lose on account of fear from king (i.e. will become thin due to royal wrath), fickle-minded and will be bereft of physical and conjugal felicity. if Mercury be in Nrityalipsavastha, the native will be endowed with honour, conveyances, corals (i.e. gems etc.), sons, friends, prowess and recognition in assembly due to his scholarship; if with the said state, Mercury be in a malefics sign the native will be addicted to prostitutes and will Jong for licentious pleasures. If Mercury be in Kautukavastha, and be in the ascendant, the native will be skilful in music; if be in the 7th/8th with the said Avastha one will be addicted to courtesans and if in the 9th, the native will be meritorious and attain heavens after death. If Mercury
+
+Page 376
+
+Avasthas of Planets
+
+be in Nidravastha, the native will not enjoy comfortable sleep, be afflicted by neck or neck joint(समाधि) diseases, be devoid of Coborn, afflicted by miseries galore, will enter into litigations with his own men will lose wealth and honour.
+
+Notes: If Mercury is in the ascendant in Sayanavastha, the native will be a eunuch lacking productivity and will be devoid of a limb (whereas Parāśara is specifically stating that the native will be lame), in other houses, this Avastha of Mercury will produce abstract penury. Should Mercury be in his own sign in Upavesanavastha, the native will be endowed with all kinds of happiness, be meritorious and liberal but will incur diseases of the sight. If Mercury is in Prakasavastha, the native will be interested in Vedic lore and will continue to be rich although he may be very charitable to give away anything. Gamanavastha of Mercury, will cause fear from snakes and water. Agamanavastha of Mercury will bring many kinds of miseries and a wicked wife. Mercury in the 5th or in the 12th in Sabhavastha will give many female issues; in the 7th it will make the native black in complexion. Mercury in Agamavastha will cause urinary disorders. Bhojanavastha of Mercury gives poverty and many d iseases.at the time of one's end. If Mercury is in Nrityalipsavastha, the native will have five sons, 4 daughters and 2 wives. Mercury in Kautukavastha will cause piles and skin diseases. Mercury in Nidravastha will curtail longevity if the position is in ascendant or in the 10th house, whereas in other houses, this Avastha of Mercury will give abundant wealth.
+
+
+
+<a id="chapter-045-p0018"></a>
+
+## 99-110. EFFECTS OF AVASTHAS OF VENUS AT BIRTH: If Venus be in Sayanavastha, the native although strong will incur dental diseases, be very short-tempered, bereft of wealth, will se
+
+Source: [chapter-045-p0018](../../passages/chapter-045-p0018.md), brihat.md lines 18716–18760.
+
+जनो बलीयानपिदन्तरोगी भृगौ महारोषसमन्वितः स्यात् ।
+धनेन हीनः शयनं प्रयाते वारांगनासंगमलम्पटश्च॥९९॥
+यदि भवेदुशना उपवेशने नवमणिव्रजकाञ्चनभूषणैः ।
+सुखमजस्रमरिक्षय आदरादवनिपादपि मानसमुन्नतिः॥१००॥
+नेत्रपाणिं गते लग्नगेहे कवौ सप्तमे मानभे यस्य तस्य ध्रुवम् ।
+नेत्रपाते निपातो धनानामलं चान्यभे वासशाला विशाला भवेत्॥१०१॥
+स्वालये तुंगभे मित्रभे भार्गवे तुंगमातंगलीलाकलापी जनः ।
+भूपतेस्तुल्य एव प्रकाशं गते काव्यविद्याकलाकैतुकी गीतवित्॥१०२॥
+गमने जनने शुक्रे तस्य माता न जीवति ।
+आधियोगो वियोगश्च जनानामरिभीतितः॥१०३॥
+आगमनं भृगुपुत्रे गतवति वित्तेश्वरो मनुजः ।
+
+Page 379
+<page_number>379</page_number>
+
+Avasthas of Planets
+
+सत्तेथयभ्रमशाली नित्योत्साही करांघ्रिरोगी च॥१०४॥
+अनायासेनालं सपदि महसा याति सहसा ।
+प्रगल्भत्वंराज्ञः सदसि गुणविज्ञः किल कवौ ।
+सभायामायाते रिपुनिवहहन्ता धनपतेः ।
+समत्वं वा दाता बलतुरगगन्ता नरवरः॥१०५॥
+आगमे भार्गवे मागमो जन्मिनामर्थराशेररातेरतीव क्षतिः ।
+पुत्रपातो निपातो जनानामपिव्याधिभीतिः प्रियाभोगहानिर्भवेत्॥१०६॥
+क्षुधातुरो व्याधिनिपीडितः स्यादनेकधारातिभयर्दितश्च ।
+कवौ यदा भोजनगे युवत्या महाधनी पण्डितमण्डितश्च॥१०७॥
+काव्यविद्यानवद्या च हृद्या मतिः सर्वदा नृत्यलिप्सागते भार्गवे ।
+शंखवीणामृदंगादिगानध्वनिव्रातनैपुण्यमेतस्य वित्तौन्नतिः॥१०८॥
+कौतुकभवनं गतवति शुक्रे शक्रेशत्वं सदसि महत्त्वम् ।
+हृद्या विद्या भवति च पुंसः पदमा निवसति सदमारतः॥१०९॥
+परसेवारतो नित्यं निद्रामुपगते कवौ ।
+परनिन्दापरो वीरो वाचालो भ्रमते महीम्॥११०॥
+
+99-110. EFFECTS OF AVASTHAS OF VENUS AT BIRTH: If Venus be in Sayanavastha, the native although strong will incur dental diseases, be very short-tempered, bereft of wealth, will seek union with courtesans and be licentious. If Venus be in Upavesanavastha, the native will be endowed with multitude of nine gems (नवमणि
+
+व्रज) and golden ornaments, be ever happy, will destroy enemies be honoured by the king and will have highly increased honours. If Venus be in Netapani Avastha in the ascendant, the 7<sup>th</sup> or 10<sup>th</sup>, there will be loss of wealth on account of sight afflictions (i.e. heavy medical expenses due to severe eye diseases) and if the said Avastha occurs when Venus is in other houses, there will be large houses owned by the native. Should Venus be in Prakasavastha in own sign, exaltation sign of friendly sign, the native will sport like a lofty elephant, be equal to a king and be skilful in poetry and music. If Venus be in Gamanavastha, the native will not have a long living mother, will lament over separation from his own people and will have fear from enemies. If Venus be in Agamanavastha, the native will command abundant wealth, will undertake to visit superior shrines, be ever enthusiastic and will contract diseases of the hand and foot. If Venus be in Sabhavastha the native will earn eminence in the king's court, be very virtuous will destroy enemies, be equal to Kubera in wealth, charitable, will ride on horses and will be excellent among men. If Venus is in Agamavastha, there will be no advent of wealth but troubles from enemies, separation from children and relatives, diseases and lack of pleasures from the wife. Should Venus be in Bhojanavastha, the native will be distressed due to hunger, diseases and many kinds
+
+Page <page_number>380</page_number>
+
+Avasthas of Planets
+
+of fear from enemies and if the said planet is in Virgo in Bhojanavastha, the native will be very rich and will be honoured by scholars. If Venus be in Nrityalipsavastha, the native will be skilful in literature, intelligent, will play musical instruments like lute, taber etc., be meritorious and very affluent. If Venus be in Kautukavastha, the native will be equal to Lord Indra, will attain greatness in the assembly, be learned and will have Lakshmi always welling in his abode. If Venus be in Nidravastha, the native will be interested in serving others, will blame others be heroic, garrulous and wandering all over the earth.
+
+Notes: Venus in Sayanavastha in the ascendant will confer riches; if in the 7<sup>th</sup> or in the 11<sup>th</sup> in the said Avastha, the native will be endowed with all kinds of happiness, will never face shortage of money and will have 7 sons and 5 daughters. In other houses than the ascendant, 7<sup>th</sup> and 11<sup>th</sup>, Venus in Sayanavastha will destroy the progeny of the native. If Venus is in Upavesanavastha, the native will have a defect or injury on the right side of the body. He will suffer from pains of joints as well. Should Upavesanavastha occur to Venus in exaltation or in own sign, the native will be endowed with all kinds of happiness. There will be sure loss of eye sight if Venus is in Netrapani Avastha. The 10<sup>th</sup> house placement of Venus in Netrapani Avastha is not praiseworthy for riches while in other houses than the ascendant, 7<sup>th</sup> and 10<sup>th</sup> this will bring abundant wealth apart from giving two wives. Prakasana Avastha of Venus placed in the 2<sup>nd</sup>, 7<sup>th</sup>, 9<sup>th</sup> or the ascendant will give wealth and sterling disposition. And if he be in the 10<sup>th</sup> or in exaltation or in friendly sign, the native will occupy a high position with the king. In other houses than these, Prakasavastha of Venus will give many diseases and miseries. If Venus is in Sabhavastha the native will receive royal favours and be akin to Kubera in wealth. Should Venus be in Sabhavastha in an enemy sign or in aspect to an enemy, it will destroy everything. Nrityalipsavastha of Venus will confer a high degree of learning while Nidravastha will cause litigations, diseases, disputes and poverty. Kautukavastha of Venus will give abundant riches, wife and numerous children.
+
+
+
+<a id="chapter-045-p0020"></a>
+
+## 123-134. EFFECTS OF RAHU'S AVASTHAS AT BIRTH: If Rahu be in Sayanavastha, the native will experience miseries galore; but if Rahu in the said Avastha be in Taurus, Gemini, Virgo or
+
+Source: [chapter-045-p0020](../../passages/chapter-045-p0020.md), brihat.md lines 18801–18842.
+
+यदागमो जन्मनि यस्य राहौ क्लेशाधिकत्वं शयनं प्रयाते ।
+वृषेऽथ युग्मेऽपि च कन्यकायामजे समाजो धनधान्यराशेः॥१२३॥
+उपवेशनमिह गतवति राहौ दद्रुगदेन जनः परितप्तः ।
+राजसमाजयुतो बहुमानी वित्तसुखेन सदा रहितः स्यात्॥१२४॥
+नेत्रपाणावगौ नेत्रे भवतो रोगपीडिते ।
+दुष्टव्यालारिचौराणां भयं तस्य धनक्षयः॥१२५॥
+प्रकाशने शुभासने स्थितिः कृतिः शुभा नृणां ।
+धनोन्नतिर्गुणोन्नतिः सदा विदामगाविह ।
+धराधिपाधिकारिता यशोलता तता भवे ।
+न्रवीननीरदाकृतिर्विदिशतो महोन्नतिः॥१२६॥
+गमने च यदा राहौ बहुसन्तानवान्नरः ।
+पण्डितो धनवान् दाता राजपून्यो नरो भवेत्॥१२७॥
+राहावागमने क्रोधी सदा धीधनवर्जितः ।
+कुटिलः कृपणः कामी नरो भवति सर्वथा॥१२८॥
+
+Page 383
+<page_number>383</page_number>
+
+# Avasthas of Planets
+
+सभागतो यदा राहुः पण्डितः कृपणो नरः ।
+नानागुणपरिक्रान्तो वित्त सौख्यसमन्वितः॥१२९॥
+चेदगावागमं यस्य याते तदा व्याकुलत्वं सदारातिभीत्या भयम् ।
+महद्बन्धुवादो जनानां निपातो भवेद्वित्तहानिः शठत्वं कृशत्वं॥१३०॥
+भोजने भोजनेनालं विकलो मनुजो भवेत् ।
+मन्दबुद्धिः क्रियाभीरुः स्त्रीपुत्रसुखवर्जितः॥१३१॥
+नृत्यलिप्सागते राहौ महाव्याधिविवर्द्धनम् ।
+नेत्ररोगी रिपोर्भीतिर्धनधर्मक्षयो नृणाम्॥१३२॥
+कौतुके च यदा राहौ स्थानहीनो नरो भवेत् ।
+परदाररतो नित्यं परवित्तापहारकः॥१३३॥
+निद्रावस्थां गते राहौ गुणग्रामयुतो नरः ।
+कान्तासन्तानवान् धीरो गर्वितो बहुवित्तवान्॥१३४॥
+
+123-134. EFFECTS OF RAHU'S AVASTHAS AT BIRTH: If Rahu be in Sayanavastha, the native will experience miseries galore; but if Rahu in the said Avastha be in Taurus, Gemini, Virgo or Aries the native will be end owed with wealth and grains. If Rahu be in Upavesanavastha the native will be distressed due to ulcers, be endowed with royal association, highly honourable and ever devoid of financial happiness. If Rahu be in Netrapani Avastha, the native will be troubled by eye diseases, will have fear from wicked people, snakes and thieves and will incur financial decline. If Rahu be in Prakasavastha, the native will acquire a high position, will perform auspicious acts, will obtain elevation of financial state, be highly virtuous be a chief in the king's court, be charming like freshly formed clouds (that will cause soon rain) and be very prosperous in foreign places. If Rahu is in. Gamanavastha the native will be endowed with numerous children, be scholarly, wealthy, charitable and honoured by the king. If Rahu is in Agamanavastha, the native will be very irritable, bereft of intelligence and wealth, crooked, miserly and libidinous. If Rahu is in Sabhavastha the native will be scholarly, miserly, and endowed with many virtues, wealth and happiness. If Rahu be in Agamavastha, the native will be always mentally distressed, will have fear from enemies and litigations with enemies, be bereft of his own men, will face financial destruction, and be crafty and emaciated. If Rahu be in Bhojanavastha, the native will be distressed without food, dull-witted, be not bold in his acts and be bereft of conjugal and progenic happiness. If Rahu be in Nrityalipsavastha, the native will contract a great and unsubduing disease will have afflicted eyes and fear from enemies and will decline financially and righteously. If Rahu be in Kautukavastha, the native will be devoid of a position (or a place), be interested in others females and will steal others wealth. If Rahu be in Nidravastha, the native will be a repository of virtues, be endowed with wife and children, bold, proud and very affluent.
+
+Page 384
+<page_number>384</page_number>
+
+Avasthas of Planets
+
+Notes: If Rahu in Sayanavastha is in Leo, Virgo or Taurus, there will be all round happiness whereas in other signs he is adverse with this Avastha. Rahu's Upavesanavastha will destroy one's wealth and will cause difficulties in day-to-day affairs. His Netrapani Avastha in the ascendant or in the 7th will bring many evils and miseries while in other houses it will bring danger from animals. Rahu in Prakasanavastha in Leo or in Cancer will cause amputation of head; in other signs, it gives wealth and royal service. Rahu's Sabhavastha in the 5th/10th/1st will destroy the native's progeny and spouse and will make him fickle-minded. This Avastha in other houses will give virtues, scholarship and wealth. With Rahu in the 10th or in the 7th Bhojanavastha the native will 'kill' his wife or he may abandon her or may not be happy in married life, and be irreligious. Nrityalipsavastha of Rahu in the ascendant will deprive the native of his progenic ability while in other houses this Avastha will give two wives and all kinds of happiness. Should Rahu be in Kautukavastha in a house other than 5th/7th/10th, the native will incur many kinds of miseries and be bereft of spouse and progeny. Nidravastha of Rahu will inflict utter poverty and make the native wander all over the earth aimlessly.
+
+
+
+<a id="chapter-045-p0021"></a>
+
+## 135-146. EFFECTS OF KETU'S AVASTHAS AT BIRTH: If Ketu is in Sayanavastha in Aries, Taurus, Gemini or Virgo, there will be plenty of wealth while in other signs increased die eases 
+
+Source: [chapter-045-p0021](../../passages/chapter-045-p0021.md), brihat.md lines 18843–18875.
+
+मेषे वृषेऽथ वा युग्मे कन्यायां शयनं गते ।
+केतौ धनसमृद्धिः स्यादन्यभे रोगवर्धनम्॥१३५॥
+उपवेशं गतौ केतौ दद्रुरोगविवर्द्धनम् ।
+अरिवातृपव्यालचैरशंका समन्ततः॥१३६॥
+नेत्रपाणिं गते केतौ नेत्ररोगः प्रजायते ।
+दुष्टसर्पादिभीतिश्च रिपुराजकुलादपि॥१३७॥
+केतौ प्रकाशने संज्ञे धनवान् धार्मिकः सदा ।
+नित्यं प्रवासी चोत्साही सात्त्विको राजसेवकः॥१३८॥
+गमेच्छायां भवेत्केतुर्बहुपुत्रो महाधनः ।
+पण्डितो गुणवान् दाता जायते च नरोत्तमः॥१३९॥
+आगमने च यदा केतुर्नानारोगो धनक्षयः ।
+दन्तघाती महारोगी पिशुनः परनिन्दकः॥१४०॥
+सभास्थां गते केतौ वाचालो बहुगर्वितः ।
+कृपणो लम्पटश्चैव धूर्तविद्याविशारदः॥१४१॥
+यदागमे भवेत्केतुः केतुः स्यात्पापकर्मणाम् ।
+बन्धुवादरतो दुष्टो रिपुरोगनिपीडितः॥१४२॥
+भोजने तु जनो नित्यं क्षुधया परिपीडितः ।
+दरिद्रो रोगसंतप्तः केतौ भ्रामति मेदिनीम्॥१४३॥
+नृत्यलिप्साङ्गते केतौ व्याधिना विकलो भवेत् ।
+
+Page 385
+<page_number>385</page_number>
+
+Avasthas of Planets
+
+बुद्बुदाक्षो दुराधर्षो धूर्तोऽनर्थकरो नरः॥१४४॥
+कौतुकी कौतुके केतौ नटवामारतिप्रियः ।
+स्थानभ्रष्टो दुराचारी दरिद्रो भ्रमते महीम्॥१४५॥
+निद्रावस्थां गते केतौ धनधान्यसुखं महत् ।
+नानागुणविनोदेन कालो गच्छति जन्मिनाम्॥१४६॥
+
+135-146. EFFECTS OF KETU'S AVASTHAS AT BIRTH: If Ketu is in Sayanavastha in Aries, Taurus, Gemini or Virgo, there will be plenty of wealth while in other signs increased die eases will follow. If Ketu be in Upavesanavastha the native will suffer from ulcers and will have fear from enemies' windy diseases snakes and thieves. Should Ketu be in Netrapani Avastha, the native will contract eye diseases, and will have fear from wicked people, snakes, enemies and people of royal family. If Ketu be in Prakasavastha, the native will be wealthy, righteous will live in foreign places, be enthusiastic and genuine and will serve the king. If Ketu be in Gamanavastha, the native will be endowed with many sons, abundant wealth, be scholarly, virtuous, charitable, and be excellent among men. If Ketu be in Agamanavastha, the native will incur many diseases, will face loss of wealth, will hurt (others) with his teeth (दन्तघातिन), be a talebearer, and will blame others. If Ketu be in Sabhavastha, the native will be garrulous, very proud, miserly, licentious and skilful in evil branches of learning. If Ketu be in Agamavastha, the native will be a notorious sinner, will enter into litigations with his relatives be wicked and troubled by diseases and enemies. If Ketu be in Bhojanavastha, the native will always be distressed with hunger, penury and diseases and will roam all over the earth. If Ketu be in Nrityalipsavastha, the native will be distressed due to diseases, will have a floral mark on the eye (i.e. white of the pupil), be impertinent, wicked and will plan evils. If Ketu be in Kautukavastha, the native will seek union with dancing females (i.e. prostitutes), will suffer positional displacement, will take to evil paths and will roam all over. If Ketu be in Nidravastha the native will be endowed with wealth and corns, be virtuous and will spend his time sportively.
+
+
+
+<a id="chapter-047-p0031"></a>
+
+## 85-87. Should Venus be in the 4th, as lord of the 9th or the 10th, there will be during his Dasha, attainment of ruler-ship of a country or village, performance of pious deeds like
+
+Source: [chapter-047-p0031](../../passages/chapter-047-p0031.md), brihat.md lines 25088–25095.
+
+Read with source context: [chapter-047-p0025](../../passages/chapter-047-p0025.md).
+
+भाग्यकर्माधिपत्येन लग्नवाहनराशिगे ॥८५॥
+तद्दशायां महत्सौख्यं देशग्रामाधिपालता ।
+देवालयतडागादिपुण्यकर्मसु संग्रहः ॥८६॥
+अन्नदाने महत्सौख्यं नित्यं मिष्टान्नभोजनम् ।
+उत्साहः कीर्तिसम्पत्ती स्त्रीपुत्रधनसम्पदः ॥८७॥
+
+85-87. Should Venus be in the 4th, as lord of the 9th or the 10th, there will be during his Dasha, attainment of ruler-ship of a country or village, performance of pious deeds like building of reservoirs, temples and giving grains etc., in charity, availability of sweet preparations every day, vigour in work, name and fame and happiness from wife and children.
+
+
+
+<a id="chapter-047-p0032"></a>
+
+## 88-89. Similar are the effects of Venus in his sub-periods. If Venus be lord of the 2 nd or the 7 th (two maraka houses), there will be during his Dasha, physical pains and trouble
+
+Source: [chapter-047-p0032](../../passages/chapter-047-p0032.md), brihat.md lines 25096–25110.
+
+Read with source context: [chapter-047-p0025](../../passages/chapter-047-p0025.md).
+
+स्वभुक्तौ फलमेवं स्याद्बलान्यन्यानि भुक्तिषु ।
+द्वितीयद्यूननाथे तु देहपीडा भविष्यति ॥८८॥
+
+Page 464
+<page_number>464</page_number>
+
+**तद्दोषपरिहारार्थं रुद्रं वा त्र्यम्बकं जपेत् ।**
+**श्वेतां गां महिषीं दद्यादारोग्यं च ततो भवेत् ॥८९॥**
+
+88-89. Similar are the effects of Venus in his sub-periods. If Venus be lord of the 2<sup>nd</sup> or the 7<sup>th</sup> (two maraka houses), there will be during his Dasha, physical pains and troubles. To get alleviation from those troubles the native should perform Shatarudreeya (शतरुद्रीय) or Mrityunjaya Japa in the prescribed manner and give in charity a cow or female buffalo.
+
+Note: Being lord of a Kendra and Trikona, Venus is a yoga karaka planet for the Capricorn and Aquarius ascendants. Being lord of the 2<sup>nd</sup> and the 9<sup>th</sup>, he is a very auspicious planet for the Virgo Ascendant. During his Dasha Venus will yield very beneficial results in respect of these Ascendants, if he is well placed and is not afflicted in any way.
+
+Page <page_number>465</page_number>
+
+
+
+<a id="chapter-052-p0002"></a>
+
+## 1-3. Good effects like acquisition of wealth and grains etc. are derived in the Antardasa of the Sun in his own Dasha, if the Sun be exalted, in his own house, the 11th, Kendra or 
+
+Source: [chapter-052-p0002](../../passages/chapter-052-p0002.md), brihat.md lines 26410–26420.
+
+स्वोच्चे स्वभे स्थितः सूर्यो लाभे केन्द्रे त्रिकोणके ।
+स्वदशायां स्वभुक्तौ च धनधान्यादिलाभकृत् ॥१॥
+नीचाद्यशुभराशिस्थो विपरीतं फलं दिशेत् ।
+द्वितीयद्यूननाथेऽर्के त्वपमृत्युभयं वदेत् ॥२॥
+तद्दोषपरिहारार्थं मृत्युञ्जयजपं चरेत् ।
+सूर्यप्रीतिकरीं शान्तिं कुर्यादारोग्यलब्धये ॥३॥
+
+1-3. Good effects like acquisition of wealth and grains etc. are derived in the Antardasa of the Sun in his own Dasha, if the Sun be exalted, in his own house, the 11th, Kendra or Trikona. Adverse results will be experienced if the Sun he debilitated or be in an in auspicious house or sign. Medium effects will be realised if the Sun be in other houses. If the Sun be the lord of the 2nd or 7th, there will be danger of premature death or death like sufferings. The remedial measures to he adopted are Mrityunjaya Japa or the worship of the Sun (by recitation of appropriate mantras, charity etc.
+
+*Effects of the Antardasa of the Moon*
+
+
+
+<a id="chapter-052-p0006"></a>
+
+## 13-14. Unpalatable food or course food, exile to outside places etc. will be the effects in the Antardasa, if the Moon be in the 6th, the 8th or the 12th from the lord of the Dasha
+
+Source: [chapter-052-p0006](../../passages/chapter-052-p0006.md), brihat.md lines 26453–26465.
+
+दायेशाद्रिपुरन्ध्रस्थे व्यये वा बलवर्जिते ॥१३॥
+अकाले भोजनं चैव देशाद्देशं गमिष्यति ।
+द्वितीयद्यूननाथे च ह्यपमृत्युर्भविष्यति ।
+श्वेतां गां महिषीं गद्याच्छान्ति कुर्यात्सुखाप्तये ॥१४॥
+
+13-14. Unpalatable food or course food, exile to outside places etc. will be the effects in the Antardasa, if the Moon be in the 6th, the 8th or the 12th from the lord of the Dasha or be weak. There will be premature death if the Moon be the lord of a
+
+Page 495
+
+Maraka house (2nd or 7th). To acquire peace and comfort, the remedial measure is giving in charity of a white cow and a female buffalo (महिषी).
+
+*Effects of the Antardasa of Mars*
+
+
+
+<a id="chapter-052-p0012"></a>
+
+## 30-31. Adverse effects like premature death, a danger from snakes, will be derived if Rahu be in the 2nd or 7th or be associated with the lords of either of these house. Worship of
+
+Source: [chapter-052-p0012](../../passages/chapter-052-p0012.md), brihat.md lines 26517–26535.
+
+द्विस्फस्थे तथा राहौ तत्स्थानाधिपसंयुते ।
+अपमृत्युभयं चैव सर्पभीतिश्च सम्भवेत् ॥३०॥
+दुर्गाजपं च कुर्वीत् छागदानं समाचरेत् ।
+कृष्णां गां महिषीं दद्याच्छान्तिमाप्नोत्यसंशयम् ॥३१॥
+
+Page 497
+
+30-31. Adverse effects like premature death, a danger from snakes, will be derived if Rahu be in the 2nd or 7th or be associated with the lords of either of these house. Worship of goddess Durga, Japa, giving in charity of a black cow or a female buffalo are the remedial measures for the elimination of the above evil effect or total escape from there.
+
+*Effects of the Antardasa of Jupiter*
+
+सूर्यस्यान्तर्गते जीवे लग्नात्केन्द्रत्रिकोणगे ।
+स्वोच्चे मित्रस्य वर्गस्थे विवाहं राजदर्शनम् ॥३२॥
+धनधान्यादिलाभ च पुत्रलाभं महत्सुखं ।
+महाराजप्रसादेन इष्टकार्यार्थलाभकृत् ॥३३॥
+ब्राह्मणप्रियसन्मानं प्रियवस्त्रादिलाभकृत् ।
+
+32-33<sup>1</sup>/<sub>2</sub>: Marriage of the native, favours by the King (government) gain of wealth and grains, birth of a son, fulfilment of the ambitions by the beneficence of the sovereign and gain of clothes, will be the auspicious effects derived in the Antardasa of Jupiter in the Dasha of the Sun if Jupiter be in Kendra or Trikona to the Ascendant, in his sign of exaltation, in his own sign or in his own Varga.
+
+
+
+<a id="chapter-052-p0014"></a>
+
+## 37-39. Distress to wife and children, pains in the body, displeasure of the King (government), non-achievement of desired goals, loss of wealth due to sinful deeds,
+
+Source: [chapter-052-p0014](../../passages/chapter-052-p0014.md), brihat.md lines 26544–26556.
+
+राशेशाद्रिपुरन्ध्रस्थे नीचे वा पापसंयुते ।
+दारपुत्रादिपीडा च देहपीडा महद्भयम् ॥३७॥
+राजकोपं प्रकुरुतेऽभीष्टवस्तुविनाश्रम् ।
+पापमूलदद्रव्यनाशं देहभ्रष्टं मनोरुजम् ॥३८॥
+स्वर्णदानं प्रकुर्वीत स्वेष्टजाप्यं च कारयेत् ।
+गवां कपिलवर्णानां दानेनारोग्यमादिशेत् ॥३९॥
+
+37-39. Distress to wife and children, pains in the body, displeasure of the King (government), non-achievement of desired goals, loss of wealth due to sinful deeds,
+
+<page_number>Page 498</page_number>
+
+mental worries etc., will result in his Antardasa if the Jupiter be in the 6th or the 8th from the lord of the Dasha or be associated with malefic. Giving in charity gold, a tawny coloured cow (कपिला गाय) worship of Ishta lord (इष्ट देव) are the remedial measures to obtain alleviation of the evil effects and to achieve good health and happiness.
+
+
+
+<a id="chapter-052-p0018"></a>
+
+## 45-47: There will be loss of friends at the commencement, good effects during the middle part and distress at the end of the Dasha. In addition to other evil effects,
+
+Source: [chapter-052-p0018](../../passages/chapter-052-p0018.md), brihat.md lines 26575–26589.
+
+Read with source context: [chapter-052-p0015](../../passages/chapter-052-p0015.md).
+
+भुक्त्यादौ मित्रहानिःस्यान्मध्ये किञ्चित्सुखावहम् ।
+अन्ते क्लेशकरं चैव नीचे तेषां तथैव च ॥४५॥
+पितृमातृवियोगश्च गमनागममं तथा ।
+द्वितीयद्यूननाथे तु अपमृत्युभयं भवेत् ॥४६॥
+कृष्णां गां महिषीं दद्यान्मृत्युञ्जयजपं चरेत् ।
+छागदानं प्रकुर्वीत सर्वसम्पत्प्रदायकम् ॥४७॥
+
+45-47: There will be loss of friends at the commencement, good effects during the middle part and distress at the end of the Dasha. In addition to other evil effects,
+
+<page_number>Page 499</page_number>
+
+there will be separation from parents and wandering, if Saturn be in his sign of debilitation. If Saturn be the lord of the 2nd or 7th, there will be danger of premature death. Giving in charity black cow, buffalo, goat and Mrityunjaya Japa, are the remedial measures for obtaining relief from the evil effects of the Antardasa. These measures help to achieve happiness and gain of wealth and properly.
+
+*Effects of the Antardasa of Mercury*
+
+
+
+<a id="chapter-052-p0021"></a>
+
+## 52-53½: Marriage, offering of oblations, charity, performance of religious rites, name and fame, becoming famous by assuming another name, good food, becoming happy like Indra by a
+
+Source: [chapter-052-p0021](../../passages/chapter-052-p0021.md), brihat.md lines 26605–26611.
+
+Read with source context: [chapter-052-p0015](../../passages/chapter-052-p0015.md).
+
+दायेशाच्छुभराशिस्थे सौम्ययुक्ते महत्सुखम् ॥५२॥
+वैवाहिकं यज्ञकर्म दानधर्मजपादिकम् ।
+स्वनामाङ्कितपद्यानि नामद्वयमथाऽपि वा ॥५३॥
+भोजनाम्बरभूषाप्तिरमेशो भवेन्नरः ।
+
+52-53½: Marriage, offering of oblations, charity, performance of religious rites, name and fame, becoming famous by assuming another name, good food, becoming happy like Indra by acquiring wealth, robes and ornaments, will be the effects if Mercury be in an auspicious house like Trikona etc., from the lord of the Dasha (The sun).
+
+
+
+<a id="chapter-052-p0022"></a>
+
+## 54-57. Body distress, disturbance of peace of mind, distress to wife and children, will be the evil effects in the Antardasa of Mercury, if he be in the 6th, the 8th or the 12th fr
+
+Source: [chapter-052-p0022](../../passages/chapter-052-p0022.md), brihat.md lines 26612–26623.
+
+Read with source context: [chapter-052-p0015](../../passages/chapter-052-p0015.md).
+
+<page_number>Page 500</page_number>
+
+दायेशाद्रिपुरन्ध्रस्थे रिष्फगे नीचगेऽपि वा ॥५४॥
+देहपीडा मनस्तापो दारपुत्रादिपीडनम् ।
+भुक्त्यादौ दुःखमाप्नोति मध्ये किञ्चित्सुखावहम् ॥५५॥
+अन्ते तु राजभीतिश्च गमनागमनं तथा ।
+द्वितीये द्यूननाथे तु देहजाड्यं ज्वरादिकम् ॥५६॥
+विष्णुनामसहस्रं च ह्यन्नदानं च कारयेत् ।
+रजतप्रतिमादानं कुर्यादारोग्यसिद्धये ॥५७॥
+
+54-57. Body distress, disturbance of peace of mind, distress to wife and children, will be the evil effects in the Antardasa of Mercury, if he be in the 6th, the 8th or the 12th from the Lord of the Dasha (Mercury cannot be in the 6th or 8th from the Sun). There will be evil effects at the commencement of the Antardasa, some good effects in the middle part of the Antardasa and possibility of displeasure of the king and exile to foreign country at the end. If Mercury be the lord of the 2nd or the 7th, there will be pains in the body and attacks of fever. For relief from the evil effects and to regain good health and happiness the remedial measures are recitation of Vishnu Sahastranaam (विष्णु सहस्त्र नाम) and giving in charity grains and an idol made of silver.
+
+
+
+<a id="chapter-052-p0026"></a>
+
+## 62-64. Beneficial effects like happiness from wife and children, satisfaction, increase of friends, gain of clothes etc. and renown, will be derived if Ketu be in the 3 rd , the 6 
+
+Source: [chapter-052-p0026](../../passages/chapter-052-p0026.md), brihat.md lines 26640–26651.
+
+Read with source context: [chapter-052-p0023](../../passages/chapter-052-p0023.md).
+
+लग्नादुपचये केतौ योगकारकसंयुते ।
+
+<page_number>Page 501</page_number>
+
+शुभांशे शुभवर्गे च शुभकर्मफलोदयः ॥६२॥
+पुत्रदारादिसौख्यं च सन्तोषं प्रियवर्द्धनम् ।
+विचित्रवस्त्रलाभश्च यशोवृद्धिः सुखावहा ॥६३॥
+द्वितीयाद्यूननाथे वा ह्यपमृत्युभयं वदेत् ।
+दुर्गाजपं च कुर्वीत छागदानं सुखाप्तये ॥६४॥
+
+62-64. Beneficial effects like happiness from wife and children, satisfaction, increase of friends, gain of clothes etc. and renown, will be derived if Ketu be in the 3<sup>rd</sup>, the 6<sup>th</sup>, the 10<sup>th</sup> or the 11<sup>th</sup> from the Ascendant. If Ketu be lord of the 2<sup>nd</sup> or 7<sup>th</sup> (or be in any of those houses), there will be danger of premature death. The remedial measures for obtaining relief from the evil effects are recitation of mantras of Goddess Durga (Shat Chandi Patha शत चण्डी पाठ) and giving a goat in charity.
+
+
+
+<a id="chapter-052-p0029"></a>
+
+## 69-73. Displeasure of the king mental agony and distress to wife and children, will be the effects in the Antardasa of Venus if he be in the 6th, the 8th or the 12th from the lord 
+
+Source: [chapter-052-p0029](../../passages/chapter-052-p0029.md), brihat.md lines 26665–26685.
+
+Read with source context: [chapter-052-p0027](../../passages/chapter-052-p0027.md).
+
+षष्ठाष्टमव्यये शुक्रे दायेशाद्बलवर्जिते ।
+राजकोपो मनःक्लेशः पुत्रस्त्रीधननाशनम् ॥६९॥
+भुक्त्यादौ मध्यमं मध्ये लाभः शुभकरो भवेत् ।
+अन्ते यशोनाशनं च स्थानभ्रंशमथापि वा ॥७०॥
+बन्धुद्वेषं वदेद् वापि स्वकुलाद्भोगनाशनम् ।
+भार्गवे द्यूननाथे तु देहे जाड्यं रुजोभयम् ॥७१॥
+
+<page_number>Page 502</page_number>
+
+रन्ध्ररिष्फसमायुक्ते ह्यपमृत्युर्भविष्यति ।
+तद्दोषपरिहारार्थं मृत्युञ्जयजपं चरेत् ॥७२॥
+
+श्वेतां गां महिषीं दद्याद्रुद्रजाप्यं च कारयेत् ।
+
+ततः शान्तिभवाप्नोति शङ्करस्य प्रसादतः ॥७३॥
+
+69-73. Displeasure of the king mental agony and distress to wife and children, will be the effects in the Antardasa of Venus if he be in the 6th, the 8th or the 12th from the lord of the Dasha (the Sun). The effects of the Antardasa would be moderate at its commencement, good during the middle portion and evil effects like disrepute, loss of posit ion, inimical relations with kinsmen and loss of comforts, will be derived at the end. If Venus be the lord of the 7th (and 2nd) there will be pains in the body and possibility of suffering from diseases. There will be premature death if Venus be associated with the lord of the 6th or 8th. The remedial measures for obtaining relief from the evil effects are Mrityunjaya Japa, Rudra Japa, and giving in charity a tawny cow or female buffalo.
+
+Page 503
+<page_number>503</page_number>
+
+
+
+<a id="chapter-053-p0003"></a>
+
+## 3-6. Loss of wealth, loss of position, lethargy, agony, antagonism towards the king and ministers, distress to mother, imprisonment and loss of kinsmen, will be the evil effects in
+
+Source: [chapter-053-p0003](../../passages/chapter-053-p0003.md), brihat.md lines 26700–26711.
+
+पापयुक्तेऽथवा चन्द्रे नीचे वा रिष्फषष्ठगे ॥३॥
+अतकाले धननाशः स्यात्स्थानच्युतिरथापि वा ।
+देहल्स्यं मनस्तपो राजमन्त्रिविरोधकृत् ॥४॥
+मातृक्लेशो मनोदुःखं निगडं बन्धुनाशनम् ।
+द्वितीयद्यूननाथे तु रन्ध्ररिष्फेशसंयुते ॥५॥
+देहजाड्यं महाभङ्गमपमृत्योभयं वदेत् ।
+श्वेतां गां महिषीं दद्यात् स्वदशान्तर्गते विधौ ॥६॥
+
+3-6. Loss of wealth, loss of position, lethargy, agony, antagonism towards the king and ministers, distress to mother, imprisonment and loss of kinsmen, will be the evil effects in her Antardasa, if the Moon be in her sign of debilitation, be associated with malefic or be in the 6th, the 8th or the 12th. If the Moon be the lord of the 2nd or 7th, or he associated with the lord of the 8th or t ne 12th, there will be pains in the body and danger of premature death. The remedial measures are giving in charity of a tawny coloured cow or female buffalo.
+
+**Effects of the Antardasa of Mars**
+
+
+
+<a id="chapter-053-p0009"></a>
+
+## 19-21. Pilgrimage to holy places, visits to sacred shrines, beneficence, inclination towards charitable deeds etc., will be the results, if Rahu be in Kendra, Trikona, 3rd or 11th 
+
+Source: [chapter-053-p0009](../../passages/chapter-053-p0009.md), brihat.md lines 26759–26767.
+
+दायेशात्केन्द्रकोणे व दुश्चिक्ये लाभगेऽपि वा ।
+पुण्यतीर्थफलावाप्तिर्देवतादर्शनं महत् ॥१९॥
+परोपकारकर्मादिपुण्यकर्मादिसंग्रहः ।
+द्वितीयद्यूनराशिअथे देहबाधा भविष्यति ॥२०॥
+तद्दोषपरिहारार्थं रुद्रजाप्यं समाचरेत् ।
+छागदानं प्रकुर्वीत देहारोग्यं प्रजायते ॥२१॥
+
+19-21. Pilgrimage to holy places, visits to sacred shrines, beneficence, inclination towards charitable deeds etc., will be the results, if Rahu be in Kendra, Trikona, 3rd or 11th from the lord of the Dasha (the Moon). There will be body troubles (physical afflictions), if Rahu be in the 2nd or 7th Rahu Japa and giving a goat in charity are the remedial measures for obtaining relief from the evil effects in the Antardasa of Rahu.
+
+
+
+<a id="chapter-053-p0013"></a>
+
+## 29-31. Effects like unpalatable food, journeys to places away from the homeland will be derived, if Jupiter be weak and be in the 6th, the 8th or the 12th from the Moon. There will
+
+Source: [chapter-053-p0013](../../passages/chapter-053-p0013.md), brihat.md lines 26793–26806.
+
+Read with source context: [chapter-053-p0010](../../passages/chapter-053-p0010.md).
+
+दायेशाद्रिपुरन्ध्रस्थे व्यये वा बलवर्जिते ॥२९॥
+करोति कुत्सिनान्नं च विदेशगमनं तथा ।
+भुक्त्यादौ शोभनं प्रोक्तमन्ते क्लेशकरं भवेत् ॥३०॥
+द्वितीयद्यूननाथे च ह्यपमृत्युर्भविष्यति ।
+तद्दोषपरिहारार्थं शिवसहस्रकं जपेत् ।
+स्वर्णदानमिति प्रोक्तं सर्वकष्टनिवारकम् ॥३१॥
+
+29-31. Effects like unpalatable food, journeys to places away from the homeland will be derived, if Jupiter be weak and be in the 6th, the 8th or the 12th from the Moon. There will be good effects at the commencement of the Antardasa and distress at its end. There will be premature death if Jupiter be the lord of 2nd or 7th from the Ascendant.
+
+Remedial measures for obtaining relief from the above evil effects are recitation of Shiva Sahastranaam Japa (शिव सहस्त्र नाम जप) and giving gold in charity.
+
+Page 507
+<page_number>507</page_number>
+
+
+
+<a id="chapter-053-p0017"></a>
+
+## 36-38. Effects like enjoyments, and gains of wealth some times while opposition or quarrels with wife and children at other times, will be realised, if Saturn be in Kendra or Triko
+
+Source: [chapter-053-p0017](../../passages/chapter-053-p0017.md), brihat.md lines 26824–26833.
+
+Read with source context: [chapter-053-p0014](../../passages/chapter-053-p0014.md).
+
+> दायेशात्केन्द्रराशिस्थे त्रिकोणे बलगेऽपि वा ॥३६॥
+> क्वचित्सौख्यं धनाप्तिश्च दारपुत्रविरोधकृत् ।
+> द्वितीयद्यूनरन्ध्रस्थे देहबाधा भविष्यति ॥३७॥
+> तद्दोषपरिहारार्थं मृत्युञ्जयजपं चरेत् ।
+> कृष्णां गां महिषीं दद्याद्दानेमारोग्यमादिशेत् ॥३८॥
+
+36-38. Effects like enjoyments, and gains of wealth some times while opposition or quarrels with wife and children at other times, will be realised, if Saturn be in Kendra or Trikona from the lord of the Dasha (the Moon) or be endowed with strength. If Saturn be in 2nd, the 7th or the 8th, there will be physical distress.
+
+The remedial measures to be adopted for obtaining relief from the evil effects are Mrityunjaya Japa, giving in charity a black cow or female buffalo.
+
+
+
+<a id="chapter-053-p0021"></a>
+
+## 44-46. Pains in the body, loss in agricultural venture, imprisonment, distress to wife and children, will be the inauspicious effects, if Mercury be in the 6th, the 8th or the 12th
+
+Source: [chapter-053-p0021](../../passages/chapter-053-p0021.md), brihat.md lines 26857–26868.
+
+Read with source context: [chapter-053-p0018](../../passages/chapter-053-p0018.md).
+
+दायेशाद्रिपुरन्ध्रस्थे व्यये वा नीचगेऽपि वा ॥४४॥
+तद्भक्तौ देहबाधा च कृषिगोभूमिनार्शनम् ।
+कारागृहप्रवेशाश्च दारपुत्रादिपीडनम् ॥४५॥
+द्वितीयद्यूननाथे तु ज्वरपीडा महद्भयम् ।
+छागदानं प्रकुर्वीत विष्णुसाहस्रकं जपेत् ॥४६॥
+
+44-46. Pains in the body, loss in agricultural venture, imprisonment, distress to wife and children, will be the inauspicious effects, if Mercury be in the 6th, the 8th or the 12th from the lord of the Dasha (the Moon) or be in his sign of debilitation. If Mercury be the lord of the 2nd or 7th, there will be fear of fever.
+
+The remedial measures to be adopted for obtaining relief from the evil effects are recitation of Vishnu Sahastranaam and giving a goat in charity.
+
+*Effects of the Antardasa of Ketu*
+
+
+
+<a id="chapter-053-p0030"></a>
+
+## 63-64. There will be danger of premature death, if Venus be the lord of the 2nd or 7th.
+
+Source: [chapter-053-p0030](../../passages/chapter-053-p0030.md), brihat.md lines 26939–26949.
+
+Read with source context: [chapter-053-p0018](../../passages/chapter-053-p0018.md).
+
+द्वितीयद्यूननाथे तु अपमृत्युभयं भवेत् ।
+तद्दोषविनिवृत्त्यर्थं रुद्रजाप्यं च कारयेत् ॥६३॥
+श्वेतां गां रजतं दद्याच्छान्तिमाप्नोत्यसंशयः ।
+शङ्करस्य प्रसादेन नाऽत्र कार्या विचारणा ॥६४॥
+
+63-64. There will be danger of premature death, if Venus be the lord of the 2nd or 7th.
+
+The remedial measures to be adopted for obtaining relief from the evil effects are Rudra Japa and giving in charity a white cow and silver.
+
+*Effects of the Antardasa of the Sun*
+
+
+
+<a id="chapter-054-p0005"></a>
+
+## 6-8: There will be mental agony and body pains if Mars be the lord of the 2nd or the 7th Lord Shiva will give relief by restoring health and providing gains of wealth and happiness
+
+Source: [chapter-054-p0005](../../passages/chapter-054-p0005.md), brihat.md lines 27004–27016.
+
+द्वितीये द्यूननाथे तु देहजाड्यं मनोव्यथा ॥ ६॥
+तद्दोषपरिहारार्थं रुद्रजाप्यं च कारयेत् ।
+
+Page 514
+
+अनड्वाहं प्रदद्याच्च कुजदोषनिवृत्तये ॥ ७॥
+तेन तुष्टो भवेद् भौमः शङ्करस्य प्रसादतः ।
+आरोग्यं कुरुते तस्य सर्वसम्पत्तिदायकम् ॥ ८॥
+
+6-8: There will be mental agony and body pains if Mars be the lord of the 2nd or the 7th Lord Shiva will give relief by restoring health and providing gains of wealth and happiness. If the person concerned performs Rudra Japa and gives a red coloured bull in charity.
+
+*Effects of the Antardasa of Rahu*
+
+
+
+<a id="chapter-054-p0020"></a>
+
+## 46-47: There will be possibility of critical illness in the Antardasa of Mercury if he be the lord of the 2nd or the 7th.
+
+Source: [chapter-054-p0020](../../passages/chapter-054-p0020.md), brihat.md lines 27162–27173.
+
+Page 519
+
+द्वितीयद्यूननाथे तु महाव्याधिर्भयङ्करः ॥ ४६॥
+अश्वदानं प्रकुर्वीत विष्णोर्नामसहस्रकम् ।
+सर्वसम्पत्प्रदं विप्र सर्वारिष्टप्रशान्तये ॥ ४७॥
+
+46-47: There will be possibility of critical illness in the Antardasa of Mercury if he be the lord of the 2nd or the 7th.
+
+A remedial measure to obtain relief from these evil effects is recitation of Vishnu Sahastranaam and giving a horse in charity.
+
+Effects of the Antardasa of Ketu
+
+
+
+<a id="chapter-054-p0023"></a>
+
+## 52-54. Effects like quarrels, oath trouble, distress from thieves and tigers, fever, dysentery, leprosy and distress to wife and children, etc., will be experienced if Ketu be in t
+
+Source: [chapter-054-p0023](../../passages/chapter-054-p0023.md), brihat.md lines 27193–27207.
+
+दायेशात्षष्ठरिःफस्थे रन्ध्रे वा पापसंयुते ॥ ५२॥
+कलहो दन्तरोगश्च चौरव्याघ्रादिपीडनम् ।
+ज्वरातिसारकुष्ठादिदारपुत्रादिपीडनम् ॥ ५३॥
+द्वितीयसप्तमस्थाने देहे व्याधिर्भविष्यति ।
+
+<page_number>Page 520</page_number>
+
+# अपमानमनस्तापो धनधान्यादिप्रच्युतिम् ॥ ५४॥
+
+52-54. Effects like quarrels, oath trouble, distress from thieves and tigers, fever, dysentery, leprosy and distress to wife and children, etc., will be experienced if Ketu be in the 6th, the 8th or the 12th from the lord of the Dasha (Ma). If Ketu be in the 2nd or the 7th from the Ascendant there will be diseases, disgrace, agony and loss of wealth.
+
+Notes: No remedial measures have been prescribed here. Perhaps recitation of Vishnu Sahastranaam and giving a goat in charity will give relief from the evil effects.
+
+**Effects of the Antardasa of Venus**
+
+
+
+<a id="chapter-054-p0025"></a>
+
+## 57-60. Gain of property, celebrations on the birth of a son, gain of wealth from the employer, acquisition of a house, land, villages etc. by the beneficence of the sovereign, will
+
+Source: [chapter-054-p0025](../../passages/chapter-054-p0025.md), brihat.md lines 27216–27225.
+
+दायेशात्केन्द्रकोणस्थे लाभे वा धनगेऽपि वा ॥ ५७॥
+तत्काले श्रियमाप्नोति पुत्रलाभं महत्सुखम् ।
+स्वप्रभोश्च महत्सौख्यं धनवस्त्रादिलाभकृत् ॥ ५८॥
+महाराजप्रसादेन ग्रामभूम्यादिलाभदम् ।
+भुक्त्यन्ते फलमाप्नोति गीतनृत्यादिलाभकृत् ॥ ५९॥
+पुण्यतीर्थस्नानलाभं कर्माधिपसमन्विते ।
+पुण्यधर्मदयाकूपतडागं कारयिष्यति ॥ ६०॥
+
+57-60. Gain of property, celebrations on the birth of a son, gain of wealth from the employer, acquisition of a house, land, villages etc. by the beneficence of the sovereign, will be the results if Venus be in the 5th, the 9th, the 11th or the 2nd from the lord of the Dasha (Mars). In the last part of the Dasha there will be functions of songs and dances and bathing in holy waters. If Venus be connected with or related to the lord of the 10th, there will be construction of wells, reservoirs etc., and performance of religious, charitable and pious deeds.
+
+
+
+<a id="chapter-054-p0027"></a>
+
+## 63. If Venus be the lord of the 2nd or the 7th, there will he pains in the body in his Antardasa.
+
+Source: [chapter-054-p0027](../../passages/chapter-054-p0027.md), brihat.md lines 27235–27243.
+
+द्वितीयद्यूननाथे तु देहबाधा भविष्यति ।
+श्वेतां गां महिषीं दद्यादायुरायोग्यवृद्धये ॥ ६३॥
+
+63. If Venus be the lord of the 2nd or the 7th, there will he pains in the body in his Antardasa.
+
+For regaining good health, the remedial measure to be adopted is giving a cow or female buffalo in charity.
+
+**Effects of the Antardasa of the Sun**
+
+
+
+<a id="chapter-055-p0004"></a>
+
+## 7. If Rahu be the lord of the 2nd or the 7th or be in any of those houses, there will be distress and diseases.
+
+Source: [chapter-055-p0004](../../passages/chapter-055-p0004.md), brihat.md lines 27325–27334.
+
+द्वितीयद्यूननाथे वा सप्तमस्थानमाश्रिते ।
+सदा रोगो महाकष्टं शान्तिं कुर्याद्यथाविधि ।
+आरोग्यं सम्पदश्चैव भविष्यन्ति तदा द्विज ॥ ७॥
+
+Page 525
+
+7. If Rahu be the lord of the 2nd or the 7th or be in any of those houses, there will be distress and diseases.
+
+To obtain relief from the above evil effects Rahu should be worshipped (by recitation of his mantras) and by giving in charity things connected with or ruled by Rahu.
+
+
+
+<a id="chapter-055-p0006"></a>
+
+## 15-17: There will be gains of land, good food, gains of cattle etc., inclination towards charitable and religious work, etc. if Jupiter be in Kendra, Trikona, the 11th, the 2nd or 
+
+Source: [chapter-055-p0006](../../passages/chapter-055-p0006.md), brihat.md lines 27362–27369.
+
+Read with source context: [chapter-055-p0005](../../passages/chapter-055-p0005.md).
+
+दायेशात्केन्द्रकोणे वा लाभे वा धनगेऽपि वा ॥ १५॥
+दुश्चिक्ये बलसम्पूर्णे गृहक्षेत्रादिवृद्धिकृत् ।
+भोजनाम्बरपश्वाद्विदानधर्मजपादिकम् ॥ १६॥
+भुक्त्यन्ते राजकोपाच्च द्विमासं देहपीडनम् ।
+ज्येष्ठभ्रातृविनाशश्च मातृपित्रादिपीडनम् ॥ १७॥
+
+15-17: There will be gains of land, good food, gains of cattle etc., inclination towards charitable and religious work, etc. if Jupiter be in Kendra, Trikona, the 11th, the 2nd or the 3rd from the lord of the Dasha (Rahu) and be endowed with strength.
+
+
+
+<a id="chapter-055-p0011"></a>
+
+## 27-29: There will be heart disease, defamation, quarrels, danger from enemies, foreign journeys, affliction with Gulma (enlargement of skin), unpalatable food and sorrows etc., if 
+
+Source: [chapter-055-p0011](../../passages/chapter-055-p0011.md), brihat.md lines 27405–27415.
+
+Read with source context: [chapter-055-p0008](../../passages/chapter-055-p0008.md).
+
+दायेशात्षष्ठरिष्फे वा रन्ध्रे वा पापसंयुते ।
+हृद्रोगो मानहानिश्च विवादः शत्रुपीडनम् ॥ २७॥
+अन्यदेशादिसञ्चारो गुल्मवृद्ध्याधिभाग्भवेत् ।
+कुभोजनं कोद्रवादि जातिदुःखाद्भयं भवेत् ॥ २८॥
+द्वितीयद्यूननाथे तु ह्यपमृत्युर्भविष्यति ।
+कृष्णां गां महिषीं दद्याद्दानेमारोग्यमादिशेत् ॥ २९॥
+
+27-29: There will be heart disease, defamation, quarrels, danger from enemies, foreign journeys, affliction with Gulma (enlargement of skin), unpalatable food and sorrows etc., if Saturn be in the 6<sup>th</sup>, the 8<sup>th</sup> or the 12<sup>th</sup> from the lord of the Dasha (Rahu). Premature death is likely if Saturn be lord of the 2<sup>nd</sup> or the 7<sup>th</sup>.
+
+Remedial measure to obtain relief from the above evil effects and to regain good health, is giving a black cow or she- buffalo in charity.
+
+
+
+<a id="chapter-055-p0020"></a>
+
+## 43-45, Effects like danger from thieves, and snakes, distress from wounds, separation from parents, antagonistic relations with kinsmen, mental agony etc., will, be derived if Ketu
+
+Source: [chapter-055-p0020](../../passages/chapter-055-p0020.md), brihat.md lines 27474–27483.
+
+Read with source context: [chapter-055-p0017](../../passages/chapter-055-p0017.md).
+
+रन्ध्रस्थानगते केतौ व्यये वा बलवर्जिते ॥ ४३॥
+तद्भुक्तौ बहुरोगः स्याच्चोराहित्वणपीडनम् ।
+पितृमातृवियोगश्च भ्रातृद्वेषो मनोरुजा ॥ ४४॥
+द्वितीयद्यूननाथे तु देहबाधा भविष्यति ।
+तद्दोषपरिहारार्थं छागदानं च कारयेत् ॥ ४५॥
+
+43-45, Effects like danger from thieves, and snakes, distress from wounds, separation from parents, antagonistic relations with kinsmen, mental agony etc., will, be derived if Ketu be without strength in the 8th or the 12th from the Ascendant. If Ketu be lord of the 2nd or the 7th, there will be distress to the body.
+
+The remedial measure to obtain relief from the above evil effects is giving a goat in charity.
+
+
+
+<a id="chapter-055-p0023"></a>
+
+## 48-50½: Construction of a new house, availability of sweet preparations, happiness from wife and children, association with friend s, giving of grains etc., in charity, beneficence
+
+Source: [chapter-055-p0023](../../passages/chapter-055-p0023.md), brihat.md lines 27498–27510.
+
+Read with source context: [chapter-055-p0021](../../passages/chapter-055-p0021.md).
+
+स्वोच्चे वा स्वर्क्षगे वापि तुङ्गांशे स्वांशगेऽपि वा ॥ ४८॥
+
+नूतनं गृहनिर्माणं नित्यं मिष्टान्नभोजनं ।
+
+कलत्रपुत्रविभवं मित्रसङ्गः सुभोजनम् ॥ ४९॥
+
+अन्नदानं प्रियं नित्यं दानधर्मादिसङ्ग्रहः ।
+
+महाराजप्रसादेन वाहनाम्बरभूषणं ॥ ५०॥
+व्यवसायात्फलाधिक्यं विवाहो मौञ्जिबन्धनम् ।
+
+48-50½: Construction of a new house, availability of sweet preparations, happiness from wife and children, association with friend s, giving of grains etc., in charity, beneficence of the king (government), gain of conveyances and clothes extraordinary profits in business, celebration of upanayana (उपनयन) ceremony of wearing the sacred thread (जनेऊ), etc., will be the auspicious results, if Venus be in his sign of exaltation, in his own sign, in his exalted Navamsha, or in his own Navamsha.
+
+
+
+<a id="chapter-055-p0034"></a>
+
+## 73-75: There will be creation of disturbances at home and in the agricultural activities by evil spirits, leopards and other wild animals, danger from thieves during journeys and s
+
+Source: [chapter-055-p0034](../../passages/chapter-055-p0034.md), brihat.md lines 27602–27612.
+
+Read with source context: [chapter-055-p0021](../../passages/chapter-055-p0021.md).
+
+दायेशादृषष्ठरन्ध्रस्थे व्यये वा बलवर्जिते ।
+पिशाचक्षुद्रव्याघ्राद्यैर्गृहक्षेत्रार्थनाशनम् ॥ ७३॥
+मार्गे चोरभयं चैव व्रणाधिक्य महोदयम् ।
+द्वितीयद्यूननाथे तु अपमृत्युस्तदा भवेत् ॥ ७४॥
+श्वेतां गां महिषीं दद्याद् विप्रायारोग्यसिद्धये ।
+ततः सौख्यमवाप्नोति चन्द्रग्रहप्रसादतः ॥ ७५॥
+
+73-75: There will be creation of disturbances at home and in the agricultural activities by evil spirits, leopards and other wild animals, danger from thieves during journeys and stomach disorders, if the Moon be bereft of strength in the 6th, the 8th or the 12th from the lord of the Dasha (Rahu). There will be possibility of premature death if the Moon be the lord of the 2nd or the 12th.
+
+The remedial measure to obtain relief from the above evil effects is to give in charity a white cow or female buffalo.
+
+
+
+<a id="chapter-055-p0039"></a>
+
+## 83. There will be lethargy and danger of death, if Mars be the lord of the 2nd or the 7th.
+
+Source: [chapter-055-p0039](../../passages/chapter-055-p0039.md), brihat.md lines 27649–27658.
+
+Read with source context: [chapter-055-p0035](../../passages/chapter-055-p0035.md).
+
+द्वितीयद्यूननाथे तु देहालस्यं महद्भयम् ।
+
+अनड्वाहं च गां दद्यादारोग्यसुखलब्धये ॥ ८३॥
+
+83. There will be lethargy and danger of death, if Mars be the lord of the 2nd or the 7th.
+
+Remedial measure to obtain relief from the above effects is giving a cow or a bull in charity.
+
+Page 535
+
+
+
+<a id="chapter-056-p0009"></a>
+
+## 18-19: There will be fear of premature death, if Saturn be lord of the 2nd or the 7th.
+
+Source: [chapter-056-p0009](../../passages/chapter-056-p0009.md), brihat.md lines 27728–27738.
+
+द्विसप्तमाधिपे मन्दे ह्यपमृत्युर्भविष्यति ।
+तद्दोषपरिहारार्थं विष्णुसहस्रकं जपेत् ॥ १८॥
+कृष्णां गां महिषीं दद्यादनेनारोग्यमादिशेत् ।
+मन्दग्रहप्रसादेन सत्यं सत्यं द्विजोत्तम ॥ १९॥
+
+18-19: There will be fear of premature death, if Saturn be lord of the 2nd or the 7th.
+
+The remedial measures to obtain relief from these evil effects and to enjoy sound health are recitation of Vishnu Sahastranaam and giving in charity a black cow or female buffalo.
+
+**Effects of the Antardasa of Mercury**
+
+
+
+<a id="chapter-056-p0026"></a>
+
+## 48-50. Loss of wealth, fear of premature death, antagonism with wife etc., will be experienced if Venus be the lord of the, 2nd or the 7th.
+
+Source: [chapter-056-p0026](../../passages/chapter-056-p0026.md), brihat.md lines 27859–27870.
+
+Read with source context: [chapter-056-p0022](../../passages/chapter-056-p0022.md).
+
+द्विसप्तमाधिपे शुक्रे तद्दशानां धनक्षतिः ॥ ४८॥
+अपमृत्युभयं तस्य स्त्रीमूलादौषधादितः ।
+तस्य रोगस्य शान्त्यर्थं शान्तिकर्म समाचरेत् ॥ ४९॥
+श्वेतां गां महिषीं दद्यादायुरायोग्यवृद्धये ।
+शुक्रग्रहप्रसादेन ततः सुखमवाप्नुयात् ॥ ५०॥
+
+48-50. Loss of wealth, fear of premature death, antagonism with wife etc., will be experienced if Venus be the lord of the, 2nd or the 7th.
+
+The remedial measure to obtain relief from the evil effects is giving a tawny coloured cow or female buffalo in charity.
+
+*Effects of the Antardasa of the Sun*
+
+
+
+<a id="chapter-056-p0030"></a>
+
+## 58-60½: Effects like reverence from the king (government), opulence and glory, happiness from wife and children, availability of good food, gain of reputation by performance or goo
+
+Source: [chapter-056-p0030](../../passages/chapter-056-p0030.md), brihat.md lines 27900–27908.
+
+Read with source context: [chapter-056-p0022](../../passages/chapter-056-p0022.md).
+
+जीवस्यान्तर्गते चन्द्रे केन्द्रे लाभत्रिकोणगे ।
+स्वोच्चे वा स्वक्षराशिस्थे पूर्णे चैव बलैर्युते ॥ ५८॥
+दायेशाच्छुभराशिस्थे राजसम्मानवैभवम् ।
+दारपुत्रादिसौख्यं च क्षीराणं भोजनं तथा ॥ ५९॥
+सत्कर्म च तथा कीर्तिः पुत्रपौत्रादिवृद्धिदा ।
+महाराजप्रसादेन सर्वसौख्यं धनागमः ॥ ६०॥
+
+58-60½: Effects like reverence from the king (government), opulence and glory, happiness from wife and children, availability of good food, gain of reputation by performance or good of deeds; increase in the number of children and grandchildren, an comforts by the beneficence the king (government), religious and charitable inclinations, etc., will be derived in the Antardasa of the Moon in the Dasha of Jupiter, if the Moon be in Kendra, Trikona or the 11th from the Ascendant, be in her sign of exaltation or in her own sign and be full and strong and in an auspicious house from the lord of the Dasha (Jupiter).
+
+
+
+<a id="chapter-056-p0036"></a>
+
+## 69-71. Loss of wealth and house, eye trouble and other inauspicious effects will be the results, if Mars be in the 8th or the 12th from the lord of the Dasha (Jupiter) or be in his
+
+Source: [chapter-056-p0036](../../passages/chapter-056-p0036.md), brihat.md lines 27944–27960.
+
+Read with source context: [chapter-056-p0033](../../passages/chapter-056-p0033.md).
+
+दायेशाद्रन्ध्रभावे वा व्यये वा नीचगेऽपि वा ।
+पापयुतेक्षिते वापि धान्यार्थगृहनाशनम् ॥ ६९॥
+नानारोगभयं दुःखं नेत्ररोगादिसम्भवः ।
+पूर्वाद्धे कष्टमधिकमपरार्द्धे महत्सुखम् ॥ ७०॥
+द्वितीयद्यूननाथे तु देहजाड्यं मनोरुजः ।
+वृषभस्य प्रदानं तु सर्वसम्पत्प्रदायकम् ॥ ७१॥
+
+69-71. Loss of wealth and house, eye trouble and other inauspicious effects will be the results, if Mars be in the 8th or the 12th from the lord of the Dasha (Jupiter) or be in his sign of debilitation associated with or aspected by malefic. The effects will be particularly adverse at the commencement of the Antardasa. There will be some mitigation of evil effects later.
+
+<page_number>Page 544</page_number>
+
+There will be physical distress and mental agony if Mars be the lord of the 2nd or the 7th.
+
+Remedial measure to obtain relief from the above evil effects and get gains of wealth and property is to give a bull in charity.
+
+*Effects of the Antardasa of Rahu*
+
+
+
+<a id="chapter-056-p0039"></a>
+
+## 79-80: There will be physical distress if Rahu be in the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-056-p0039](../../passages/chapter-056-p0039.md), brihat.md lines 27981–27993.
+
+Read with source context: [chapter-056-p0033](../../passages/chapter-056-p0033.md).
+
+द्विसप्तमस्थिते राहौ देहबाधां विनिर्दिशेत् ।
+तद्दोषपरिहारार्थं मृत्युञ्जयजपं चरेत् ॥ ७९॥
+छागदानं प्रकुर्वीत सर्वसौख्यमवाप्नुयात् ।
+देवपूयप्रसादेन राहुतुष्ट्या द्विजोत्तम ॥ ८०॥
+
+<page_number>Page 545</page_number>
+
+79-80: There will be physical distress if Rahu be in the 2nd or the 7th from the Ascendant.
+The remedial measures to obtain relief from the above evil effects are Mrityunjaya Japa and giving goat in charity.
+
+Page 546
+<page_number>546</page_number>
+
+
+
+<a id="chapter-057-p0007"></a>
+
+## 14-15: There will be physical distress if Mercury be the lord of the 2nd or the 7th.
+
+Source: [chapter-057-p0007](../../passages/chapter-057-p0007.md), brihat.md lines 28050–28060.
+
+द्वितीयसप्तमाधिशे देहबाधा भविष्यति ॥ १४॥
+
+<page_number>Page 548</page_number>
+
+तद्दोषपरिहारार्थं विष्णुसहस्रकं जपेत् ।
+अन्नदानं प्रकुर्वीत सर्वसम्पत्प्रदायकम् ॥ १५॥
+
+14-15: There will be physical distress if Mercury be the lord of the 2nd or the 7th.
+
+The remedial measures to obtain relief from the above evil effects and to regain enjoyment in life are recitation of Vishnu Sahastranaam and giving grams in charity.
+
+
+
+<a id="chapter-057-p0012"></a>
+
+## 22-23: There will be physical distress, if Ketu be in the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-057-p0012](../../passages/chapter-057-p0012.md), brihat.md lines 28085–28096.
+
+Read with source context: [chapter-057-p0008](../../passages/chapter-057-p0008.md).
+
+<page_number>Page 549</page_number>
+
+द्वितियद्यूनराशिस्थे देह पीडा भविष्यति ॥ २२॥
+छागदानं प्रकुर्वीत ह्यपमृत्युनिवारणम् ।
+केतुग्रहप्रसादेन सुखशान्तिमवाप्नुयात् ॥ २३॥
+
+22-23: There will be physical distress, if Ketu be in the 2nd or the 7th from the Ascendant.
+
+Remedial measure to obtain; relief from the above evil effects and to regain enjoyments of life by the, beneficence of Ketu is giving a goat in charity.
+
+**Effects of the Antardasa of Venus**
+
+
+
+<a id="chapter-057-p0017"></a>
+
+## 35-36: There will be physical distress if Venus be the lord of the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-057-p0017](../../passages/chapter-057-p0017.md), brihat.md lines 28135–28143.
+
+Read with source context: [chapter-057-p0008](../../passages/chapter-057-p0008.md).
+
+द्वितीयसप्तमाधीशे आत्मक्लेशो भविष्यति ।
+तद्दोषपरिहारार्थं दुर्गादेवीजपं चरेत् ॥ ३५॥
+श्वेतां गां महिषीं दद्यादायुरायोग्यवृद्धिदाम् ।
+जगदम्बाप्रसादेन ततः सुखमवाप्नुयात् ॥ ३६॥
+
+35-36: There will be physical distress if Venus be the lord of the 2nd or the 7th from the Ascendant.
+
+The remedial measures to obtain relief from the above evil effects and to regain enjoyment and good health by the beneficence of Goddess Durga and performance of Durga, Saptashati Patha and giving a cow or a female buffalo in charity.
+
+
+
+<a id="chapter-057-p0026"></a>
+
+## 53-54: There will be lethargy and physical distress if the Moon be the lord of the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-057-p0026](../../passages/chapter-057-p0026.md), brihat.md lines 28211–28224.
+
+Read with source context: [chapter-057-p0018](../../passages/chapter-057-p0018.md).
+
+द्वितीयद्यूननाथे तु देहालस्य भविष्यति ।
+तद्दोषशमनार्थं च तिलहोमादिकं चरेत् ॥ ५३॥
+गुडं घृतं च दध्नाक्तं तण्डुलं च यथाविधि ।
+श्वेतां गां महिषीं दद्यादायुरायोग्यवृद्धये ॥ ५४॥
+
+53-54: There will be lethargy and physical distress if the Moon be the lord of the 2nd or the 7th from the Ascendant.
+
+Page 553
+<page_number>553</page_number>
+
+The remedial measures to obtain relief from the above evil effects and prolongation of longevity are Havana (हवन) and giving jiggery, ghee, rice mixed, with curd, a cow or a female buffalo in charity.
+
+*Effects of the Antardasa of Mars*
+
+
+
+<a id="chapter-057-p0028"></a>
+
+## 58-60: There will be loss. of wealth, danger of wounds, danger from thieves, snakes, weapons, gout and other similar diseases, distress to father and brothers, quarrels with co-par
+
+Source: [chapter-057-p0028](../../passages/chapter-057-p0028.md), brihat.md lines 28234–28242.
+
+Read with source context: [chapter-057-p0018](../../passages/chapter-057-p0018.md).
+
+नीचे चास्तङ्गते भौमे लग्नादष्टव्ययस्थिते ।
+पापदृष्टियुते वापि धनहानिर्भविष्यति ॥ ५८॥
+चौराहिव्रणशस्त्रादिग्रन्थिरोगादिपीडनम् ।
+भ्रातृपित्रादिपीडा च दायादजनविग्रहः ॥ ५९॥
+चतुष्पाज्जीवहानिश्च कुत्सितान्नस्य भोजनम् ।
+विदेशगमनं चैव नानमार्गे धनव्ययः ॥ ६०॥
+
+58-60: There will be loss. of wealth, danger of wounds, danger from thieves, snakes, weapons, gout and other similar diseases, distress to father and brothers, quarrels with co-partners, loss of kinsmen, coarse food, going away to foreign lands, unnecessary expenditure, etc., if Mars be in his sign of debilitation or combust, or be in the 8th or the 12th from the Ascendant and be associated with or aspected by malefic.
+
+
+
+<a id="chapter-057-p0029"></a>
+
+## 61-62. Great distress, dependence, mothers and fear of premature death, may be expected if Mars be in the 2nd or be the lord of the 7th or the 8th from the Ascendant.
+
+Source: [chapter-057-p0029](../../passages/chapter-057-p0029.md), brihat.md lines 28243–28253.
+
+Read with source context: [chapter-057-p0018](../../passages/chapter-057-p0018.md).
+
+अष्टमद्यूननाथे तु द्वितीयस्थेऽथ वा यदि ।
+अपमृत्युभयं चैव नानाकष्टं पराभवः ॥ ६१॥
+तद्दोषपरिहारार्थं शान्तिहोमं च कारयेत् ।
+वृषदानं प्रकुर्वीत सर्वारिष्टनिवारणम् ॥ ६२॥
+
+<page_number>Page 554</page_number>
+
+61-62. Great distress, dependence, mothers and fear of premature death, may be expected if Mars be in the 2nd or be the lord of the 7th or the 8th from the Ascendant.
+
+The remedial measures to obtain relief from the above evil effects are performance of Havana (हवन) and giving a bull in charity.
+
+
+
+<a id="chapter-057-p0031"></a>
+
+## 63-64. Effects like quarrels, mental agony, physical distress, agony, antagonism with the sons, danger from diseases, unnecessary expenditure, discord with close relations, danger 
+
+Source: [chapter-057-p0031](../../passages/chapter-057-p0031.md), brihat.md lines 28256–28262.
+
+Read with source context: [chapter-057-p0030](../../passages/chapter-057-p0030.md).
+
+मन्दस्यान्तर्गते राहौ कलहश्च मनोव्यथा ।
+देहपीडा मनस्तापः पुत्रद्वेषो रुजोभयम् ॥ ६३॥
+अर्थव्ययो राजभयं स्वजनादिविरोधिता ।
+विदेशगमनं चैव गृहक्षेत्रादिनाशनम् ॥ ६४॥
+
+63-64. Effects like quarrels, mental agony, physical distress, agony, antagonism with the sons, danger from diseases, unnecessary expenditure, discord with close relations, danger from the government, foreign journeys, loss of house and agricultural lands, will be derived in the Antardasa of Rahu in the Dasha of Saturn, if Rahu not be in his house of exaltation or any other auspicious position.
+
+
+
+<a id="chapter-057-p0034"></a>
+
+## 69-70: There will be physical distress, if Rahu be associated with the lord of the 2nd or the 7th.
+
+Source: [chapter-057-p0034](../../passages/chapter-057-p0034.md), brihat.md lines 28283–28292.
+
+Read with source context: [chapter-057-p0030](../../passages/chapter-057-p0030.md).
+
+द्विसप्तमाधिपैर्युक्ते देहबाधा भविष्यति ॥ ६९॥
+मृत्युञ्जयं प्रकुर्वीत छागदानं च कारयेत् ।
+वृषदानं प्रकुर्वीत सर्वसम्पत्सुखावहम् ॥ ७०॥
+
+69-70: There will be physical distress, if Rahu be associated with the lord of the 2nd or the 7th.
+
+The remedial measures to obtain relief from the above evil effects are Mrityunjaya Japa and giving a goat in charity.
+
+**Effects of the Antardasa of Jupiter**
+
+
+
+<a id="chapter-057-p0037"></a>
+
+## 76-78. There will be opulence and glory, happiness to wife, gains through the king (government), comforts of good food and clothes, religious mindedness, name and fame in the count
+
+Source: [chapter-057-p0037](../../passages/chapter-057-p0037.md), brihat.md lines 28310–28321.
+
+Read with source context: [chapter-057-p0030](../../passages/chapter-057-p0030.md).
+
+दायेशात्केन्द्रकोणे वा धने वा लाभगेऽपि वा ॥ ७६॥
+
+Page 556
+<page_number>556</page_number>
+
+विभवं दारसौभाग्यं राजश्रीधनसम्पदः ।
+भोजनाम्बरसौख्यं च दानधर्मादिकं भवेत् ॥ ७७॥
+ब्रह्मप्रतिष्ठासिद्धिञ्च क्रतुकर्मफलं तथा ।
+अन्नदानं महाकीर्तिर्वेदान्तश्रवणादिकम् ॥ ७८॥
+
+76-78. There will be opulence and glory, happiness to wife, gains through the king (government), comforts of good food and clothes, religious mindedness, name and fame in the country, interest in Vedas and Vedanta, performance of religious sacrifices, giving grains etc. in charity, if Jupiter be in the 5th, the 9th, the 11th, the 2nd or Kendra from the lord of the Dasha (Saturn).
+
+
+
+<a id="chapter-057-p0039"></a>
+
+## 81-82: There will be physical distress, agony, death of the native or any member of family, if Jupiter be the lord of the 2nd or the 7th (from the Ascendant).
+
+Source: [chapter-057-p0039](../../passages/chapter-057-p0039.md), brihat.md lines 28329–28340.
+
+Read with source context: [chapter-057-p0030](../../passages/chapter-057-p0030.md).
+
+द्वितीयद्यूननाथे तु देहवाधा मनोरुजः ।
+आत्मसम्बन्धमरणं भविष्यति न संशयः ॥ ८१॥
+तद्दोषपरिहारार्थं शिवसहस्रकं जपेत् ।
+स्वर्णदानं प्रकुर्वीत ह्यारोग्यं भवति ध्रुवम् ॥ ८२॥
+
+81-82: There will be physical distress, agony, death of the native or any member of family, if Jupiter be the lord of the 2nd or the 7th (from the Ascendant).
+
+Remedial measures to obtain relief from the above evil effects are recitation of Shiva Sahastranaam and giving gold in charity.
+
+Page 557
+<page_number>557</page_number>
+
+
+
+<a id="chapter-058-p0006"></a>
+
+## 12. There will be physical distress if Ketu be the lord of the 2nd or the 7th (from the Ascendant).
+
+Source: [chapter-058-p0006](../../passages/chapter-058-p0006.md), brihat.md lines 28388–28416.
+
+द्वितीयद्यूननाथे तु देहजाड्यं भविष्यति ।
+तद्दोषपरिहाराय छागदानं तु कारयेत् ॥१२॥
+
+12. There will be physical distress if Ketu be the lord of the 2nd or the 7th (from the Ascendant).
+
+The remedial measure to obtain relief from the above evil effects, is giving a goat in charity.
+
+**Effects of the Antardasa of Venus**
+
+सौम्यस्यान्तर्गते शुक्रे केन्द्रे लाभे त्रिकोणगे ।
+सत्कथापुण्यधर्मादिसंग्रहः पुण्यकर्मकृत् ॥१३॥
+मित्रप्रभुवशादिष्टं क्षेत्रलाभः सुखं भवेत् ।
+दशाधिपात्केन्द्रगते त्रिकोणे लाभगेऽपि वा ॥१४॥
+तत्काले श्रियमाप्नोति राजश्रीधनसम्पदः ।
+वापीकूपतडागदिदानधर्मादिसंग्रहः ॥१५॥
+
+<page_number>Page 559</page_number>
+
+व्यवसायात्फलाधिक्यं धनधान्यसमृद्धिकृत् ।
+
+13-15<sup>1</sup>/<sub>2</sub>: Effects like inclination to perform religious rites, fulfilment of all ambitions through the help of the king (government) and friends, gains of agricultural lands and happiness etc., will be derived in the Antardasa of Venus in the Dasha of Mercury, if Venus be in Kendra, the 11th, the 5th or the 9th from the Ascendant. There will be acquisition of a kingdom (attainment of a high position in government), gain of wealth and property, construction of a reservoir, readiness to give charities and performance of religious rites, extraordinary gains of wealth and gains in business, if Venus be in Kendra, the 5th, the 9th or the 11th from the lord of the Dasha (Mercury).
+
+दायेशात्षष्ठरन्ध्रस्थे व्यये वा बलवर्जिते ॥१६॥
+हृद्रोगो मानहानिश्च ज्वरातीसारपीडनम् ।
+आत्मबन्धुवियोगश्च संसारे भवति ध्रुवम् ॥१७॥
+आत्मकष्टं मनस्तापदायकं द्विजसत्तम ।
+
+16-17<sup>1</sup>/<sub>2</sub>: Heart disease, defamation, fevers, dysentery, separation from kinsmen, physical distress and agony will result if Venus be weak, in the 6th, the 8th or the 12th from the lord
+
+
+
+<a id="chapter-058-p0015"></a>
+
+## 34-35: There will be physical distress if the Moon be the lord of the 2nd or the 7th (from the Ascendant).
+
+Source: [chapter-058-p0015](../../passages/chapter-058-p0015.md), brihat.md lines 28485–28495.
+
+द्वितीयद्यूननाथे तु देहबाधा भविष्यति ।
+तद्दोषपरिहारार्थं दुर्गादेवीजपं चरेत् ॥३४॥
+वस्त्रदानं प्रकुर्वीत आयुर्वृद्धिसुखावहम् ।
+जगदम्बाप्रसादेन ततः सुखमवाप्नुयात् ॥३५॥
+
+34-35: There will be physical distress if the Moon be the lord of the 2nd or the 7th (from the Ascendant).
+
+There will be relief prolongation of longevity and restoration of comforts by the beneficence of Goddess Durga if the mantras of the Goddess are recited in the prescribed manner and clothes are given in charity.
+
+**Effects of the Antardasa of Mars**
+
+
+
+<a id="chapter-058-p0020"></a>
+
+## 45-46: There will be fear of premature death if Mars be the lord of the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-058-p0020](../../passages/chapter-058-p0020.md), brihat.md lines 28535–28547.
+
+द्वितीयद्यूननाथे तु ह्यपमृत्युभयं भवेत् ॥४५॥
+गोदानं च प्रकुर्वीत मृत्युञ्जयजपं चरेत् ।
+
+Page 563
+
+शङ्करस्य प्रसादेन ततः सुकह्मवाप्नुयात् ॥४६॥
+
+45-46: There will be fear of premature death if Mars be the lord of the 2nd or the 7th from the Ascendant.
+
+The remedial measures to be adopted to obtain relief from the above evil effects are Mrityunjaya Japa and giving a cow in charity.
+
+**Effects of the Antardasa of Rahu**
+
+
+
+<a id="chapter-058-p0025"></a>
+
+## 54-55: There will be fear of premature death if Rahu be in the 2 nd or the 6 th from the Ascendant.
+
+Source: [chapter-058-p0025](../../passages/chapter-058-p0025.md), brihat.md lines 28577–28587.
+
+द्वितीयसप्तमस्थे वा ह्यपमृत्युर्भविष्यति ।
+तद्दोषपरिहारार्थं दुर्गालक्ष्मीजपं चरेत् ॥५४॥
+श्वेतां गां महिषीं दद्यादायुआरोग्यदायिनीम् ।
+जगदम्बाप्रसादेन ततः सुखमवाप्नुयात् ॥५५॥
+
+54-55: There will be fear of premature death if Rahu be in the 2<sup>nd</sup> or the 6<sup>th</sup> from the Ascendant.
+
+The remedial measures to obtain relief from the above evil effects are recitation of mantras of Goddess Durga and Goddess Lakshmi in the prescribed manner and giving a tawny coloured cow or female buffalo in charity.
+
+**Effects of the Antardasa of Jupiter**
+
+
+
+<a id="chapter-058-p0028"></a>
+
+## 62-63½: There will be happiness from kinsmen and son, enthusiasm, increase in wealth and name and fame, giving grains etc., in charity, if Jupiter be in Kendra, Trikona or the 11th
+
+Source: [chapter-058-p0028](../../passages/chapter-058-p0028.md), brihat.md lines 28611–28618.
+
+दयेशात्केन्द्रकोणे वा लाभे वा बलसंयुते ।
+बन्धुपुत्रहृदुत्साहो शुभं च धनसंयुतम् ॥६२॥
+पशुवृद्धिर्यशोवृद्धिरन्नदानादिकं फलम् ।
+दायेशात्षष्ठरन्ध्रे वा व्यये वा बलवर्जिते ॥६३॥
+अङ्गतापश्च वैकल्यं देहबाधा भविष्यति ।
+
+62-63½: There will be happiness from kinsmen and son, enthusiasm, increase in wealth and name and fame, giving grains etc., in charity, if Jupiter be in Kendra, Trikona or the 11th from the lord of the Dasha (Mercury) and be endowed with strength.
+
+
+
+<a id="chapter-058-p0030"></a>
+
+## 65-66: There will be physical distress if Jupiter be the lord of the 2nd or the 7th or be in the 2nd or the 7th.
+
+Source: [chapter-058-p0030](../../passages/chapter-058-p0030.md), brihat.md lines 28624–28633.
+
+द्वितीयसप्तमस्थे वा देहबाधा भविष्यति ॥६५॥
+तद्दोषपरिहारार्थं शिवसहस्रकं जपेत् ।
+गोभूरिण्यदानेन सर्वारिष्टं व्यपोहति ॥६६॥
+
+65-66: There will be physical distress if Jupiter be the lord of the 2nd or the 7th or be in the 2nd or the 7th.
+
+The remedial measures to obtain relief from the above evil effects are recitation of Shiva Sahastranaam and giving a cow and gold in charity.
+
+*Effects of the Antardasa of Saturn*
+
+
+
+<a id="chapter-058-p0033"></a>
+
+## 71.72. There will be fear of premature death if Saturn be the lord of the 2 nd or the 7 th from the Ascendant.
+
+Source: [chapter-058-p0033](../../passages/chapter-058-p0033.md), brihat.md lines 28652–28661.
+
+द्वितीयद्यूननाथे तु ह्यपमृत्युर्भविष्यति ॥७१॥
+तद्दोषपरिहारार्थं मृत्युञ्जयजपं चरेत् ।
+कृष्णां गां महिषीं दद्यादायुरायोग्यवृद्धये ॥७२॥
+
+71.72. There will be fear of premature death if Saturn be the lord of the 2<sup>nd</sup> or the 7<sup>th</sup> from the Ascendant.
+
+The remedial measures to obtain relief from the above evil effects and to regain sound health are performance of Mrityunjaya Japa and giving a black cow and female buffalo in charity.
+
+Page 567
+
+
+
+<a id="chapter-059-p0007"></a>
+
+## 15. Physical distress and mental agony will be caused if Venus be the lord of the 2nd or the 7th.
+
+Source: [chapter-059-p0007](../../passages/chapter-059-p0007.md), brihat.md lines 28721–28733.
+
+द्वितीयद्यूननाथे तु देहजाड्यं मनोरुजम् ।
+तद्दोषपरिहारार्थं दुर्गादेवीजपं चरेत् ।
+
+Page <page_number>569</page_number>
+
+श्वेतां गां महिषीं दद्यादायुआरोग्यवृद्धये ॥ १५ ॥
+
+15. Physical distress and mental agony will be caused if Venus be the lord of the 2nd or the 7th.
+
+The remedial measures to obtain relief from the above evil effects are performance of Durga Patha and giving a law coloured cow or female buffalo in charity.
+
+*Effects of the Antardasa of the Sun*
+
+
+
+<a id="chapter-059-p0011"></a>
+
+## 22-24. Obstacles in availability of food, fears, loss of wealth and cattle, will be the results if the Sun be associated with evil planets in the 8th or the 12th from the lord of t
+
+Source: [chapter-059-p0011](../../passages/chapter-059-p0011.md), brihat.md lines 28755–28769.
+
+दायेशाद्रन्ध्ररिःफे वा स्थिते वा पापसंयुते ।
+अन्नविघ्नो मनोभीतिर्धनधान्यपशुक्षयः ॥ २२ ॥
+आदौ मध्ये महाक्लेशानन्ते सौख्यं विनिर्दिशेत् ।
+
+Page 570
+<page_number>570</page_number>
+
+द्वितीयसप्तमाधीशे ह्यपमृत्युर्भविष्यति ॥ २३॥
+तस्य शान्तिं प्रकुर्वीत स्वर्णं धेनुं प्रदापयेत् ।
+भास्करस्य प्रसादेन ततः सुखमवाप्नुयात् ॥ २४॥
+
+22-24. Obstacles in availability of food, fears, loss of wealth and cattle, will be the results if the Sun be associated with evil planets in the 8th or the 12th from the lord of the Dasha (Ketu). There will be distress at the commencement of the Antardasa with some mitigation of its end. There will be fear of premature death if the Sun be the lord of the 2nd or the 7th.
+
+The remedial measure to obtain relief from the above evil effects and to regain comforts .by the beneficence of the Sun is to give a cow and gold in charity.
+
+
+
+<a id="chapter-059-p0016"></a>
+
+## 34-36. Loss of wealth, anxiety, enmity with kinsmen and distress to brother, will be the results, if the Moon be in the 6th, the 8th or the 12th from the lord of the Dasha (Ketu). 
+
+Source: [chapter-059-p0016](../../passages/chapter-059-p0016.md), brihat.md lines 28803–28813.
+
+Read with source context: [chapter-059-p0012](../../passages/chapter-059-p0012.md).
+
+दायेशात्षष्ठरिःफे वा रन्ध्रे वा बलवर्जिते ।
+धनधान्यादिहानिश्च मनोव्याकुलमेव च ॥ ३४॥
+स्वबन्धुजनवैरं च भ्रातृपीडा तथैव च ।
+निधनाधिपदोषेण द्विसप्तपतिसंयुते ॥ ३५॥
+अपमृत्युभयं तस्य शान्तिं कुर्याद्यथाविधि ।
+चन्द्रप्रीतिकरीं चैव ह्यायुरारोग्यसिद्धये ॥ ३६॥
+
+34-36. Loss of wealth, anxiety, enmity with kinsmen and distress to brother, will be the results, if the Moon be in the 6th, the 8th or the 12th from the lord of the Dasha (Ketu). If Moon be the lord of the 2nd, the 7th or the 8th, there will be fear of premature death.
+
+The remedial measures to obtain relief from the above effects are recitation of mantras of the Moon and giving in charity things connected with the Moon (See effects of Antardasa of the Moon in the Dasha of other planets).
+
+
+
+<a id="chapter-059-p0021"></a>
+
+## 43-44. High fever, danger from poison, distress to wife, mental agony and fear of premature death, will be the results, Mars be the lord of the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-059-p0021](../../passages/chapter-059-p0021.md), brihat.md lines 28841–28851.
+
+Read with source context: [chapter-059-p0017](../../passages/chapter-059-p0017.md).
+
+द्वितीयद्यूननाथे तु तापज्वरविषाद्भयम् ।
+दारपीडा मनःक्लेशमपमृत्युभयं भवेत् ॥ ४३॥
+अनड्वाहं प्रदद्यात्तु सर्वसम्पत्सुखावहम् ।
+ततः शान्तिमवाप्नोति भौमग्रहप्रसादतः ॥ ४४॥
+
+43-44. High fever, danger from poison, distress to wife, mental agony and fear of premature death, will be the results, Mars be the lord of the 2nd or the 7th from the Ascendant.
+
+By the beneficence of Mars there will be enjoyment and gain of property, if as a remedial measure, a bull is given in charity.
+
+**Effects of the Antardasa of Rahu**
+
+
+
+<a id="chapter-059-p0031"></a>
+
+## 66-68: There will be physical distress, agony, obstacles in ventures, lethargy, defamation, death of parents, if Saturn be associated with a malefic, in the 6 th , 8 th or the 12 t
+
+Source: [chapter-059-p0031](../../passages/chapter-059-p0031.md), brihat.md lines 28937–28949.
+
+Read with source context: [chapter-059-p0024](../../passages/chapter-059-p0024.md).
+
+दायेशात्षष्ठरिःफे वा अष्टमे पापसंयुते ।
+देहतापो मनस्तापः कार्ये विघ्नो महद्भयम् ॥ ६६॥
+आलस्यं मानहानिश्च पितृमात्रोर्विनाशनम् ।
+द्वितीयद्यूननाथे तु ह्यपमृत्युभयं भवेत् ॥ ६७॥
+तद्दोषपरिहारार्थं तिलहोमं च कारयेत् ।
+कृष्णां गां महिषीं दद्यादायुरायोग्यवृद्धये ॥ ६८॥
+
+66-68: There will be physical distress, agony, obstacles in ventures, lethargy, defamation, death of parents, if Saturn be associated with a malefic, in the 6<sup>th</sup>, 8<sup>th</sup> or the 12<sup>th</sup> from the lord of the Dasha (Ketu). Fear of premature death may be expected if Saturn be the lord of the 2<sup>nd</sup> or 7<sup>th</sup> from the Ascendant.
+
+The remedial measures to obtain relief from the above evil effects are performance of Havana with sesame seeds (तिल) and giving a black cow or female buffalo in charity.
+
+*Effects of the Antardasa of Mercury*
+
+
+
+<a id="chapter-060-p0003"></a>
+
+## 3-6. Construction of a new house, availability of sweet preparations, happiness to wife and children, companionship with a friend, giving grains etc. in charity, beneficence of the
+
+Source: [chapter-060-p0003](../../passages/chapter-060-p0003.md), brihat.md lines 29013–29022.
+
+स्वोच्चे वा स्वर्क्षगे वापि तुङ्गांशे वांशगेऽपि वा ॥ ३॥
+नूतनालयनिर्माणं नित्यं मिष्टान्नभोजनम् ।
+कलत्रपुत्रविभवं मित्रसंयुक्तभोजनम् ॥ ४॥
+अन्नदानं प्रियं नित्यं दनधर्मादिसङ्ग्रहः ।
+महाराजप्रसादेन वाहनाम्बरभूषणम् ॥ ५॥
+व्यवसायात्फलाधिक्यं चतुष्पाज्जीवलाभकृत् ।
+प्रयाणं पश्चिमे भागे वाहनाम्बरलाभकृत् ॥ ६॥
+
+3-6. Construction of a new house, availability of sweet preparations, happiness to wife and children, companionship with a friend, giving grains etc. in charity, beneficence of the king (Government) gain of clothes, conveyances and ornaments, success in business, increase in the number of cattle, gain of garments by performing journeys in the western direction, etc., will be the results, if Venus be in his sign of exaltation, in his own sign or be in exalted or own Navamsha.
+
+
+
+<a id="chapter-060-p0006"></a>
+
+## 11. There will be fear of death, if Venus be the lord of the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-060-p0006](../../passages/chapter-060-p0006.md), brihat.md lines 29044–29054.
+
+द्वितीयद्यूननाथे तु स्थिते चेन्मरणं भवेत् ।
+तर्तुं दुर्गाजपं कुर्याद्धेनुदानं च कारयेत् ॥ ११॥
+
+
+11. There will be fear of death, if Venus be the lord of the 2nd or the 7th from the Ascendant.
+
+Remedial measures to obtain relief from the above evil effects are Durga Patha and giving a cow in charity.
+
+Effects of the Antardasa of the Sun
+
+
+
+
+<a id="chapter-060-p0017"></a>
+
+## 32-34. There win be fever from cold, diseases like fever to parents, loss of position, quarrels, antagonism with the king (government) and government officials, extravagant expendi
+
+Source: [chapter-060-p0017](../../passages/chapter-060-p0017.md), brihat.md lines 29145–29153.
+
+Read with source context: [chapter-060-p0015](../../passages/chapter-060-p0015.md).
+
+तथाऽष्टमे व्यये वाऽपि दायेशाद्वा तथैव च ॥ ३२॥
+शीतज्वरादिपीडा च पितृमातृभयावहा ।
+ज्वराद्यधिकरोगाश्च स्थानभ्रंशो मनोरुजा ॥ ३३॥
+स्वबन्धुजनहानिश्च कलहो राजविग्रहः ।
+
+राजद्वारजनद्वेषो धनधान्यव्ययोऽधिकः ॥ ३४॥
+
+32-34. There win be fever from cold, diseases like fever to parents, loss of position, quarrels, antagonism with the king (government) and government officials, extravagant expenditure etc., if Mars be in the 6th, the 8th or the 12th from the Ascendant or the lord of the Dasha.
+
+
+
+<a id="chapter-060-p0018"></a>
+
+## 35. Physical distress, losses in profession, Joss of village, land etc., will be the results, if Mars be the lord of the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-060-p0018](../../passages/chapter-060-p0018.md), brihat.md lines 29154–29160.
+
+Read with source context: [chapter-060-p0015](../../passages/chapter-060-p0015.md).
+
+व्यवसायात्फलं नेष्टं ग्रामभूम्यादिहानिकृत् ।
+द्वितीयद्यूननाथे तु देहबाधा भविष्यति ॥ ३५॥
+
+35. Physical distress, losses in profession, Joss of village, land etc., will be the results, if Mars be the lord of the 2nd or the 7th from the Ascendant.
+
+Notes: Though remedial measure is not mentioned, we believe that giving a bull in charity will enable the native to obtain relief from the evil effects.
+
+
+
+<a id="chapter-060-p0028"></a>
+
+## 55-57: There will be lethargy and more expenditure than income, if Saturn be in his sign of debilitation. Many kinds of distresses and troubles at the commencement of the Antardasa
+
+Source: [chapter-060-p0028](../../passages/chapter-060-p0028.md), brihat.md lines 29253–29270.
+
+Read with source context: [chapter-060-p0019](../../passages/chapter-060-p0019.md).
+
+देहालस्यमवाप्नोति तथाऽयादधिकव्ययम् ।
+तथाष्टमे व्यये मन्दे दायेशाद्वा तथैव च ॥ ५५॥
+भुक्त्यादौ विविधा पीडा पितृमातृजनावधि ।
+दारपुत्रादिपीडा च परदेशादिविभ्रमः ॥ ५६॥
+व्यवसायात्फलं नष्टं गोमहिष्यादिहानिकृत् ।
+द्वितीयसप्तमाधीशे देहबाधा भविष्यति ॥ ५७॥
+
+55-57: There will be lethargy and more expenditure than income, if Saturn be in his sign of debilitation. Many kinds of distresses and troubles at the commencement of the Antardasa, distress to parents, wife and children, going away to foreign lands, losses in profession, destruction of cattle, etc., will be the results, if Saturn be in the 8th, the 11th or the 12th from the Ascendant or the lord of the Dasha (Venus). There will be physical distress if Saturn be the lord of the 2nd or the 7th from the Ascendant.
+
+तद्दोषपरिहारार्थं तिलहोमं च कारयेत् ।
+मृत्युञ्जयजपं कुर्याच्चण्डीपाठमथपि वा ॥ ५८॥
+स्वयं वा ब्राह्मणद्वारा यथाशक्ति यथाविधि ।
+ततः शान्तिमवाप्नोति शिवाशम्भुप्रसादतः ॥ ५९॥
+
+58-59-The remedial measures to obtain relief from the above evil effects are Havana with sesame seeds (तिल), Mrityunjaya Japa, and Durga-Saptashati Patha (by self or through a Brahmin).
+
+*Effects of the Antardasa of Mercury*
+
+
+
+<a id="chapter-060-p0034"></a>
+
+## 70-72. There will be danger from snakes, thieves, wounds, loss of power of thinking, headache, agony, quarrels without any cause or reason, diabetes, excessive expenditure, antagon
+
+Source: [chapter-060-p0034](../../passages/chapter-060-p0034.md), brihat.md lines 29317–29324.
+
+Read with source context: [chapter-060-p0019](../../passages/chapter-060-p0019.md).
+
+दायेशाद्रन्ध्रभावस्थे व्यये वा पापसंयुते ॥ ७०॥
+चौराहिब्रणपीडा च बुद्धिनाशो महद्भयम् ।
+शिरोरुजं मनस्तापमकर्मकलहं वदेत् ॥ ७१॥
+प्रमेहभवरोगं च नानामार्गे धनव्ययः ।
+भार्यापुत्रविरोधश्च गमनं कार्यनाशनम् ॥ ७२॥
+
+70-72. There will be danger from snakes, thieves, wounds, loss of power of thinking, headache, agony, quarrels without any cause or reason, diabetes, excessive expenditure, antagonism with wife and children, going away to foreign land, loss in ventures, if Ketu be in the 8th or the 12th from the lord of the Dasha (Venus) or be associated with a malefic.
+
+
+
+<a id="chapter-060-p0035"></a>
+
+## 73-74: There will be physical distress if Ketu be the lord of the 2nd or the 7th from the Ascendant.
+
+Source: [chapter-060-p0035](../../passages/chapter-060-p0035.md), brihat.md lines 29325–29336.
+
+Read with source context: [chapter-060-p0019](../../passages/chapter-060-p0019.md).
+
+द्वितीयद्यूननाथे तु देहबाधा भविष्यति ।
+तद्दोषपरिहारार्थं मृत्युञ्जयजपं चरेत् ॥ ७३॥
+छागदानं प्रकुर्वीत सर्वसम्पत्प्रदायकम् ।
+शुक्रप्रीतिकरीं शान्तिं ततः सुखमवाप्नुयात् ॥ ७४॥
+
+73-74: There will be physical distress if Ketu be the lord of the 2nd or the 7th from the Ascendant.
+
+The remedial measures to obtain relief from the above effects are Mrityunjaya Japa and giving a goat in charity. Remedial measures for appeasing Venus will also prove beneficial
+
+Page 588
+<page_number>588</page_number>
+
+
+
+<a id="chapter-061-p0135"></a>
+
+## 52. Saturn-Moon-Development of intelligence, inauguration of big venture, loss of lustre, extravagant expenditure, association with many women.
+
+Source: [chapter-061-p0135](../../passages/chapter-061-p0135.md), brihat.md lines 33097–33101.
+
+Read with source context: [chapter-061-p0127](../../passages/chapter-061-p0127.md).
+
+स्फीतबुद्धिर्महारम्भो मन्दतेजा बहुव्ययः ।
+बहुस्त्रीभिः समं भोगो विधोः प्रत्यन्तरे शनौ ॥ ५२॥
+
+52. Saturn-Moon-Development of intelligence, inauguration of big venture, loss of lustre, extravagant expenditure, association with many women.
+
+
+
+<a id="chapter-064-p0204"></a>
+
+## 34-40. Dasha of Sagittarius Amsa-The following effects will be derived in the various Antardasa or the rāśhis owned by-
+
+Source: [chapter-064-p0204](../../passages/chapter-064-p0204.md), brihat.md lines 46088–46115.
+
+Read with source context: [chapter-064-p0194](../../passages/chapter-064-p0194.md).
+
+वातपित्तभयं चैव मसूरीव्रणमादिशेत् ।
+अग्निशस्त्रादिभीतिश्च वृश्चिके स्वांशगे कुजे ॥ ३४॥
+धनं धान्यञ्च रत्नं च देवब्राह्मणपूजनम् ।
+राजप्रसादमाप्नोति वृश्चिके स्वांशगे गुरौ ॥ ३५॥
+धनबन्धुविनाशश्च जायते मानसी व्यथा ।
+शत्रुवाधा महाव्याधिर्वृश्चिके स्वांशगे शनौ ॥ ३६॥
+अतिदाहं ज्वरं छर्दि मुखरोगं विशेषतः ।
+नानाक्लेशमवाप्नोति चापांशे स्वांशगे कुजे ॥ ३७॥
+श्रियं विद्यां च सौभाग्यं शत्रुनाशं नृपात् सुखम् ।
+भार्गवेन्दुचन्द्राणां चापे स्वस्वांशके दिशेत् ॥ ३८॥
+भार्यावित्तविनाशं च कलहं च नृपाद् भयम् ।
+
+Page 673
+
+दूरयात्रामवाप्नोति चापांशे स्वांशगे रवौ ॥ ३९॥
+दानधर्मतपोलाभं राजपूजनमाप्नुयात् ।
+भार्याविभवलाभं च चापे स्वांशगते गुरौ ॥ ४०॥
+
+34-40. Dasha of Sagittarius Amsa-The following effects will be derived in the various Antardasa or the rāśhis owned by-
+
+Mars (Aries or Scorpio}-Heart burn, fevers, cold, disease of the mouth, many kinds of troubles.
+
+Venus (Taurus or Libra), Mercury (Gemini or Virgo), Moon (Cancer)-increase in wealth and property and fortune, progress in education, destruction of enemies, happiness from the king.
+
+Sun (Leo)-Loss of wife and wealth, quarrels, danger from the king, travels to distant lands.
+
+Jupiter (Sagittarius or Pisces) --Charity, self-mortifications, honours from the king, increase in religious mindedness, happiness from wife, gain of wealth.
+
+
+
+<a id="chapter-072-p0008"></a>
+
+## 11-28. There will be danger of death in the month of the rashi (during the period the Sun transits that rashi) which has 7 or less than 7 rekhas in the samudaya Ashtaka Varga. To w
+
+Source: [chapter-072-p0008](../../passages/chapter-072-p0008.md), brihat.md lines 52141–52236.
+
+रेखाभिः सप्तभिर्युक्ते मासेमृत्युभयं नृणाम् ।
+सुवर्णं विंशतिपलं दद्यात् द्वौ तिलपर्वतौ ॥ ११॥
+रेखाभिरष्टभिर्युक्ते मासे मृत्युबशो नरः ।
+असत्फलविनाशाय दद्यात् कर्पूरजां तुलाम् ॥ १२॥
+रेखाभिर्नवभिर्युक्ते मासे सर्पभयं वदेत् ।
+अश्वैश्चतुर्भिः संयुक्तं रथं दद्याच्छुभाप्तये ॥ १३॥
+रेखाभिर्दशभिर्युक्ते मासे शस्त्रभयं तथा ।
+दद्याच्छुभफलावाप्त्यै कवचं वज्रसंयुतम् ॥ १४॥
+अभिशापभयं यत्र रेखा रुद्रसमा द्विज ।
+दिक्पलस्वर्णघटितां प्रदद्यात् प्रतिमां विधोः ॥ १५॥
+युक्ते द्वादशरेखाभिर्जले मृत्युभयं वदेत् ।
+सशस्यभूमिः विप्राय दत्वा शुभफलं भवेत् ॥ १६॥
+
+<page_number>Page 731</page_number>
+
+विश्वप्रमितरेखाभिर्व्याघ्रान्मृत्युभयं तथा ।
+विष्णोर्हिरण्यगर्भस्य दानं कुर्याच्छुभाप्तये ॥ १७॥
+शत्रप्रमितरेखाभिर्युक्ते मासे मृतेर्भयम् ।
+वराहप्रतिमां दद्यात् कनकेन विनिर्मिताम् ॥ १८॥
+तिथितिथिश्च नृपाद् भीतिर्दद्यात् तत्र गजं द्विज ।
+रिष्टं षोडशभिर्दद्यात् मूर्तिं कल्पतरोस्तथा ॥ १९॥
+सप्तेन्दुभिर्व्याधिभयं दद्यात् धेनुं गुडं तथा ।
+कलहोऽष्टेन्दुभिर्दद्याद् रत्नगोभूरिहिरण्यकम् ॥ २०॥
+अङ्केन्दुभिः प्रवासः स्याच्छान्तिं कुर्याद् विधानतः ।
+विंशत्या बुद्धिनाशः स्याद् गणेशं तत्र पूजयेत् ॥ २१॥
+रोगपीडैकविंशत्या दद्याद् धान्यस्य पर्वतम् ।
+यमाश्विभिर्बन्धुपीडा दद्यादादर्शकं द्विज ॥ २२॥
+त्रयोविंशत्रिसंयुक्ते मासे क्लेशमवाप्नुयात् ।
+सौवर्णीं प्रतिमां दद्याद्रवेः सप्तपलैर्बुधः ॥ २३॥
+वेदाश्विभिर्बन्धुहीनो दद्याद् गिदशकं नृपः ।
+सर्वरोगविनाशार्थं जपहोमादिकं चरेत् ॥ २४॥
+धीहानिः पञ्चविंशत्या पूज्या वागीश्वरी तदा ।
+षड्विंशत्याऽर्थहानिः स्यात् स्वर्णं दद्याद्विचक्षणः ॥ २५॥
+तथा च सप्तविंशत्या श्रीसूक्तं तत्र संजपेत् ।
+अष्टविंशतिसंयुक्ते मासे मासे हानिश्च सर्वथा ॥ २६॥
+सूर्यहोमश्च विधिना कर्त्तव्यः शुभकांक्षिभिः ।
+एकोनत्रिंशता चापि चिन्तव्याकुलितो भवेत् ॥ २७॥
+घृतवस्त्रसुवर्णानि तत्र दद्यात् विचक्षणः ।
+त्रिंशता पूर्णधान्याप्तिरिति जातकनिर्णयः ॥ २८॥
+
+11-28. There will be danger of death in the month of the rashi (during the period the Sun transits that rashi) which has 7 or less than 7 rekhas in the samudaya Ashtaka Varga. To ward off this evil effect, 20 tolas of gold and 2 heaps of sesame seeds (तिल) resembling the shape of a mountain, should be given in charity.
+
+There will be possibility of death in the month of that rashi (Solar month) which has 8 rekhas. Tuladana (तुलादान) of camphor is recommended to obtain relief from this evil effect.
+
+<page_number>Page 732</page_number>
+
+There will be danger of snakes in the month of the rashi (Solar month) which has 9 rekhas. A Chariot with 7 horse should be given in charity to obtain relief from this evil effect.
+
+There will be danger from weapons in the month of the rashi (solar month) which contains 10 rekhas. An armour together with Vajra should be given in charity to ward off this evil effect.
+
+There will be danger of disgrace for no cause in the month of the rashi (solar month) which has 11 rekhas. An idol of the Moon made of 10 tolas of gold should be given in charity to obtain relief from this evil effect.
+
+There will be danger of death from drowning in the month of the rashi (solar month) which has 12 rekhas. Land full of crops should be given in charity to obtain relief from this evil effect.
+
+There will be danger of death from wild and violent animals in the month of the rashi (solar month) in which there are 13 rekhas. A Shaligram Shila (शालिग्राम शिला) should be given in charity to obtain relief from this evil effect.
+
+There will be danger of death in the month of the rashi (solar month) in which there are 14 rekhas. A Varah Moorti (वराह मूर्ती) made of gold should be given in charity to obtain relief from this evil effect.
+
+There will be danger of the wrath of the king (Government) in the month of the rashi (solar month) in which there are 15 rekhas. An elephant should be given in charity to obtain relief from this evil effect.
+
+There will be danger of arishta (calamity, disaster or misfortune) in the month of the rashi (solar month) in which there are 16 rekhas. A kalpa Vriksha (कल्प वृक्ष) made of gold should be given in charity to obtain relief from this evil effect.
+
+There will be danger from diseases in the month of the rashi that has 17 rekhas. A cow and jaggery should be given in charity to obtain relief from this evil effect
+
+There will be danger of conflict in the month of the rashi that has 18 rekhas. A cow, jewels, land and gold should be given in charity to obtain relief from this evil effect.
+
+There will be possibility of banishment from the home land in the month of the rashi which has 19 rekhas. Family deity should be worshipped to obtain relief from this evil effect.
+
+There will be loss of intelligence in the month of the rashi which has 20 rekhas. Goddess Sarasvati should he worshipped to obtain relief from this evil effect.
+
+There will be distress from diseases in the month of the rashi that has 21 rekhas. A heap of grains, shaped like a mountain, should be given in charity to obtain relief from this evil effect.
+
+There will be distress to kinsmen in the month of the rashi that has 22 rekhas. Gold should be given in charity to obtain relief from this evil effect.
+
+The native will be in distress in the month of the rashi that has 23 rekhas. An idol of the Sun made of 7 tolas of gold should be given in charity to obtain relief from this evil effect.
+
+Page 733
+
+There will be death of the kinsmen in the month of the rashi that has 24 rekhas. 10 cows should be given in charity to Obtain relief from this evil effect.
+
+There will be loss of wisdom in the month of the rashi that has 25 rekhas. Goddess Sarasvati should be worshipped to obtain relief from this evil effect.
+
+There will be loss of wealth in the month of the rashi that has 26 rekhas. Gold should be given in charity to obtain relief from this evil effect.
+
+There will be loss of wealth in the month of the rashi that has 27 rekhas. Sri Sookta Japa (श्री सूक्त जप) should be per formed to obtain relief from this evil effect.
+
+There will be losses in several ways in the month of the rashi that has 28 rekhas. Havana (हवन) of the Sun should be performed to obtain relief from this evil effect.
+
+There will be anxieties all round in the month of the rashi that has 29 rekhas. Ghee, clothes and gold should be given in charity to obtain relief from this evil effect.
+
+There will be gains of wealth and grains etc. in the month of the rashi that has 30 rekhas.
+
+Notes: The articles to be given in charity as mentioned above will prove too expensive and beyond the means of an ordinary person now-a-days. The person suffering from evil effects should give in charity the things mentioned only as much as they can afford.
+
+Auspicious effects of more than 30 rekhas in a rashi
+
+
+
+<a id="chapter-073-p0006"></a>
+
+## Effects of the Rays of the Planets — complete table
+
+Source: [chapter-073-p0006](../../passages/chapter-073-p0006.md), brihat.md lines 52395–52471.
+
+Read with source context: [chapter-073-p0005](../../passages/chapter-073-p0005.md).
+
+<table>
+  <thead>
+    <tr>
+        <th>Number of rays</th>
+        <th>Effects</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Between 1 and 5</td>
+        <td>Poor and unhappy even if born in an eminent family.</td>
+    </tr>
+    <tr>
+        <td>Between 6 and 10</td>
+        <td>Poor, carrier of loads and without wife and children</td>
+    </tr>
+    <tr>
+        <td>11</td>
+        <td>Meagre wealth and few children</td>
+    </tr>
+    <tr>
+        <td>12</td>
+        <td>Meagre wealth, idiot and wicked</td>
+    </tr>
+    <tr>
+        <td>13</td>
+        <td>Thief</td>
+    </tr>
+    <tr>
+        <td>14</td>
+        <td>Wealthy, protector and maintainer of several families, learned and observer of the traditions of the family.</td>
+    </tr>
+    <tr>
+        <td>15</td>
+        <td>Head of the family, achieves proficiency in many kinds of learnings, good qualities.<br/>This is what lord Brahma has said.</td>
+    </tr>
+    <tr>
+        <td>16</td>
+        <td>Most distinguished in the family.</td>
+    </tr>
+    <tr>
+        <td>17</td>
+        <td>Employer of many servants.</td>
+    </tr>
+    <tr>
+        <td>18</td>
+        <td>Maintainer of large family.</td>
+    </tr>
+    <tr>
+        <td>19</td>
+        <td>Possessor of name and fame.</td>
+    </tr>
+    <tr>
+        <td>20</td>
+        <td>Blessed with a large family and kinsmen.</td>
+    </tr>
+    <tr>
+        <td>21</td>
+        <td>Maintainer and protector of 50 persons.</td>
+    </tr>
+    <tr>
+        <td>22</td>
+        <td>Charitable and kind.</td>
+    </tr>
+    <tr>
+        <td>23</td>
+        <td>Well cultured and happy</td>
+    </tr>
+    <tr>
+        <td>Between 24 and 30</td>
+        <td>Healthy, powerful, favourite of the king, splendorous, possessor of a large family</td>
+    </tr>
+  </tbody>
+</table>
+
+Page 738
+
+
+
+<a id="chapter-074-p0014"></a>
+
+## 1st
+
+Source: [chapter-074-p0014](../../passages/chapter-074-p0014.md), brihat.md lines 52870–53024.
+
+Read with source context: [chapter-074-p0013](../../passages/chapter-074-p0013.md).
+
+<table>
+  <tbody>
+    <tr>
+        <td>Bhava</td>
+        <td>1st</td>
+        <td>2nd</td>
+        <td>3rd</td>
+        <td>4th</td>
+        <td>5th</td>
+        <td>6th</td>
+        <td>7th</td>
+        <td>8th</td>
+        <td>9th</td>
+        <td>10th</td>
+        <td>11th</td>
+        <td>12th</td>
+    </tr>
+    <tr>
+        <td>Rasi</td>
+        <td>SA<br/>T</td>
+        <td>JU<br/>P</td>
+        <td>MR<br/>S</td>
+        <td>MC<br/>Y</td>
+        <td>MC<br/>Y</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MC<br/>Y</td>
+        <td>VE<br/>N</td>
+        <td>JU<br/>P</td>
+        <td>JU<br/>P</td>
+        <td>SA<br/>T</td>
+    </tr>
+    <tr>
+        <td>Hora</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MN</td>
+        <td>SN</td>
+        <td>MN</td>
+        <td>SN</td>
+    </tr>
+    <tr>
+        <td>Drekkana</td>
+        <td>VEN</td>
+        <td>MR<br/>S</td>
+        <td>JU<br/>P</td>
+        <td>MC<br/>Y</td>
+        <td>SA<br/>T</td>
+        <td>JU<br/>P</td>
+        <td>MR<br/>S</td>
+        <td>VE<br/>N</td>
+        <td>MC<br/>Y</td>
+        <td>JU<br/>P</td>
+        <td>SN</td>
+        <td>MC<br/>Y</td>
+    </tr>
+    <tr>
+        <td>Saptamsa</td>
+        <td>SN</td>
+        <td>JU<br/>P</td>
+        <td>VE<br/>N</td>
+        <td>MC<br/>Y</td>
+        <td>JU<br/>P</td>
+        <td>MN</td>
+        <td>SA<br/>T</td>
+        <td>MC<br/>Y</td>
+        <td>MR<br/>S</td>
+        <td>JU<br/>P</td>
+        <td>MC<br/>Y</td>
+        <td>SA<br/>T</td>
+    </tr>
+    <tr>
+        <td>Navamsa</td>
+        <td>VEN</td>
+        <td>JU<br/>P</td>
+        <td>JU<br/>P</td>
+        <td>SA<br/>T</td>
+        <td>MC<br/>Y</td>
+        <td>JU<br/>P</td>
+        <td>MR<br/>S</td>
+        <td>MC<br/>Y</td>
+        <td>MC<br/>Y</td>
+        <td>MR<br/>S</td>
+        <td>JU<br/>P</td>
+        <td>MC<br/>Y</td>
+    </tr>
+    <tr>
+        <td>Dwadasamsa</td>
+        <td>JUP</td>
+        <td>SAT</td>
+        <td>JUP</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>MCY</td>
+        <td>SN</td>
+        <td>MCY</td>
+        <td>JUP</td>
+        <td>MRS</td>
+        <td>JUP</td>
+    </tr>
+    <tr>
+        <td>Trimsamsa</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MCY</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MRS</td>
+        <td>VEN</td>
+        <td>MRS</td>
+    </tr>
+  </tbody>
+</table>
+
+The Sun is a natural cruel planet but in the SaptaVarga there are 3 Vargas of benefice and one Varga of himself. Therefore, on account of the majority of benefices Vargas the Sun loses his malevolence. It has become of medium effect. The Moon who is a benefice has also become of medium effect as her malefic Vargas are larger in number. Mars is a malefic but having 6 benefice Vargas and 1 exalted Varga (Navamsha) becomes an auspicious planet. Mercury also becomes auspicious because of larger number of benefice Vargas. The same is the case with Jupiter and Venus. Saturn is a malefic and becomes inauspicious became of majority of malefic Vargas. Rahu has larger number of benefice Vargas but as he is a malefic he will give medium effects. Ketu is a malefic and has larger number of malefic Vargas. He will therefore produce evil effects.
+
+Now let us analyse the twelve houses in accordance with the Sudarshana Chakra. There are 6 planets in the first house. This has added strength to the house. The Sun, the Moon and Rahu are productive of only medium effects (not malevolent). Jupiter and Mercury produce auspicious effects. Consequently, the native will be
+
+Page 744
+
+physically fit, enjoy good health and will be well behaved. The first house has larger number of benefice Vargas in the SaptaVarga of Bhavas (houses). As a result, the native will engage himself in performing pious deeds and will be Charitable.
+
+The second house is inhabited by benefices only, namely: Mercury, Jupiter and Venus. The native, will, therefore, he very wealthy. The 2nd has 3 benefices, 3 neutrals (of medium effects) and one malefic Vargas. Therefore, the wealth will be accumulated through desirable sources.
+
+The third house is without planet but is aspected by Mad and Saturn. Therefore, there will be meagre happiness in respect of brothers. The native will have more sisters and few brothers. The effects in respect of valour and sentinels will be meagre.
+
+The fourth has larger number of benefice Vargas. Mars is also beneficial. The native will therefore have happiness in respect of mother and gain of a house, land, and conveyance.
+
+The fifth house has larger number of benefice Vargas. It has Moon, Rahu and Mars posited in it. The Moon and Rahu are neutral and Mars will produce benefice effects. The native will, therefore be intelligent, learned and will be happy in, respect of children.
+
+The sixth house also has larger number of benefice Vargas. It has three planets in it, namely, the Moon, Rahu and Saturn. Moon and Rahu are neutral. Saturn is a malefic. The house is aspected by Ketu, Mars and Sun. The house has more evil influences on it and produces evil effects.
+
+The seventh house has larger number of malefic Vargas and is inhabited by Ketu a malefic. The house is aspected by the Sun, Moon, Rahu, Mercury, Jupiter and Venus. The conjugal life will, therefore, be just normal.
+
+The eighth house is inhabited by neutral Sun and aspected by benefices Mercury, Jupiter and Venus. The house has larger number of benefice Vargas. The longevity will therefore be good.
+
+The 9th house has larger number of benefice Vargas and is occupied by Mercury, Jupiter and Venus. The native will, therefore, be fortunate, successful, religious minded and charitable.
+
+The tenth house has larger number of benefice Vargas but inhabited by Saturn a malefic and is aspected by Mars. The results will, therefore, be of medium nature.
+
+The eleventh has benefice rashi and two malefic rāśhis. It has larger number of benefice Vargas but is inhabited by two malefic Ketu and Saturn. The native may earn, adequate wealth but it will be through undesirable means.
+
+The 12th house is inhabited by the Sun a neutral, Mars a beneficial planet and Ketu a malefic. Therefore, it has larger number of malefic Vargas. The house will, therefore, produce evil effects.
+
+
+
+<a id="chapter-074-p0018"></a>
+
+## 24-26. At the time of commencement of a Dasha if there be benefice in the 1st, 4th, 7th, 10th, 5th 9th and 8th, favourable effects will be experienced in the concerned year, month 
+
+Source: [chapter-074-p0018](../../passages/chapter-074-p0018.md), brihat.md lines 53053–53070.
+
+Read with source context: [chapter-074-p0013](../../passages/chapter-074-p0013.md).
+
+Page 746
+<page_number>746</page_number>
+
+तत्तल्लग्नात् केन्द्रकोणाष्टमे सौम्याः शुभप्रदाः ।
+यत्र भावे सैंहिकेयो भवेत् तद्भावहानिकृत् ॥ २४॥
+पापा वा यत्र बहवस्तत्तद्भावविनाशनम् ।
+विरिष्फारिशुभैः पापैस्त्रिषडायस्थितैः शुभम् ॥ २५॥
+एवं प्रत्यब्दमासादौ भावानां फलचिन्तनम् ।
+द्वादशानां दशाऽवृत्त्या दशाश्चायुषि चिन्तयेत् ॥ २६॥
+
+24-26. At the time of commencement of a Dasha if there be benefice in the 1st, 4th, 7th, 10th, 5th 9th and 8th, favourable effects will be experienced in the concerned year, month etc. The house which is occupied by only Rahu or Ketu becomes harmful. The same will be the fate of the house which is occupied by a larger number of malefic. If there be benefices in house other than the 12th or 6th, the house concerned will produce favourable effects. In other words, if the benefices be in the 12th or 6th from the house concerned, unfavourable effects will be derived in the related year, month etc. If there be malefics in the 3rd, 6th and 11th from the house assuming the role of the Ascendant, then these three houses will produce auspicious results. The effects can be ascertained for every year, month etc., in this manner. The total number of years in Vimshottari Dasha are 120 years. After every 12 years, the same method of determining the Dasha, Antardasa etc., has to be repeated for the Ascendant and other houses.
+
+Notes: In the first year, the birth Ascendant will be the Ascendant of years. In the Sudarshana Chakra given earlier amongst benefices, only the Moon is in the 6th house. Thus the 6th house will produce unfavourable effects. But it is said that malefics produce favourable effects in the 6th house. Then favourable effects may be expected from the 6th house. The 2nd and the 9th are occupied by benefices only causing increase in wealth and fortune. The 12th house has only malefic. This will cause loss of expenditure, that is, less loss of wealth. As said earlier malefic in 11th house produce benefice effects. The 4th and 10th houses which are occupied by malefic will suffer in their effects. The other houses will produce medium or neutral effects.
+
+In this system Dasha, Antardasa etc., are calculated according to solar months.
+
+Illustrative Chart of Dasha Chakra of the first circle of 12 years.
+
+
+
+<a id="chapter-074-p0019"></a>
+
+## SaptaVarga of Bhavas (houses) — complete table
+
+Source: [chapter-074-p0019](../../passages/chapter-074-p0019.md), brihat.md lines 53071–53139.
+
+Read with source context: [chapter-074-p0018](../../passages/chapter-074-p0018.md), [chapter-074-p0013](../../passages/chapter-074-p0013.md).
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>11</th>
+        <th>12</th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+        <th>10</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>Months</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>Days</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+Antardasa in the first year.
+
+
+
+<a id="chapter-074-p0020"></a>
+
+## SaptaVarga of Bhavas (houses) — complete table
+
+Source: [chapter-074-p0020](../../passages/chapter-074-p0020.md), brihat.md lines 53140–53178.
+
+Read with source context: [chapter-074-p0018](../../passages/chapter-074-p0018.md), [chapter-074-p0013](../../passages/chapter-074-p0013.md).
+
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>11</th>
+        <th>12</th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+        <th>10</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Years</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+  </tbody>
+</table>
+
+<page_number>Page 747</page_number>
+
+
+
+<a id="chapter-074-p0021"></a>
+
+## SaptaVarga of Bhavas (houses) — complete table
+
+Source: [chapter-074-p0021](../../passages/chapter-074-p0021.md), brihat.md lines 53179–53213.
+
+Read with source context: [chapter-074-p0018](../../passages/chapter-074-p0018.md), [chapter-074-p0013](../../passages/chapter-074-p0013.md).
+
+<table>
+  <thead>
+    <tr>
+        <th>Months</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+        <th>1</th>
+    </tr>
+    <tr>
+        <th>Days</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+        <th>0</th>
+    </tr>
+  </thead>
+</table>
+
+
+
+<a id="chapter-076-p0010"></a>
+
+## 10. The characteristic features of a person with airy temperament (वायु प्रकृति) are-charitable, full of anger, fair complexion, fond of wandering, victorious over enemies, king an
+
+Source: [chapter-076-p0010](../../passages/chapter-076-p0010.md), brihat.md lines 53437–53441.
+
+वायुतत्त्वाधिको दाता क्रोधी गौरोऽटनप्रियः ।
+भूपतिश्च दुराधर्षः कृशाङ्गो जायते जनः ॥ १०॥
+
+10. The characteristic features of a person with airy temperament (वायु प्रकृति) are-charitable, full of anger, fair complexion, fond of wandering, victorious over enemies, king and has lean physique.
+
+
+
+<a id="chapter-078-p0012"></a>
+
+## Lost Horoscopy — complete table
+
+Source: [chapter-078-p0012](../../passages/chapter-078-p0012.md), brihat.md lines 53692–53768.
+
+Read with source context: [chapter-078-p0010](../../passages/chapter-078-p0010.md).
+
+<table>
+  <tbody>
+    <tr>
+        <td>Sun Mars<br/>Venus</td>
+        <td> </td>
+        <td> </td>
+        <td>Saturn</td>
+    </tr>
+    <tr>
+        <td> </td>
+        <td> </td>
+        <td>Ketu</td>
+        <td> </td>
+    </tr>
+  </tbody>
+</table>
+
+Ascendant falls in 7th Dwadashamsa of Virgo. This indicates that at the time of birth of the querist, the Jupiter should be in Virgo (that is the samvatsar was connected with Virgo).
+
+The Jupiter in the query chart is in Capricorn. Jupiter stays in one sign for one year. This indicates 4 years earlier than the samvat of the query, Jupiter was in Virgo. This also indicates that every 12 years before or after, Jupiter should be in Virgo. Therefore, by adding 12 to 4 we get the age as 16 years. As this is far away from the guessed approximate age, we will add 12 to 16 and thus get approximate age as 28 years. It will be possible for the Jupiter to be in Virgo in the 28th year, the age of the querist can be near about 28. Thus, it is indicated that the time of the birth of the querist was in the Samvatsar 28 years before the time and date of the query. So, by deducting 28 from the Samvatsar of the query, we get 1977 as the Samvat of the birth. It was confirmed by the Panchanga of 1977 Samvat that Jupiter was in Virgo.
+
+Ascertainment of Ayana-The Prasna Lagna is over 15 amsas (degree) in the latter part of the rashi. Therefore, the birth was in Yamyayana (Dakshinayana)
+
+Ritu-The Lagna is in the Drekkana of the Moon. The ritu will therefore be Varsha ritu. Here there is no contradiction between Ayana and ritu because arsha, Sharad and Hemanta ritus are in Yamyayana.
+
+Month (मास) -The Prasna Lagna is in the latter part of the 2nd Drekkana. Therefore, the next month after varsha ritu would be Bhadrapada (solar month). Varsha ritu comprises Sravana and Bhadrapada. In the solar month of Sravana the Sun is in Cancer and in the solar month of Bhadrilpada the Sun is in Leo.
+
+Working out of or the Sun-The latter part of the 2nd Drekkana is more than 15 amsas. Therefore, the expired portion in amsas etc. is 1/17/9 (1 amsa 17 Kala and 9 Vikala). To know the amsas of the Sun at birth convert 1/17/9 into Kalas etc. This will come to 77/9. The Kalas of the S amsas of the latte r part of the Drekkana will be 300. If there are 30 amsas, for 300 kalas of the latter part (5 amsas), the amsas for the Kalas of the expired amsas, namely 77/9 will be
+
+$$ = (77/9) 30 \div 300 = 77/9 \div 10 = 7/42/54 \text{ (7 amsas, 42 Kalas and 54 Vikalas).} $$
+
+These are expired amsas etc., of the Sun at birth. Thus, the Surya Spast (longitude - or the Sun) at the birth of the querist will be 7/42/54.
+
+Working out of Ishta Kala of birth - From the Surya Spast it is apparent that 7 Amsa have been travelled by the Sun after his entry into Leo. Thus, on the 8th day of
+
+Page <page_number>763</page_number>
+
+the entry of the Sun in Leo, the longitude of the Sun (Surya Spast) should be calculated at the Sun rise in Samvat 1977. This will come to 4/7/22/14 with 58/2 as the motion of the Sun. The longitude of the Sun worked out for the time of birth is more than this. Therefore deduct 4/7/22/14 from 4/7/42/54. The difference comes to 0/20/40 (0 Amsa 20 Kalas and 40 Vikalas). This may be converted into vikalas which will be 1240. By multiplying this figure by 60, the product will be 74,400. By dividing this product by the Vikalas of the motion of the Sun (58/2) that is by 3842, the result will be 21/5 (21 Ghatikas and 5 palas). Since the longitude of the Sun calculated for the time of birth is more than the one worked out for the time at Sun rise, the Ishta-kala of birth will be 21/5 after sunrise. From this may be worked out the longitudes of the planets and houses and then the horoscope be casted accordingly.
+
+Notes: The birth in a particular Lagna has its own specific effects on the native. The Nasta Jataka can be reckoned with the following information about each Lagna or Ascendant.
+
+Aries Ascendant-The natives of this Ascendant are of middle stature. They possess a lean and muscular body. They are neither stout nor thick. Their complexion is rough and they have a fairly long neck and face. They have bushy eyebrows and have a sharp sight. They are active and ambitious, bold and impulsive. Sometimes on account of a bad influence on Mars the lord of this Ascendant, they become rash and aggressive. With good influences on the Ascendant they become confident, courageous, enterprising with high aims and also liberal. They have determination and force of character. They have executive ability but they make changes often. They are very optimistic. They are good lovers and have a charm which attracts the opposite sex. With bad influences on the Ascendant, they become passionate and jealous and go astray.
+
+Taurus Ascendant-- The natives of this Ascendant will haw medium stature and plumpy body. The forehead will be broad, neck thick and stout, eyes bright, hair dark, complexion clear. They will be solidly built with big shoulders and muscles well developed. The natives of this Ascendant have great endurance and patience but when provoked they become angry and vicious like a bull. They are slow and steady, plodding and persevering, patient and persistent. They are conservative. They do not waste their energy. They have a strong will. They are not impulsive. If there are bad influences on the Ascendant they become lazy and self-indulgent. They are fond of good food and are very much after money and other worldly possessions. They are ambitious, cheerful and fond of enjoyment. They are fortunate and are favourites of Goddess Lakshmi. They are sexy but they are steadfast in their love. They are fond of music, arts, cinema, drama etc. They like to hoard money and are cautious in spending. Their married life is generally happy.
+
+Gemini Ascendant-The natives of this Ascendant are tall, upright and have a straight body, the hands being long. Their complexion is moderate, fair or dark. The eyes look sharp and active. The nose is long. Persons with this Ascendant live mostly in mind. They are carefree and joyous. Their mind is positive and strong. They are versatile, restless and like change very often. They are good readers and writers. They can adapt themselves to all kinds of circumstances. They like to travel frequently. They are always of two minds and are incapable of taking quick decisions. They are able to
+
+Page 764
+
+follow more than one occupation at a time. Although they are fickle minded, they possess intellectual qualities. They are curious to know new things. They are good husbands.
+
+Cancer Ascendant-The natives of this Ascendant have a heavy body, slender limbs and powerful claws. The upper portion of their body is generally large. In later age, they get a prominent abdomen. They walk with a rolling gait. Their stature is generally short. The persons with this Ascendant are changeable like the Moon, the lord of this Ascendant. Like the Moon their life is full of tides and ebbs (ups and down). They are often emotional and over-sensitive and also sympathetic. They are timid at one time and courageous at other time. In public life, they are generally successful and are also able to achieve honours and wealth. They are fond of home and family comforts. The married life of persons of this Ascendant is generally unhappy.
+
+Leo Ascendant-The native of Leo Ascendant has well developed bones and a broad forehead. He is of moderate stature, well build and muscular. His appearance is dignified, imposing and commanding. Persons born with this ascendant are generally noble, large hearted, magnanimous and generous. They are helpful to mankind. They have great faith in friends and relatives. They become head of the organisation with which they are connected. If they are in government or any commercial organisation, they attain high positions there. They do not talk much. They are fond of authority and are brilliant and ambitious. They are kind and loyal. They like pomp and show. They are firm in their thinking and attitudes. When they are angry they roar like lions. They are spendthrifts. They have a capacity to face adverse circumstances. They want to maintain their authority in their household. Very often their married life is not happy. They enjoy sound health if there are no bad influences on the Ascendant or the Sun, the lord of this Ascendant.
+
+Virgo Ascendant - Natives of this Ascendant are tall with a slender body. Their eyebrows are covered with hair growth. Their voice is very often thin and sometimes even shrill. They walk quickly and they seldom have a pot belly. As they are very active they often appear younger than their actual age. The persons with this Ascendant are fond of quick changes. However, they are very capable of handling even unfavourable situations. They are thorough, and methodical, practical and discriminative but they lack will power. They will have desire to save money. They have sound commercial instinct and they want to grow rich as quickly as possible. Their married life is not unhappy.
+
+Libra Ascendant-The natives of this Ascendant grow tall with age and have a well-proportioned body. Their limbs are slender but strong. Their appearance is graceful and attractive. They get bald in adult age. Their nose is like that of a parrot. The natives of this Ascendant are level headed. They weigh the merits and demerits of a subject and then express their decision. They are constructive critics. They are reasonable and just. They are also modest, refined and gentle. They love happy and harmonious life. They want peace at all costs. They seldom lose their temper. They like changes in their life and environment. They are popular and have a spirit of sacrifice in them. They have fertile imagination, correct intuition, brilliant intellect and pleasant nature. They are fond of good things and comforts. Their domestic and married life is generally happy. They love their home, family and property.
+
+Page 765
+
+Scorpio Ascendant-The body of the native of this Ascendant is well proportioned. Hands are generally long. The stature is 'above average.' Face is broad with commanding appearance. Such natives have generally a good personality. The native of this Ascendant is a particularly determined individual. He will crush the obstacles - before him and move forward, He has a fertile imagination and sharp intelligence. He is emotional but possesses remarkable intuitive power. He has self-assertion, courage, resolution, independence and forcefulness. He has his own likes and dislikes. He is generally self-made. He is highly sexy and has relations with many women. A good Scorpio native evinces great interest in occult sciences and spiritual experiments. The natives of this Ascendant have a harsh tongue. They are revengeful and vindictive. They love to criticise others and establish their superiority. The domestic life of a person with the Ascendant can be happy only if every member of the family is submissive to him.
+
+Sagittarius Ascendant-The natives of this Ascendant have a well-proportioned and will developed body. They are generally tall with a large forehead, high and bushy eye-brows, long nose, bright eyes, graceful look, fair complexion and handsome figure. The natives are bold, courageous and pushful. They are ambitious and greedy and have high aspirations. They face adverse situations with fortitude. They have self-confidence. They have energy, enthusiasm, vigour and vitality. In spite of all these qualities they are unable to take quick decision. They are God-fearing and love only truth. They stick to their principles. They go in for higher education and are fond of travelling. They are intuitive and their intuition generally proves correct.
+
+Capricorn Ascendant-The natives of this Ascendant are generally emaciated and weak and grow slowly. Their body will not be plumpy or muscular but slender. A native of this Ascendant grows tall suddenly on becoming young and his constitution improves with age. His nose is long and eyes deep-set. The hair is coarse. The native of this Ascendant is economical, prudent, reasonable, thoughtful, and practical minded. He is methodical, slow, steady and patient. He is calculative and business-like. A Capricorn native is capable of taking quick decision. He will have push and confidence. He has special organising capacity and lot of tolerance. He will be honest, sincere and reliable unless the Ascendant has evil influence on it. In the latter case he will become dishonest, selfish and even a criminal. The natives of this Ascendant have to face lot of obstacles, difficulties and hindrances, but they are capable of overcoming them. They are hard workers and are able to consolidate their position sooner or later. They generally marry late, but prove good husbands and father of many children.
+
+Aquarius Ascendant-Persons born with this Ascendant are generally tall with full stature. They are strong. Their complexion is fair and appearance handsome. They are intelligent. They are good character readers. They act carefully after considering the pros and cons of everything. They are slow in understanding things, but once they get at them, they can handle them with ease and confidence. They have a broad: outlook and human understanding. They are unselfish, human and impersonal. They move in select society. They are reserved in nature and great moralists. They have wonderful intuitional capacity. The married life of an Aquarius native is happy only if his partner is as intelligent as he is. These persons are steadfast in their affection but they do not display it.
+
+Page 766
+
+Pisces Ascendant-The natives of this Ascendant are generally short in stature but they are plumpy with short hands and feet. The natives of this Ascendant are by nature philosophical, restless, full of imagination and fond of romantic life. They are honest, humane and helpful. On account of their being over, liberal and over generous, they often hamper their own progress. They are very happy when they can spend their money to help others and on charitable causes. These persons are not steady. They may easily change from one profession to another. The married life of a Pisces native is generally happy but they have a jealous nature.
+
+It will be seen that the Chapter on 'Nasta Jataka' is very brief in this book and appears a bit complicated. For detailed and clearer knowledge of this subject, we recommend to the readers the English translation of 'Nasta Jataka' or 'Lost Horoscopy' by Mukunda Daivajna published by Ranjan, Publications, and the publishers of this book.
+
+Page 767
+
+
+
+<a id="chapter-083-p0008"></a>
+
+## 9-16: There will be no male issue due to the curse of a serpent if at birth-
+
+Source: [chapter-083-p0008](../../passages/chapter-083-p0008.md), brihat.md lines 54757–54805.
+
+पुत्रस्थानगते राहौ कुजेन च निरीक्षिते ।
+कुजक्षेत्रगते वाऽपि सर्पशापात् सुतक्षयः ॥ ९॥
+पुत्रेशे राहुसंयुक्ते पुत्रस्थे भानुनन्दने ।
+चन्द्रेण संयुते दृष्टे सर्पशापात् सुतक्षयः ॥ १०॥
+कारके राहुसंयुक्ते पुत्रेशे बलवर्जिते ।
+लग्नेशे कुजसंयुक्ते सर्पशापात् सुतक्षयः ॥ ११॥
+कारके भौमसंयुक्ते लग्ने च राहुसंयुते ।
+पुत्रस्थानाधिपे दुःस्थे सर्पशापात् सुतक्षयः ॥ १२॥
+भौमांशे भौमसंयुक्ते पुत्रेशे सोमनन्दने ।
+राहुमान्दियुते लग्ने सर्पशापात् सुतक्षयः ॥ १३॥
+पुत्रभावे कुजक्षेत्रे पुत्रेशे राहुसंयुते ।
+सौम्यदृष्टे युते वाऽपि सर्पशापात् सुतक्षयः ॥ १४॥
+पुत्रस्था भानुमन्दाराः स्वभानुः शशिजोऽङ्गिराः ।
+निर्बलौ पुत्रलग्नेशौ सर्पशापात् सुतक्षयः ॥ १५॥
+लग्नेशे राहुसंयुक्ते पुत्रेशे भोमसंयुते ।
+कारके राहुयुक्ते वा सर्पशापात् सुतक्षयः ॥ १६॥
+
+9-16: There will be no male issue due to the curse of a serpent if at birth-
+
+(1) Rahu is in the 5th house aspected by Mars.
+
+(2) The lord of 5th is associated with Rahu and the Moon is in the 5th house is aspected by Saturn.
+
+(3) The significator for children (Jupiter) is associated with Rahu, the lord of the 5th is devoid of strength and the lord of the Ascendant is with Mars.
+
+<page_number>Page 799</page_number>
+
+(4) The significator for children (Jupiter) is associated with Mars, the Ascendant is occupied by Rahu and the lord of the 5th house is in 6th, the 8th or the 12th house,
+
+(5) Mercury as lord of the 5th being in the Navamsha of Mars is associated with Mars, and the Ascendant is occupied by Rahu and Gulika,
+
+(6) The 5th house is Aries, Scorpio and the lord of the 5th is associated with Rahu or Mercury,
+
+(7) the 5th is occupied by the Sun, Saturn, Mars, Rahu, Mercury and Jupiter and the lords of the 5th and the Ascendant are devoid of strength, and
+
+(8) The lord of the Ascendant or the Jupiter is associated with Rahu and the lord of the 5th is in conjunction with Mars.
+
+Remedial measures
+
+ग्रहयोगवशेनैवं नृणां ज्ञात्वाऽनपत्यता ।
+तद्दोषपरिहारार्थं नागपूजां समारभेत् ॥ १७॥
+स्वगृह्योक्तविधानेन प्रतिष्ठां कारयेत् सुधीः ।
+नागमूर्तिं सुवर्णेन कृत्वा पूजां समाचरेत् ॥ १८॥
+गोभूतलहिरण्यादि दद्याद् वित्तानुसारतः ।
+एवं कृते तु नागेन्द्रप्रसादात् वर्धते कुलम् ॥ १९॥
+
+17 – 19. Remedial measures should be adopted to obtain protection from tile evil effect of the above yogas. These are getting an idol Naga Raja (Serpent Lord) made in gold and after worshiping it in accordance with prescribed procedure, giving in charity a cow, some land, sesame seeds and gold etc. By adopting these measures the Lord of Serpents (Naga Raja) will be gratified and by his beneficence the person concerned will be blessed with a son and the lineage of his family will be prolonged
+Yogas for lack of a male issue as the curse of the father in his previous birth
+
+
+
+<a id="chapter-083-p0010"></a>
+
+## 31-33: To get deliverance form the curse of the father the remedial measures are-
+
+Source: [chapter-083-p0010](../../passages/chapter-083-p0010.md), brihat.md lines 54860–54882.
+
+तद्दोषपरिहारार्थं गयाश्राद्धं च कारयेत् ।
+ब्राह्मणान् भोजयेदत्र अयुतं वा सहस्रकम् ॥ ३१॥
+अथवा कन्यादानं गोदानं च समाचरेत् ।
+एवं कृते पितुः शापान्मुच्यते नाऽत्र संशयः ॥ ३२॥
+वर्धते च कुलं तस्य पुत्रपौत्रदिभिः सदा ।
+ग्रहयोगवशादेवं फलं ब्रूयात् विचक्षणः ॥ ३३॥
+
+31-33: To get deliverance form the curse of the father the remedial measures are-
+
+(1) Performance of Shraddha at Gaya,
+
+(2) To feed ten thousand, one thousand or 100 Brahmins as one can afford,
+
+(3) Kanyadana (to perform the marriage of a girl)
+
+(4) Giving a cow in charity.
+
+By observing these remedial measures, the person concerned becomes free from the curse and the family lineage is prolonged by the birth of sons, grandsons etc.
+
+Important Note: In this chapter where the words 'child less-ness' and issue-less-ness' are used they should be interpreted to mean want of male issue because it is the male issue who by performing the last rites of his father and mother ensures eternal peace to their souls (सद्गति).
+
+Yogas for lack of male Issue as a result of the curse of the mother in the previous birth
+
+
+
+<a id="chapter-083-p0011"></a>
+
+## 34-50: A person will be without a male issue as a result or curse of the mother, if at birth-
+
+Source: [chapter-083-p0011](../../passages/chapter-083-p0011.md), brihat.md lines 54883–54958.
+
+पुत्रस्थानाधिपे चन्द्रे नीचे वा पापमध्यगे ।
+हिबुके पञ्चमे पापे मातृशापात् सुतक्षयः ॥ ३४॥
+लाभे मन्दसमायुक्ते मातृस्थाने शुभेतरे ।
+नीचे पञ्चमगे चन्द्रे मातृशापात् सुतक्षयः ॥ ३५॥
+पुत्रस्थानाधिपे दुःस्थे लग्नेशे नीचराशिगे ।
+चन्द्रे च पापसंयुक्ते मातृशापात् सुतक्षयः ॥ ३६॥
+पुत्रेशेऽष्टारिरिष्फेस्थे चन्द्रे पापांशसंगते ।
+लग्ने पुत्रे च पापाढ्ये मातृशापात् सुतक्षयः ॥ ३७॥
+पुत्रस्थानाधिपे चन्द्रे मन्दराहारसंयुते ।
+भाग्ये वा पुत्रभावे वा मातृशापात् सुतक्षयः ॥ ३८॥
+मातृस्थानाधिपे भौमे शनिराहुसमन्विते ।
+चन्द्रभानुयुते पुत्रे लग्ने वा सन्ततिक्षयः ॥ ३९॥
+
+<page_number>Page 802</page_number>
+
+लग्नात्मजेशौ शत्रुस्थौ रन्ध्रे मात्रधिपः स्थितः ।
+पितृनाशाधिपौ लग्ने मातृशापात् सुतक्षयः ॥ ४०॥
+षष्ठाष्टमेशौ लग्नस्थौ व्यये मात्रधिपः सुते ।
+चन्द्रजीवौ पापयुक्तौ मातृशापात् सुतक्षयः ॥ ४१॥
+पापमध्यगते लग्ने क्षीणे चन्द्रे च सप्तम ।
+मातृपुत्रे राहुमन्दौ मातृशापात् सुतक्षयः ॥ ४२॥
+नाशस्थानाधिपे पुत्रे पुत्रेशे नाशराशिगे ।
+चन्द्रमातृपती दुःस्थौ मातृशापात् सुतक्षयः ॥ ४३॥
+चन्द्रक्षेत्रे यदा लग्ने कुजराहुसमन्विते ।
+चन्द्रमन्दौ पुत्रसंस्थौ मातृशापात् सुतक्षयः ॥ ४४॥
+लग्ने पुत्रे मृतौ रिष्फे कुजो राहू रविः शनिः ।
+मातृलग्नाधिपौ दुःस्थौ मातृशापात् सुतक्षयः ॥ ४५॥
+नाशस्थानं गते जीवे कुजराहुसमन्विते ।
+पुत्रस्थानौ मन्दचन्द्रौ मातृशापात् सुतक्षयः ॥ ४६॥
+एवं योगं बुधैर्दृष्ट्वा विज्ञेया त्वनपत्यता ।
+ततः सन्तानरक्षार्थं कर्त्तव्या शान्तिरुत्तमा ॥ ४७॥
+सेतुस्नानं प्रकर्त्तव्यं गायत्रीलक्षसंख्यका ।
+रौप्यपात्रं पयः पीत्वा ग्रहदानं प्रयत्नतः ॥ ४८॥
+ब्राह्मणान् भोजयेत्तद्वदश्वत्थस्य प्रदक्षिणम् ।
+कर्त्तव्यं भक्तियुक्तेन चाष्टोत्तरसहस्रकम् ॥ ४९॥
+एवं कृते महादेवि शापान्मोक्षो भविष्यति ।
+सुपुत्रं लभते पश्चात् कुलवृद्धिश्च जायते ॥ ५०॥
+
+34-50: A person will be without a male issue as a result or curse of the mother, if at birth-
+
+(1) The Moon as lord of the 5<sup>th</sup> is in her sign of debilitation or is hemmed in between malefic and the 4<sup>th</sup> and the 5<sup>th</sup> are occupied by malefic,
+
+(2) Saturn is in the 11<sup>th</sup>, the 4<sup>th</sup> is occupied by malefic and the Moon is posited in 5<sup>th</sup> in her Sign of debilitation,
+
+(3) The lord or the 5<sup>th</sup> is in the 6<sup>th</sup>, the 8<sup>th</sup> or the 12<sup>th</sup> the lord of the Ascendant is in his sign of debilitation and the Moon is associated with malefic,
+
+(4) The lord of the 5<sup>th</sup> is in the 8<sup>th</sup>, the 6<sup>th</sup> or the 12<sup>th</sup>, the Moon is in a malefic Navamsha and there are malefic in the Ascendant and the 5<sup>th</sup>,
+
+(5) The lord of the 5<sup>th</sup> and the Moon associated with Saturn, Rahu and Mars; are in the 5<sup>th</sup> or the 9<sup>th</sup>,
+
+<page_number>Page 803</page_number>
+
+(6) Mars as lord of the 4th is associated with Saturn and Rahu, and the 5th and the Ascendant are occupied by the Sun and the Moon respectively,
+
+(7) The lords of the Ascendant and the 5th are in the 6th, the lord or the 4th is in the 8th and the Ascendant is occupied by the lord of 8th and the 10th,
+
+(8) The Ascendant is occupied by the lords of the 6th and the 8th, the lord of the 4th is in the 12th and the Moon and Jupiter associated with malefic, are in the 5th,
+
+(9) The Ascendant is hemmed in between malefic, waning Moon is in the 7th and the 4th and the 5th are occupied by Rahu and Saturn respectively,
+
+(10) There is exchange of houses between lords of the 5th and the 8th and the lord of the 4th and the Moon or in the 6th, the 8th or the 12th,
+
+(11) The Cancer Ascendant is occupied by Mars and Rahu and the Moon and Saturn are in the 5th,
+
+(12) Mars, Rahu, the Sun and Saturn are in the Ascendant, the 5th, the 8th and the 12th respectively and the lords of the Ascendant and the 4th are in the 6th, the 8th or the 12th,
+
+(13) Mars, Rahu and Jupiter are in the 8th and Saturn and the Moon are in the 5th.
+
+**Remedial measures**
+
+For release from this curse and to beget a male issue, the person concerned should take bath in the sea with bridge of rocks between India and Sri Lanka(सेतुबन्ध), recite one lakh Gayatri mantras, give in charity things connected with evil planets, feed Brahmins and go around a pipal tree 1008 times.
+
+By performing these remedial measures, he will not -only beget a son, the lineage of family will also be prolonged.
+
+**Yogas for lack of male Issue as result of the curse of the brother in the previous birth**
+
+
+
+<a id="chapter-083-p0013"></a>
+
+## 62-64: The person concerned will, without doubt, get release from the curse, will be blessed with a son and the prolongation of his family lineage will be ensured if the following 
+
+Source: [chapter-083-p0013](../../passages/chapter-083-p0013.md), brihat.md lines 55010–55035.
+
+भ्रातृशापविमोक्षार्थं वंशस्य श्रवणं हरेः ।
+
+चान्द्रायणं चरेत् पश्चात् कावेर्यां विष्णुसन्निधौ ॥ ६२॥
+
+अश्वत्थस्थापनं कुर्याद् दशधेनूंश्च दापयेत् ।
+
+पत्नीहस्तेन पुत्रेच्छुभूमिं दद्यात् फलान्विताम् ॥ ६३॥
+
+Page 805
+<page_number>805</page_number>
+
+एवं यः कुरुते भक्त्या धर्मपत्न्या समन्वितः ।
+ध्रुवं तस्य भवेत् पुत्रः कुलवृद्धिश्च जायते ॥ ६४॥
+
+62-64: The person concerned will, without doubt, get release from the curse, will be blessed with a son and the prolongation of his family lineage will be ensured if the following remedial measures are adopted-
+
+(1) He should observe the Chandra Yana fast after listening to Haribansa Purana,
+
+(2) He should plant a sapling of pipal in front of Saligram (शालीग्राम) on the banks of the Caveri River or on the Ganges or Mahanadi and offer prayers to it,
+
+(3) He should give 10 cows in charity through his wife,
+
+(4) He should give in charity land with mango trees planted on it.
+
+Yoga for lack of male Issue as a result of the curse of maternal uncle in the previous birth
+
+
+
+<a id="chapter-083-p0017"></a>
+
+## 79-81: To obtain relief from the evil effects of the above yogas the remedial measures are-
+
+Source: [chapter-083-p0017](../../passages/chapter-083-p0017.md), brihat.md lines 55109–55130.
+
+तस्य दोषस्य शान्त्यर्थं कुर्याच्चान्द्रायणं नरः ।
+
+ब्रह्मकृच्छ्रत्रयं कृत्वा धेनुं दद्यात् सदक्षिणाम् ॥ ७९॥
+
+पञ्चरत्नानि देयानि सुवर्णसहितानि च ।
+
+ब्राह्मणान् भोजयेत् पश्चाद्यथाशक्ति द्विजोत्तम ॥ ८०॥
+
+एवं कृते तु सत्पुत्रं लभते नाऽत्र संशयः ।
+
+मुक्तशापो विशुद्धात्मा स नरः सुखमेधते ॥ ८१॥
+
+79-81: To obtain relief from the evil effects of the above yogas the remedial measures are-
+
+(1) To observe Chandra Yana fast and to do penance three times and
+
+(2) To give in charity a cow and five gems with gold after feeding Brahmins according to one's means and giving them presents in cash (दक्षिणा).
+
+Then the person will be released from the curse and will be endowed with happiness after performing the above remedial measures.
+
+Yogas for lack of male issue as a result of the curse or the wife in the previous birth
+
+
+
+<a id="chapter-083-p0018"></a>
+
+## 82-92: A person does not beget a male issue, as a result of the curse of the wife, if at birth -
+
+Source: [chapter-083-p0018](../../passages/chapter-083-p0018.md), brihat.md lines 55131–55194.
+
+दारेशे पुत्रभावस्थे दारेशस्यांशपे शनौ ।
+पुत्रेशे नाशराशिस्थे पत्नीशापात् सुतक्षयः ॥ ८२॥
+नाशसंस्थे कलत्रेशे पुत्रेशे नाशराशिगे ।
+कारके पापसंयुक्ते पत्नीशापात् सुतक्षयः ॥ ८३॥
+पुत्रस्थानगते शुक्रे कामपे रन्ध्रमाश्रिते ।
+कारके पापसंयुक्ते पत्नीशापात् सुतक्षयः ॥ ८४॥
+कुटुम्बे पापसंयुक्ते कामपे नाशराशिगे ।
+पुत्रे पापग्रहैर्युक्ते पत्नीशापात् सुतक्षयः ॥ ८५॥
+भाग्यस्थानगते शुक्रे दारेशे नाशराशिगे ।
+लग्ने सुते च पापढ्ये पत्नीशापात् सुतक्षयः ॥ ८६॥
+भाग्यस्थानाधिपे शुक्रे पुत्रेशे शत्रुराशिगे ।
+गुरुलग्नेशदारेशा दुःस्थाश्चेत् सन्ततिक्षयः ॥ ८७॥
+पुत्रस्थाने भृगुक्षेत्रे राहुचन्द्रसमन्विते ।
+व्यये लग्ने धने पापे पत्नीशापात् सुतक्षयः ॥ ८८॥
+
+Page 808
+
+सप्तमे मन्दशुक्रौ च रन्ध्रेशे पुत्रभे रवौ ।
+लग्ने राहुसमायुक्ते पत्नीशापात् सुतक्षयः ॥ ८९॥
+धने कुजे व्यये जीवे पुत्रस्थे भृगुनन्दने ।
+शनिराहुयुते दृष्टे पत्नीशापात् सुतक्षयः ॥ ९०॥
+नाशस्थौ वित्तदारेशौ पुत्रे लग्ने कुजे शनौ ।
+कारके पापसंयुक्ते पत्नीशापात् सुतक्षयः ॥ ९१॥
+लग्नपञ्चमभाग्यस्था राहुमन्दकुजाः क्रमात् ।
+रन्ध्रस्थौ पुत्रदारेशौ पत्नीशापात् सुतक्षयः ॥ ९२॥
+
+82-92: A person does not beget a male issue, as a result of the curse of the wife, if at birth -
+
+(1) The lord of the Ascendant is in the 5th, Saturn is in the Navamsha of the lord of the 7th and the lord of the 5th is in the 8th,
+
+(2) The lord of the 7th is in the 8th, the lord of the 12th is in the 5th and Jupiter is associated with a malefic,
+
+(3) Venus is in the 5th, the lord of the 7th is in, he 8th and the 5th is occupied by a malefic,
+
+(4) The 2nd and the 5th are occupied by a malefic and the lord of the 7th is in the 8th,
+
+(5) Venus is in the 9th, the lord of the 7th is in the 8th and the Ascendant and the 5th are occupied by malefics,
+
+(6) Venus is lord of the 9th, lord of the 5th is an inimical sign and the lord of the Ascendant and 7th and Jupiter are in the 6th, the 8th or the 12th,
+
+(7) The 5th is Taurus or Libra occupied by the Sun and the Moon and the 12th; the Ascendant and the 2nd are occupied by malefic,
+
+(8) Saturn and Venus are in the 7th, the lord of the 8th is in the 5th and the Ascendant is occupied by the Sun and Rahu,
+
+(9) Mars occupies the 2nd, Jupiter is in the 12th and the Venus and Rahu are in the 5th,
+
+(10) The lords of the 2nd and the 7th are in the 8th, Mars and Saturn occupy the 5th and the Ascendant respectively and Jupiter is associated with a malefic, and
+
+(11) Rahu is in the Ascendant, Saturn is in the 5th, Mara is in the 9th and the lords of the 5th and the 7th are in the 8th.
+Remedial measures
+
+शापमुक्त्यै च कन्यायां सत्यां तद्दानमाचरेत् ।
+कन्याभावे च श्रीविष्णुमूर्ति लक्ष्मीसमन्विताम् ॥ ९३॥
+दद्यात् स्वर्णमयीं विप्र दशधेनुसमन्विताम् ।
+शय्यां च भूषणं वस्त्रं दम्पतिभ्यां द्विजन्मनाम् ॥ ९४॥
+
+Page 809
+
+93—94: The person concerned gets release from the curse and is blessed with a son if he performs the marriage of an unmarried girl (Kanyadana), or if such a girl is not available a gold idol of the Lakshminara Yana fertile cow, a bed, ornaments and garments to a Brahmin couple.
+
+Notes: According to our view 'Kanyadana' does not mean giving a girl in charity but helping in the performance of the marriage of an unmarried girl not his own daughter.
+
+Yogas for lack of male issue as a result of the curse or a departed soul
+
+
+
+<a id="chapter-083-p0020"></a>
+
+## 106-108: The person concerned gets release from the curse and is blessed with a son if he undertakes the following remedial measures-
+
+Source: [chapter-083-p0020](../../passages/chapter-083-p0020.md), brihat.md lines 55240–55286.
+
+अस्य दोषस्य शान्त्यर्थं गयाश्राद्धं समाचरेत् ।
+कुर्याद्रुद्राभिषेकञ्च ब्रह्ममूर्ति प्रदापयेत् ॥ १०६॥
+धेनुं रजतपात्रं च तथा नीलमणिं द्विज ।
+ब्राह्मणान् भोजयेत् पश्चात् तेभ्यश्च दक्षिणां दिशेत् ॥ १०७॥
+एवं कृते मनुष्यस्य शापमोक्षा प्रजायते ।
+पुत्रोत्पत्तिर्भवेत्तस्य कुलवृद्धिश्च जायते ॥ १०८॥
+
+106-108: The person concerned gets release from the curse and is blessed with a son if he undertakes the following remedial measures-
+
+(I) Performance of a Pinda Dana (पिण्ड दान)
+
+(2) Rudra Abhishek (रुद्र अभिषेक)
+
+(3) Giving in charity a gold idol of Brahma, a cow, a vessel made of silver and a neelamani (नीलमणी)
+
+(4) Feeding Brahmins and giving them presents in cash (दक्षिणा).
+
+Remedial measures for male issue as a result of malevolence of planets at birth
+
+तथा ज्ञशुक्रजे दोषे पुत्राप्तिः शम्भुपूजनात् ।
+जीवचन्द्रकृते विप्र मन्त्रयन्त्रौषधादितः ॥ १०९॥
+राहुजे कन्यकादानात् सूर्यजे हरिकीर्तनात् ।
+गोदानात् केतुजे दोषे रुद्रजापात् कुजाऽर्किजे ॥ ११०॥
+सर्वदोषविनाशाय शुभसन्तानलब्धये ।
+
+Page 811
+<page_number>811</page_number>
+
+# हरिवंशकथा भक्त्या श्रोतव्या विधिना द्विज ॥ १११॥
+
+109- 111. If a person is deprived of a male issue as a result of malevolence of planets at birth, he will be blessed with a son if he undertakes the following remedial measures-
+
+(1) Worshipping lord Shiva if the harm is as a result of the malevolence of Mercury and Venus,
+
+(2) Reciting of Santan Gopal mantra, wearing and worshipping appropriate yantra and taking suitable medicines, if the childlessness is a result of the malevolence of Jupiter and the Moon,
+
+(3) Kanyadana if the childlessness is due to malevolence of Rahu,
+
+(4) Worshipping of lord Vishnu if it is due to malevolence of the Sun,
+
+(5) Rudriya Japa if it is due to the malevolence of Mars and Saturn,
+
+Listening with devotion to Haribansh Purana removes all kinds of blemishes (दोष) and blesses the person concerned with a son.
+
+Page 812
+<page_number>812</page_number>
+
+
+
+<a id="chapter-084-p0003"></a>
+
+## 2. The Sage replied-I have already described the names and characteristic features and qualities of the planets. Joys and sorrows of all the creatures in the world are dependent on
+
+Source: [chapter-084-p0003](../../passages/chapter-084-p0003.md), brihat.md lines 55296–55300.
+
+ग्रहा सूर्यादयः पूर्वं मया प्रोक्ता द्विजोत्तम ।
+जगत्यां सर्वजन्तूनां तदधीनं सुखाऽसुखम् ॥ २॥
+
+2. The Sage replied-I have already described the names and characteristic features and qualities of the planets. Joys and sorrows of all the creatures in the world are dependent on these planets. Therefore, persons desirous o, peace, wealth and prosperity, rainfall, good health and longevity, should worship the planets (by prayers, recitation of mantras, charity etc.).
+
+
+
+<a id="chapter-084-p0019"></a>
+
+## 25. To appease the Sun and other planets the things to be given in charity are (1) cow with calf, (2) conch, (3) bullock (4) gold, (5) robes, (6) horse, (7) black cow, (8) weapons 
+
+Source: [chapter-084-p0019](../../passages/chapter-084-p0019.md), brihat.md lines 55458–55464.
+
+<page_number>Page 816</page_number>
+
+धेनुः शङ्खस्तथाऽनड्वान् हेम वासो हयः क्रमात् ।
+कृष्णा गौरायसं छाग एता रव्यादिदक्षिणाः ॥ २५॥
+
+25. To appease the Sun and other planets the things to be given in charity are (1) cow with calf, (2) conch, (3) bullock (4) gold, (5) robes, (6) horse, (7) black cow, (8) weapons made of iron and (9) goat, respectively.
+
+
+
+<a id="chapter-086-p0002"></a>
+
+## 1-9. The Sage Parāśara said-O Maitreya! The person born on Amavasya is always poverty stricken. It is therefore essential to adopt remedial measures to obtain relief from the evil 
+
+Source: [chapter-086-p0002](../../passages/chapter-086-p0002.md), brihat.md lines 55496–55526.
+
+मैत्रेय दर्शजातानां मातापित्रोर्दरिद्रता ।
+तद्दोषपरिहाराय शान्तिं कुर्याद् विचक्षणः ॥ १॥
+कलशस्थापनं कृत्वा प्रथमं विधिपूर्वकम् ।
+उदुम्बरटाश्वत्थचूतानां पल्लवांस्तथा ॥ २॥
+सनिम्बानां च मूलनि त्वचस्तत्र विनिक्षिपेत् ।
+पंचरत्नानि निक्षिप्य वस्त्रयुग्मेन चेष्टयेत् ॥ ३॥
+सर्वे समुद्र इति चाऽपोहिष्ठादित्र्यृचेन च ।
+आमन्त्र्य कलशे तच्च स्थापयेद् वह्निकोणके ॥ ४॥
+दर्शस्य देवयोश्चाऽथ चन्द्रभास्करयोः क्रमात् ।
+प्रतिमां स्वर्णजां नित्यं राजतीं ताम्रजां तथा ॥ ५॥
+आप्यायस्वेति मन्त्रेनऽ सविता पश्चात्तमेव च ।
+उपचारैः समाराध्य ततो होमं समाचरेत् ॥ ६॥
+समिधश्च चरुं विद्वान् क्रमेण जुहुयात् व्रती ।
+भक्त्या सवितृमन्त्रेण सोमो धेनुश्च मन्त्रतः ॥ ७॥
+अष्टोत्तरशतं वापि अष्टविंशतिरेव वा ।
+अभिषेकं तथा कुर्यात् दम्पत्योश्च सुपुत्रयोः ॥ ८॥
+हिरण्यं रजतं चैव कृष्णधेनुश्च दक्षिणा ।
+ब्राह्मणान् भोजयेत् शक्त्या ततः क्षेममवाप्नुयात् ॥ ९॥
+
+1-9. The Sage Parāśara said-O Maitreya! The person born on Amavasya is always poverty stricken. It is therefore essential to adopt remedial measures to obtain relief from the evil effects of such births, which are as follows -
+
+Take a Kalash (कलश water vessel) and then put in it fresh leaves of Goolar (a wild fig) Vata (banyan), pipal, mango and neema (Margo) trees and cover it with two pieces of cloth.
+
+Then install the Kalash in the South West direction after reciting (सर्वे समुद्रा), etc., and (आपो हिष्ठा), etc., mantras. Then worship the idols of the Sun and the Moon
+
+<page_number>Page 819</page_number>
+
+ruling deities of Amavasya made of gold and silver mixed with copper respectively by recitation of (आप्यायस्व), mantras etc., for the Sun and (सविता) etc., mantras etc., for the Moon 16 or 5 times. Thereafter perform Havana with 108 or 28 oblations of the mixture of prescribed fuels(समिधा)and cooked food (चरु) with recitation of mantras of the Sun and the Moo Later sprinkle the water on child born and his parents and offer in charity gold, silver and a black cow together with feeding the Brahmins according to one's means. By performing these remedial rites, the child born gains freedom and protection from the evil effects of the birth on Amavasya.
+
+Page <page_number>820</page_number>
+
+
+
+<a id="chapter-092-p0007"></a>
+
+## 6-8: Now I will tell you the remedial measures to be adopted to release the child born during gandanta from its evil effects. The father should see the child born only on the morni
+
+Source: [chapter-092-p0007](../../passages/chapter-092-p0007.md), brihat.md lines 55874–55892.
+
+Page 833
+
+अथ गण्डान्तजातस्य शिशोः शान्तिविधिं ब्रुवे ।
+गण्डान्तकालजातस्य सूतकान्त्यदिने पिता ॥ ६॥
+शान्तिंशुभेऽह्नि वा कुर्यात् पश्येत् तावन्न तं शिशुम् ।
+वृषभं तिथिगण्डान्ते नक्षत्रे धेनुमेव च ॥ ७॥
+काञ्चनं लग्नगण्डान्ते दद्यात्तद्दोषप्रशान्तये ।
+आद्यभागे प्रजातस्य पितुश्चाप्यभिषेचनम् ॥ ८॥
+
+6-8: Now I will tell you the remedial measures to be adopted to release the child born during gandanta from its evil effects. The father should see the child born only on the morning next to the end of the days of Sutaka (सूतक) or on any auspicious day after the performance of the remedial measures. The remedial measures are-
+
+(1) Giving a bullock in charity, in the case of Tithi Gandanta.
+
+(2) Giving a cow with calf in charity in the case of Nakshatra gandanta.
+
+(3) Giving gold in charity in the case of Lagna Gandanta.
+
+(4) Performing Abhiseka (अभिषेक) of the child along with father if the birth is in the first part of gandanta and along with mother if the birth is in the second part of gandanta.
+
+
+
+<a id="chapter-094-p0004"></a>
+
+## 7. In case the performance of remedial sites described above is beyond the means of any person, he should give a cow in charily. This will also appease the deities and promote reli
+
+Source: [chapter-094-p0004](../../passages/chapter-094-p0004.md), brihat.md lines 56033–56040.
+
+Page 839
+<page_number>839</page_number>
+
+अथ वा शक्त्यभावे तु कुर्याद् गोदानमेव हि ।
+यतः समस्तभूदानाद् गोदानमतिरिच्यते ॥ ७॥
+
+7. In case the performance of remedial sites described above is beyond the means of any person, he should give a cow in charily. This will also appease the deities and promote relief from the evil effect, of the Gandanta. Because the giving a cow in charity has been considered superior remedial measure than giving in charity all the lands belonging to a person.
+
+
+
+<a id="chapter-094-p0005"></a>
+
+## 8-9. According to prescribed remedial measures, 3 cows, are to be given in charity in the case of Jyeshtha Moola and Ashlesha, Makha gandantas, 2 cows in Relief Ashwini gandantas a
+
+Source: [chapter-094-p0005](../../passages/chapter-094-p0005.md), brihat.md lines 56041–56047.
+
+मूलेन्द्राहिमघागण्डजाते दद्याद् गवां त्रयम् ।
+गोयुग्मं पौष्णदास्रोत्थे गण्डान्ते च द्विजन्मने ॥ ८॥
+अन्यगण्डे च दुर्योगे गामेकां हि प्रदापयेत् ।
+गोरभावे च विप्राय दद्यात् तन्मूल्यमेव हि ॥ ९॥
+
+8-9. According to prescribed remedial measures, 3 cows, are to be given in charity in the case of Jyeshtha Moola and Ashlesha, Makha gandantas, 2 cows in Relief Ashwini gandantas and 1 cow in other gandantas or in any inauspicious Yoga. If cow or cows are not available, their actual value should be given in cash to a Brahmin.
+
+
+
+<a id="chapter-094-p0006"></a>
+
+## 10. A girl born in Jyeshtha Nakshatra destroys (is the cause of death of) the elder brother of her husband and a girl born in fourth quarter of Visakha Nakshatra destroys (is the c
+
+Source: [chapter-094-p0006](../../passages/chapter-094-p0006.md), brihat.md lines 56048–56052.
+
+ज्येष्ठनक्षत्रजा कन्या विनिहन्ति धवाग्रजम् ।
+विशाखान्त्यपदोत्पन्ना कन्या देवरघातिनी ॥ १०॥
+
+10. A girl born in Jyeshtha Nakshatra destroys (is the cause of death of) the elder brother of her husband and a girl born in fourth quarter of Visakha Nakshatra destroys (is the cause or death of) her husband's younger brother. Therefore, a cow should be given in charity at the time of the marriage of such girls to wipe out the aforesaid evil effects.
+
+
+

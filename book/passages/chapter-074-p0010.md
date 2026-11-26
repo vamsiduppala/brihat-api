@@ -1,0 +1,74 @@
+<table>
+  <thead>
+    <tr>
+        <th> </th>
+        <th>SN</th>
+        <th>MN</th>
+        <th>MRS</th>
+        <th>MCY</th>
+        <th>JUP</th>
+        <th>VEN</th>
+        <th>SAT</th>
+        <th>RH</th>
+        <th>KT</th>
+        <th> </th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Rashi</td>
+        <td>9</td>
+        <td>2</td>
+        <td>1</td>
+        <td>10</td>
+        <td>10</td>
+        <td>10</td>
+        <td>7</td>
+        <td>2</td>
+        <td>8</td>
+        <td>Sign</td>
+    </tr>
+    <tr>
+        <td>Amsa</td>
+        <td>29</td>
+        <td>6</td>
+        <td>0</td>
+        <td>13</td>
+        <td>13</td>
+        <td>20</td>
+        <td>13</td>
+        <td>13</td>
+        <td>13</td>
+        <td>Degree</td>
+    </tr>
+    <tr>
+        <td>Kala</td>
+        <td>16</td>
+        <td>22</td>
+        <td>56</td>
+        <td>9</td>
+        <td>41</td>
+        <td>4</td>
+        <td>24</td>
+        <td>55</td>
+        <td>55</td>
+        <td>Minute</td>
+    </tr>
+    <tr>
+        <td>Vikala</td>
+        <td>53</td>
+        <td>58</td>
+        <td>20</td>
+        <td>25</td>
+        <td>18</td>
+        <td>2</td>
+        <td>27</td>
+        <td>24</td>
+        <td>24</td>
+        <td>Second</td>
+    </tr>
+  </tbody>
+</table>
+
+Longitudes of houses (Bhava Spast)
+

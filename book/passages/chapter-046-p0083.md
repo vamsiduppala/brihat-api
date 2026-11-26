@@ -1,0 +1,35 @@
+<table>
+  <thead>
+    <tr>
+        <th>Ari<br/>es</th>
+        <th>Tau<br/>rus</th>
+        <th>Ge<br/>mini</th>
+        <th>Can<br/>cer</th>
+        <th>Le<br/>o</th>
+        <th>Vir<br/>go</th>
+        <th>Lib<br/>ra</th>
+        <th>Scor<br/>pio</th>
+        <th>Sagitt<br/>arius</th>
+        <th>Capri<br/>corn</th>
+        <th>Aqua<br/>rius</th>
+        <th>Pisc<br/>es</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>100</td>
+        <td>85</td>
+        <td>83</td>
+        <td>86</td>
+        <td>100</td>
+        <td>85</td>
+        <td>83</td>
+        <td>86</td>
+        <td>100</td>
+        <td>85</td>
+        <td>83</td>
+        <td>86</td>
+    </tr>
+  </tbody>
+</table>
+

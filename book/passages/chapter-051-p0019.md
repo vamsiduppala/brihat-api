@@ -1,0 +1,33 @@
+<table>
+  <thead>
+    <tr>
+        <th>Rashi</th>
+        <th>Aquarius</th>
+        <th>Cancer</th>
+        <th>Sagittarius</th>
+        <th>Taurus</th>
+        <th>Libra</th>
+        <th>Pisces</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+        <td>Y</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+        <td>0</td>
+    </tr>
+    <tr>
+        <td>M</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+        <td>8</td>
+    </tr>
+  </tbody>
+</table>
