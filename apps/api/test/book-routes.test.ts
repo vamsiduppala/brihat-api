@@ -35,9 +35,6 @@ describe('complete book HTTP access',()=>{
   it('serves full source through every existing answer entry point without birth or a key',async()=>{
     const question='Quote chapter 83 from brihat';
     const expected=getChapter(83)!.text;
-    const ai=await app.inject({method:'POST',url:'/ai/answer',payload:{question}});
-    expect(ai.statusCode).toBe(200);
-    expect(ai.json().sections.map((s:any)=>s.body.join('')).join('')).toBe(expected);
     const mentor=await app.inject({method:'POST',url:'/mentor/chat',payload:{messages:[{role:'user',text:question}]}});
     expect(mentor.statusCode).toBe(200);
     expect(mentor.json().sources.results.map((p:any)=>p.text).join('')).toBe(expected);

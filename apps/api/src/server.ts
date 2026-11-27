@@ -30,8 +30,6 @@ import { runMentorTurn, sourceMentorReply, type ChatTurn } from './mentor/chat.j
 import { isBookQuestion, bookSourceAnswer } from './ai/sourceQuestion.js';
 import { registerBphsRoutes } from './routes/bphs.js';
 import { registerBookRoutes, registerBookProvenance } from './routes/book.js';
-import { route, routerReady, initRouter } from './ai/router.js';
-import { planAnswer } from './ai/planner.js';
 import { buildFullReport } from './report/index.js';
 import { geocode } from './geocode.js';
 import { installGetBridge } from './getBridge.js';
@@ -1421,31 +1419,6 @@ export function buildServer() {
     return buildKundaliReading(b as KundaliInput);
   });
 
-  // ── Local semantic routing ────────────────────────────────────────────────
-  //
-  // A 25 MB sentence encoder, in this process, free and offline after first download. It
-  // classifies a question against our OWN descriptions of the areas, question shapes and
-  // pointers. It never generates text, so it cannot invent a fact — every word a reader sees
-  // still comes from the corpus or from a computed number.
-  app.post('/ai/route', async (req, reply) => {
-    const body = req.body as { question?: unknown } | undefined;
-    const q = typeof body?.question === 'string' ? body.question.trim() : '';
-    if (q.length < 2) return reply.code(400).send({ error: 'question is required' });
-    try {
-      return await route(q);
-    } catch (e) {
-      // The model is an ENHANCEMENT, never a dependency. If it cannot load — no disk, no
-      // network on first run, an unsupported CPU — say so plainly and let the client fall
-      // back to its own matching rather than failing the request.
-      req.log.warn({ err: e }, 'semantic router unavailable');
-      return reply.code(503).send({
-        error: 'semantic router unavailable',
-        detail: e instanceof Error ? e.message : String(e),
-        model: false,
-      });
-    }
-  });
-
   /**
    * Birthplace lookup for anything the bundled list does not carry.
    *
@@ -1529,45 +1502,6 @@ export function buildServer() {
     }
   });
 
-  // The dynamic answer. Birth details in, a composed answer out — the model chooses which
-  // calculations run and in what order, and writes none of the words.
-  app.post('/ai/answer', async (req, reply) => {
-    const b = req.body as Record<string, unknown> | undefined;
-    const question = typeof b?.question === 'string' ? b.question.trim() : '';
-    const birth = b?.birth as Record<string, unknown> | undefined;
-    if (question.length < 2) return reply.code(400).send({ error: 'question is required' });
-    if (b?.mode === 'book' || isBookQuestion(question)) return bookSourceAnswer(question);
-    if (!birth || typeof birth.date !== 'string' || typeof birth.lat !== 'number'
-      || typeof birth.lng !== 'number' || typeof birth.tzOffsetMinutes !== 'number') {
-      return reply.code(400).send({
-        error: 'birth { date, time?, unknownTime, place, lat, lng, tzOffsetMinutes } is required',
-      });
-    }
-    try {
-      return await planAnswer({
-        question,
-        birth: birth as never,
-        now: typeof b?.now === 'string' ? b.now : undefined,
-        from: typeof b?.from === 'string' ? b.from : undefined,
-        to: typeof b?.to === 'string' ? b.to : undefined,
-        windowLabel: typeof b?.windowLabel === 'string' ? b.windowLabel : undefined,
-        subject: typeof b?.subject === 'string' ? b.subject : null,
-      });
-    } catch (e) {
-      req.log.warn({ err: e }, 'planner failed');
-      return reply.code(503).send({
-        error: 'planner unavailable',
-        detail: e instanceof Error ? e.message : String(e),
-      });
-    }
-  });
-
-  app.get('/ai/status', async () => ({
-    ready: routerReady(),
-    model: process.env.AI_MODEL ?? 'Xenova/all-MiniLM-L6-v2',
-    note: 'Downloads once (~25 MB) then runs entirely offline. Never generates text.',
-  }));
-
   // BPHS extraction programme routes (docs/BPHS_PROGRAMME.md) live in their own module —
   // the programme runs to 51 parts and this file is long enough already.
   registerBphsRoutes(app);
@@ -1650,11 +1584,6 @@ if (process.env.AURA_NO_LISTEN !== '1' && !process.env.VITEST) {
     .listen({ port, host: '0.0.0.0' })
     .then(() => {
       console.log(`aura knowledge API on http://localhost:${port}`);
-      // Warm the encoder in the background. The first question should not be the one that
-      // pays for the download.
-      initRouter()
-        .then(() => console.log('semantic router: ready'))
-        .catch((e) => console.log(`semantic router: unavailable (${e?.message ?? e})`));
       // Say it at boot rather than at the first question. A key added to .env after the
       // server started is a key the server has not read — `tsx watch` reloads on source
       // changes, not on .env, so this line is how you know which state you are in.

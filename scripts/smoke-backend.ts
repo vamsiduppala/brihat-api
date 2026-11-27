@@ -17,12 +17,5 @@ try{
     }
     checks.push({endpoint,status:response.status,passages:body.total??body.passageCount??body.sourcePassages?.length});
   }
-  const answer=await fetch(address+'/ai/answer',{method:'POST',headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({question:'Quote chapter 83 from brihat'})});
-  assert.equal(answer.status,200);
-  const body=await answer.json();
-  assert.equal(body.sourceMode,true);
-  assert.equal(body.sources.total,body.sources.returned);
-  checks.push({endpoint:'/ai/answer',status:answer.status,passages:body.sources.total,providerRequired:false});
   console.log(JSON.stringify({status:'passed',checks},null,2));
 }finally{await app.close();}

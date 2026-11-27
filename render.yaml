@@ -10,7 +10,7 @@ services:
     envVars:
       - key: PORT
         value: "10000"
-      # Optional: enables /mentor/chat, /ai/answer and /chat/start. Render asks for the value
+      # Optional: enables /mentor/chat and /chat/start. Render asks for the value
       # when the Blueprint is applied; leave it blank to skip.
       - key: GEMINI_API_KEY
         sync: false

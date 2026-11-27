@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Local Vedic-astrology knowledge API \u00e2\u20ac\u201d serves @aura/knowledge over HTTP for the Cosmic Mentor",
+  "description": "Local Vedic-astrology knowledge API â€” serves @aura/knowledge over HTTP for the Cosmic Mentor",
   "engines": {
     "node": ">=22.5.0"
   },
@@ -14,13 +14,12 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@aura/book": "*",
     "@aura/engine": "*",
     "@aura/knowledge": "*",
     "@google/genai": "^2.19.0",
-    "@huggingface/transformers": "^4.2.0",
     "fastify": "^5.1.0",
-    "tz-lookup": "^6.1.25",
-    "@aura/book": "*"
+    "tz-lookup": "^6.1.25"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

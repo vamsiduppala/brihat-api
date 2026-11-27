@@ -37,7 +37,9 @@ In that case it sits on `<path>/run`:
 - `apps/api/src/getBridge.ts`: new. Records each POST/PUT/DELETE route and registers its GET twin.
 - `apps/api/src/server.ts`: installs the bridge and adds `GET /routes`.
 - `packages/tokens`: new stand-in for `@vim/tokens`, which the original imports but does not include (the server could not start without it).
-- `apps/api/src/ai/router.ts`: the ONNX/transformers library is now loaded lazily, so a host without the native runtime still starts; only `/ai/route` returns 503.
+- Removed `/ai/route`, `/ai/answer` and `/ai/status`, with the local AI model behind them (`@huggingface/transformers` + ONNX runtime). It used ~250 MB of a 512 MB free instance. A chat assistant does that routing itself by calling the calculation endpoints directly.
+- `/report/full` builds in a worker thread, one at a time (a second request gets 429), so the server keeps answering during it.
+- `GET /diag`: build id, memory and CPU limits and usage, for checking a host.
 - `scripts/check-get-parity.mjs`: calls every converted route both ways and compares the responses.
 
 ## Check it
@@ -50,7 +52,7 @@ node scripts/check-get-parity.mjs http://localhost:8787
 
 ## Notes
 
-- `/mentor/chat`, `/ai/answer` and `/chat/start` need `GEMINI_API_KEY` in `apps/api/.env`.
+- `/mentor/chat` and `/chat/start` need `GEMINI_API_KEY` in `apps/api/.env`.
 - Passwords sent to `/auth/register`, `/auth/login` and `/auth/password` over GET end up in URLs and server logs. Use throwaway accounts only.
 - Accounts and profiles live in a local SQLite file, which free hosts usually wipe on restart.
 - Requires Node 22.5 or later (`node:sqlite`).
