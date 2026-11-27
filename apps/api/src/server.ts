@@ -9,6 +9,7 @@ import Fastify from 'fastify';
 import { getChatStatus, ackChat, updateChatStatus } from './chatBuffer.js';
 import { runServerAIPipeline, type HistoryTurn } from './geminiPipeline.js';
 import crypto from 'crypto';
+import { Worker } from 'node:worker_threads';
 import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -181,6 +182,28 @@ function buildKundaliReading(input: KundaliInput) {
     rajaYogas: rajaYogas(lagnaSign, signs),
     vipareeta: vipareetaYoga(lagnaSign, signs),
   };
+}
+
+/**
+ * Run buildFullReport in a worker thread so the event loop keeps serving other requests (and
+ * the host's health check) during the build. Under vitest, which cannot load a .ts worker,
+ * it runs inline as before.
+ */
+function buildReportOffThread(birth: unknown, opts: Record<string, unknown>): Promise<string> {
+  if (process.env.VITEST) {
+    return Promise.resolve(buildFullReport(birth as never, {
+      ...opts, now: typeof opts.now === 'string' ? new Date(opts.now) : undefined,
+    } as never));
+  }
+  return new Promise((resolveHtml, reject) => {
+    const worker = new Worker(new URL('./report/worker.ts', import.meta.url), { workerData: { birth, opts } });
+    worker.once('message', (m: { ok: boolean; html?: string; message?: string }) => {
+      if (m.ok) resolveHtml(m.html!); else reject(new Error(m.message));
+      void worker.terminate();
+    });
+    worker.once('error', reject);
+    worker.once('exit', (code) => { if (code !== 0) reject(new Error(`report worker exited with code ${code}`)); });
+  });
 }
 
 export function buildServer() {
@@ -1427,16 +1450,17 @@ export function buildServer() {
       }
     }
     try {
-      const html = buildFullReport(birth as never, {
-        now: typeof b?.now === 'string' ? new Date(b.now) : undefined,
+      const html = await buildReportOffThread(birth, {
+        now: typeof b?.now === 'string' ? b.now : undefined,
         backYears: (b?.backYears as number | undefined) ?? 5,
         forwardYears: (b?.forwardYears as number | undefined) ?? 5,
         electionDays: (b?.electionDays as number | undefined) ?? 92,
         name: typeof b?.name === 'string' ? b.name : undefined,
       });
+      // inline, not attachment: a chat assistant opening the GET URL should be shown the page.
       return reply
         .header('content-type', 'text/html; charset=utf-8')
-        .header('content-disposition', 'attachment; filename="full-chart-reading.html"')
+        .header('content-disposition', 'inline; filename="full-chart-reading.html"')
         .send(html);
     } catch (e) {
       req.log.error({ err: e }, 'report build failed');
