@@ -31,6 +31,7 @@ import { isBookQuestion, bookSourceAnswer } from './ai/sourceQuestion.js';
 import { registerBphsRoutes } from './routes/bphs.js';
 import { registerBookRoutes, registerBookProvenance } from './routes/book.js';
 import { buildFullReport } from './report/index.js';
+import { composeChart } from './report/facts.js';
 import { geocode } from './geocode.js';
 import { installGetBridge } from './getBridge.js';
 import type { MentorPlan } from './mentor/tools.js';
@@ -231,6 +232,90 @@ function buildReportOffThread(birth: unknown, opts: Record<string, unknown>): Pr
   });
 }
 
+/** Compact JSON for machine readers: numbers to 3 decimals, Maps as objects, no whitespace. */
+export function compactJson(value: unknown): string {
+  return JSON.stringify(value, (_k, v) => {
+    if (typeof v === 'number') return Number.isInteger(v) ? v : Math.round(v * 1000) / 1000;
+    if (v instanceof Map) return Object.fromEntries(v);
+    if (v instanceof Set) return [...v];
+    return v;
+  });
+}
+
+/** The report's HTML as plain text: headings and rows kept, markup dropped. */
+export function htmlToText(html: string): string {
+  return html
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, '')
+    .replace(/<h[1-6][^>]*>/gi, '\n\n## ').replace(/<\/h[1-6]>/gi, '\n')
+    .replace(/<\/(td|th)>\s*/gi, ' | ').replace(/<\/tr>/gi, '\n')
+    .replace(/<li[^>]*>/gi, '\n- ').replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<\/(p|div|section|table|ul|ol|blockquote|header|footer|aside|figure)>/gi, '\n')
+    .replace(/<[^>]+>/g, '')
+    .replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
+    .replace(/&quot;/g, '"').replace(/&#39;|&#x27;|&apos;/g, "'").replace(/&mdash;/g, '—').replace(/&ndash;/g, '–')
+    .replace(/&#(\d+);/g, (_m, d) => String.fromCodePoint(Number(d)))
+    .replace(/[ \t]+/g, ' ').replace(/ *\n */g, '\n').replace(/\| \n/g, '|\n').replace(/\n{3,}/g, '\n\n')
+    .trim();
+}
+
+/**
+ * Read birth details from a query in either form: flat (date=…&lat=…) or nested
+ * (birth.date=… or ?body={"birth":{…}}, which the GET bridge parses into `birth`).
+ * Accepts tzOffsetMinutes, or tz in hours (5.5).
+ */
+function birthFromQuery(q: Record<string, unknown>): { birth?: Record<string, unknown>; error?: string } {
+  let src = q as Record<string, unknown>;
+  if (typeof q.body === 'string') { try { const b = JSON.parse(q.body); src = (b.birth ?? b) as Record<string, unknown>; } catch { return { error: '?body= is not valid JSON' }; } }
+  const nested: Record<string, unknown> = {};
+  for (const [k, v] of Object.entries(q)) if (k.startsWith('birth.')) nested[k.slice(6)] = v;
+  if (Object.keys(nested).length) src = nested;
+  const num = (v: unknown) => (v === undefined || v === null || v === '' ? NaN : Number(v));
+  const date = String(src.date ?? '');
+  const time = src.time == null || src.time === '' ? undefined : String(src.time);
+  const lat = num(src.lat), lng = num(src.lng ?? src.lon);
+  const tzMin = src.tzOffsetMinutes != null ? num(src.tzOffsetMinutes) : num(src.tz) * 60;
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return { error: 'date=YYYY-MM-DD is required' };
+  if (time !== undefined && !/^\d{1,2}:\d{2}(:\d{2})?$/.test(time)) return { error: 'time must be HH:MM (24-hour), or omitted when unknown' };
+  if (!Number.isFinite(lat) || !Number.isFinite(lng)) return { error: 'lat and lng (decimal degrees) are required; use /geocode?q=<place> to look them up' };
+  if (!Number.isFinite(tzMin)) return { error: 'tzOffsetMinutes (e.g. 330) or tz in hours (e.g. 5.5) is required' };
+  return { birth: { date, time, unknownTime: time === undefined, place: String(src.place ?? ''), lat, lng, tzOffsetMinutes: tzMin } };
+}
+
+/**
+ * Small in-memory response cache for GET calculations. Every result here is a pure function of
+ * the URL (the clock-dependent routes take an explicit `now`, or are excluded), so a repeat
+ * call, the common case for a chat assistant re-asking, returns instantly instead of
+ * recomputing. Least-recently-used, bounded by entry count and total bytes.
+ */
+const CACHE_MAX_ENTRIES = Number(process.env.CACHE_MAX_ENTRIES ?? 500);
+const CACHE_MAX_BYTES = Number(process.env.CACHE_MAX_BYTES ?? 40 * 1024 * 1024);
+const cache = new Map<string, { body: string | Buffer; type: string; bytes: number }>();
+let cacheBytes = 0, cacheHits = 0, cacheMisses = 0;
+const UNCACHED = /^\/(auth|profile|account|mentor|chat|diag|health|routes|geocode)(\/|$|\?)/;
+function isCacheable(url: string): boolean {
+  if (UNCACHED.test(url) || /[?&]token=/.test(url)) return false;
+  // Routes whose answer depends on the current time are only cached when `now` is pinned.
+  if (/^\/(chart|report)/.test(url)) { try { return /now/.test(decodeURIComponent(url)); } catch { return false; } }
+  return true;
+}
+function cacheGet(key: string) {
+  const hit = cache.get(key);
+  if (hit) { cache.delete(key); cache.set(key, hit); cacheHits++; } else cacheMisses++;
+  return hit;
+}
+function cachePut(key: string, body: string | Buffer, type: string) {
+  const bytes = typeof body === 'string' ? Buffer.byteLength(body) : body.length;
+  if (bytes > CACHE_MAX_BYTES / 4) return;
+  const old = cache.get(key);
+  if (old) { cacheBytes -= old.bytes; cache.delete(key); }
+  cache.set(key, { body, type, bytes });
+  cacheBytes += bytes;
+  for (const [k, v] of cache) {
+    if (cache.size <= CACHE_MAX_ENTRIES && cacheBytes <= CACHE_MAX_BYTES) break;
+    cache.delete(k); cacheBytes -= v.bytes;
+  }
+}
+
 /** Container facts for diagnosing a host: cgroup v2 limits/usage, with v1 fallbacks. */
 function readDiag() {
   const rd = (p: string): string | null => { try { return readFileSync(p, 'utf8').trim(); } catch { return null; } };
@@ -244,6 +329,7 @@ function readDiag() {
     cpus: osCpus().length,
     reportsRunning,
     reportWorkerHeapMB: REPORT_WORKER_HEAP_MB,
+    cache: { entries: cache.size, MB: Math.round(cacheBytes / 10485.76) / 100, hits: cacheHits, misses: cacheMisses },
     processMB: { rss: mb(mu.rss), rssPeak: Math.round(rssPeakMB), heapUsed: mb(mu.heapUsed), heapTotal: mb(mu.heapTotal), external: mb(mu.external) },
     cgroup: {
       memoryMaxMB: toMB(rd('/sys/fs/cgroup/memory.max') ?? rd('/sys/fs/cgroup/memory/memory.limit_in_bytes')),
@@ -275,8 +361,43 @@ export function buildServer() {
     if (req.method === 'OPTIONS') reply.send();
   });
 
+  // Response cache (see isCacheable): serve repeats from memory, store fresh 200s.
+  app.addHook('onRequest', async (req, reply) => {
+    if (req.method !== 'GET' || !isCacheable(req.url)) return;
+    const hit = cacheGet(req.url);
+    if (hit) return reply.header('content-type', hit.type).header('x-cache', 'HIT').send(hit.body);
+  });
+  app.addHook('onSend', async (req, reply, payload) => {
+    if (req.method === 'GET' && reply.statusCode === 200 && reply.getHeader('x-cache') !== 'HIT'
+      && isCacheable(req.url) && (typeof payload === 'string' || Buffer.isBuffer(payload))) {
+      cachePut(req.url, payload, String(reply.getHeader('content-type') ?? 'application/json'));
+      reply.header('x-cache', 'MISS');
+    }
+    return payload;
+  });
+
   app.get('/health', async () => ({ ok: true, service: 'aura-knowledge', version: '0.1.0' }));
   app.get('/diag', async () => readDiag());
+
+  /**
+   * The whole computed chart from birth details, as compact raw JSON: the starting point for
+   * an AI assistant. Planet positions, signs, houses, nakshatras, dignities, strengths, vargas,
+   * yogas, ashtakavarga, dashas and the rest of the composed facts, in one call (~1 s).
+   *   /chart?date=1997-04-11&time=20:55&lat=17.6868&lng=83.2185&tz=5.5[&place=…][&now=ISO]
+   */
+  app.get('/chart', async (req, reply) => {
+    const q = (req.query ?? {}) as Record<string, unknown>;
+    const { birth, error } = birthFromQuery(q);
+    if (!birth) return reply.code(400).send({ error, example: '/chart?date=1997-04-11&time=20:55&lat=17.6868&lng=83.2185&tz=5.5' });
+    const now = typeof q.now === 'string' && !Number.isNaN(Date.parse(q.now)) ? new Date(q.now) : new Date();
+    try {
+      const c = composeChart(birth as never, now);
+      return reply.header('content-type', 'application/json; charset=utf-8')
+        .send(compactJson({ now: now.toISOString(), chart: c.chart, facts: c.facts }));
+    } catch (e) {
+      return reply.code(500).send({ error: 'chart could not be computed', detail: e instanceof Error ? e.message : String(e) });
+    }
+  });
 
   // ── Mentor (§4.7) ───────────────────────────────────────────────────────────
   // Stateless on purpose: threads live on the device, so a signed-out user has a Mentor and
@@ -1483,11 +1604,14 @@ export function buildServer() {
         electionDays: (b?.electionDays as number | undefined) ?? 92,
         name: typeof b?.name === 'string' ? b.name : undefined,
       });
-      // inline, not attachment: a chat assistant opening the GET URL should be shown the page.
-      return reply
-        .header('content-type', 'text/html; charset=utf-8')
-        .header('content-disposition', 'inline; filename="full-chart-reading.html"')
-        .send(html);
+      // Plain text by default: the reader is an AI assistant, and markup is ~70% of the bytes.
+      // format=html returns the original styled document.
+      if (b?.format === 'html') {
+        return reply.header('content-type', 'text/html; charset=utf-8')
+          .header('content-disposition', 'inline; filename="full-chart-reading.html"')
+          .send(html);
+      }
+      return reply.header('content-type', 'text/plain; charset=utf-8').send(htmlToText(html));
     } catch (e) {
       if (e instanceof ReportBusy) {
         return reply.code(429).header('retry-after', '60').send({

@@ -9,7 +9,7 @@
   The GitHub token is asked for once (hidden typing) and stored encrypted with Windows DPAPI in
   %APPDATA%\brihat-deploy\github-token.xml. Only your Windows account on this PC can decrypt it.
 #>
-param([switch]$DryRun, [switch]$NoWait, [switch]$NoVerify, [switch]$ResetToken)
+param([switch]$DryRun, [switch]$NoWait, [switch]$NoVerify, [switch]$ResetToken, [switch]$SetHook)
 $ErrorActionPreference = 'Stop'
 
 $store = Join-Path $env:APPDATA 'brihat-deploy\github-token.xml'
@@ -25,6 +25,19 @@ if (-not (Test-Path $store)) {
 $secure = Import-Clixml -Path $store
 $plain = [Runtime.InteropServices.Marshal]::PtrToStringBSTR([Runtime.InteropServices.Marshal]::SecureStringToBSTR($secure))
 
+# Render Deploy Hook (Settings > Deploy Hook): stored the same way. Optional; set with -SetHook.
+$hookStore = Join-Path $env:APPDATA 'brihat-deploy\render-hook.xml'
+if ($SetHook) {
+  $h = Read-Host -AsSecureString 'Paste Render Deploy Hook URL (hidden)'
+  $h | Export-Clixml -Path $hookStore
+  Write-Host "Deploy hook stored encrypted at $hookStore"
+}
+$hookPlain = $null
+if (Test-Path $hookStore) {
+  $hs = Import-Clixml -Path $hookStore
+  $hookPlain = [Runtime.InteropServices.Marshal]::PtrToStringBSTR([Runtime.InteropServices.Marshal]::SecureStringToBSTR($hs))
+}
+
 $nodeArgs = @(Join-Path $PSScriptRoot 'scripts\deploy.mjs')
 if ($DryRun) { $nodeArgs += '--dry-run' }
 if ($NoWait) { $nodeArgs += '--no-wait' }
@@ -32,6 +45,10 @@ if ($NoVerify) { $nodeArgs += '--no-verify' }
 
 # The token lives only in this process's environment for the duration of the run.
 $env:GITHUB_TOKEN = $plain
+if ($hookPlain) { $env:RENDER_DEPLOY_HOOK = $hookPlain }
 try { & node @nodeArgs; $code = $LASTEXITCODE }
-finally { Remove-Item Env:GITHUB_TOKEN -ErrorAction SilentlyContinue; $plain = $null }
+finally {
+  Remove-Item Env:GITHUB_TOKEN, Env:RENDER_DEPLOY_HOOK -ErrorAction SilentlyContinue
+  $plain = $null; $hookPlain = $null
+}
 exit $code

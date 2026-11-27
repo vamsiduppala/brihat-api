@@ -43,7 +43,7 @@ console.log(`concurrent report: ${second.status} ${secondBody.slice(0, 90)}`);
 console.log(`/diag during report: ${healthOk} ok, ${healthFail} failed, slowest ${slowest} ms, peak rss ${peakRss} MB, peak cgroup ${peakCg || 'n/a'} MB`);
 
 if (expect === 'ok') {
-  if (r.status !== 200 || !body.includes('<html')) problems.push(`report status ${r.status}`);
+  if (r.status !== 200 || body.length < 10000 || !body.includes('Full chart reading')) problems.push(`report status ${r.status}, ${body.length} bytes`);
 } else if (r.status < 500 || !body.startsWith('{')) problems.push(`expected a clean 5xx JSON failure, got ${r.status}`);
 if (second.status !== 429) problems.push(`concurrent report should be 429, got ${second.status}`);
 if (healthFail > 0) problems.push(`${healthFail} health polls failed during the report`);

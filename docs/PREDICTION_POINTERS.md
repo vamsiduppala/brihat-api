@@ -1,12 +1,21 @@
 # Prediction Pointers — what the engine can answer, how to reach it, and how it is computed
 
+> **GET edition.** Every route below is called with **GET** (inputs in the query string: plain keys,
+> dotted keys like `birth.lat=17.68`, or `?body=<JSON>`). Routes that were POST keep their path, except
+> `/bphs/35/nabhasa`, `/bphs/36/yogas`, `/bphs/sthana-bala` and `/bphs/kala-bala`, whose computing form is `<path>/run`.
+> **Start with `GET /chart?date=YYYY-MM-DD&time=HH:MM&lat=..&lng=..&tz=5.5`**: it returns every planet position,
+> sign, house, nakshatra, dignity, varga, yoga, ashtakavarga and dasha the routes below take as input.
+> `/ai/route` and `/ai/answer` were removed: the assistant reading this does that routing itself.
+> Every route with a real example request and response: [API_REFERENCE.md](API_REFERENCE.md).
+
+
 **Purpose:** a routing index **with the working shown**. When someone asks a question about
 their life, the backend walks this tree to the nearest pointer. The pointer names the routes
 that answer it — and the **formula** that produces the number, so nobody has to go back to
 the book or read the source to know how an answer was arrived at.
 
 **Why the formulas are here.** Routes alone are dots. A pointer that says
-`POST /karakas/chara → AK` tells you where to knock; it does not tell you that the
+`GET /karakas/chara → AK` tells you where to knock; it does not tell you that the
 Atmakaraka is the planet highest in degree-within-sign with Rahu counted backwards, which is
 the thing you actually need to check the answer, argue with it, or explain it to a user.
 The formulas connect the dots.
@@ -100,10 +109,10 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 ### 1.1 Core constitution ✅
 - **asks:** "who am I", "what am I like", "my personality"
 - **needs:** date, time, place
-- **routes:** `POST /kundali` → `lagna` · `GET /rasis/:i` · `GET /functional-nature/:lagna`
+- **routes:** `GET /kundali` → `lagna` · `GET /rasis/:i` · `GET /functional-nature/:lagna`
 - **precision:** static — no timing
 
-#### 1.1.1 Rising sign and its ruler ✅ — `POST /kundali` → `lagna.lordReading`
+#### 1.1.1 Rising sign and its ruler ✅ — `GET /kundali` → `lagna.lordReading`
 > **Formula** · `computeAscendant()` → `lordOfSign()`
 > 1. From date, time and place compute the local sidereal time, then the ecliptic degree
 >    rising on the eastern horizon. That is the **tropical** ascendant.
@@ -126,7 +135,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > Ordering within each group ascends: the 10th lord is the best of the angles and the 9th of
 > the trines; the 11th and 8th are the worst of theirs.
 
-#### 1.1.3 Chart shape (Nabhasa) ✅ — `POST /bphs/35/nabhasa` · `POST /kundali` → `shape`
+#### 1.1.3 Chart shape (Nabhasa) ✅ — `GET /bphs/35/nabhasa/run` · `GET /kundali` → `shape`
 > **Formula** · BPHS 35.7-17 · `nabhasaYogas()`
 > Needs **all seven** classical planets; a partial chart yields nothing rather than a partial
 > answer. Take the set of signs and houses the seven occupy, then test:
@@ -144,7 +153,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > Per 35.50 these hold across **every** dasha rather than waiting for one, so they belong to
 > the blueprint rather than to timing.
 
-#### 1.1.4 Soul significator (Atmakaraka) ✅ — `POST /karakas/chara` → `AK`
+#### 1.1.4 Soul significator (Atmakaraka) ✅ — `GET /karakas/chara` → `AK`
 > **Formula** · BPHS 32.3-8, 32.13-17 · `charaKarakas()`
 > 1. Take the seven planets **plus Rahu**. Ketu is never a chara karaka.
 > 2. For each, its degree *within* its sign — `longitude mod 30`.
@@ -157,7 +166,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > Verified against the book's own worked table for the standard nativity — all eight offices
 > to the arc-second. Skipping the Rahu reversal misassigns two of the eight.
 
-#### 1.1.5 Karakamsa — the soul's declared theme ✅ **(P29)** — `POST /bphs/33/reading`
+#### 1.1.5 Karakamsa — the soul's declared theme ✅ **(P29)** — `GET /bphs/33/reading`
 > **Formula** · BPHS 33.1 · `karakamsaFacts()`
 > 1. Find the Atmakaraka (1.1.4).
 > 2. **Karakamsa = the navamsa sign it occupies** — `vargaSign(AK longitude, 9)`.
@@ -167,7 +176,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > from the rasi chart, which was a real bug fixed in P32.
 
 #### 1.1.6 Pancha Mahapurusha yogas ⏳ P46 (ch 75)
-#### 1.1.7 Public image vs private self ✅ — `POST /arudhas` → `AL` vs lagna
+#### 1.1.7 Public image vs private self ✅ — `GET /arudhas` → `AL` vs lagna
 > **Formula** · Ch 9.2 · `arudhaOf()`
 > 1. Count zodiacally from the **house's sign** to the **sign its lord occupies**, inclusive.
 > 2. Count that same number of signs onward *from the lord's sign*, inclusive. That is the pada.
@@ -230,7 +239,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > × 60 (§12.4).
 
 #### 1.2.6a Varga classification — how good is a planet across the divisions ✅ **(P4)**
-- `GET /bphs/varga-schemes` · `POST /bphs/varga-classify`
+- `GET /bphs/varga-schemes` · `GET /bphs/varga-classify`
 > **Formula** · BPHS 6.42-53 · `gradeVarga()` → `goodDivisionsFor()` → `classifyVarga()`
 > 1. From the planet's longitude compute its sign in **every division of the scheme**
 >    (Shadvarga 6, Saptavarga 7, Dasavarga 10, Shodasavarga 16).
@@ -293,18 +302,18 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 ### 2.1 What a partner is to you ✅
 - **asks:** "what kind of partner", "what do I want in love"
 - **needs:** date, time, place
-- **routes:** `POST /kundali` (h7) · `POST /karakas/chara` (DK) · `POST /arudhas` (UL)
+- **routes:** `GET /kundali` (h7) · `GET /karakas/chara` (DK) · `GET /arudhas` (UL)
 - **precision:** static
 
-#### 2.1.1 7th house, its lord and occupants ✅ — `POST /kundali` → `houses[6]`
+#### 2.1.1 7th house, its lord and occupants ✅ — `GET /kundali` → `houses[6]`
 > **Formula** · house = `((sign − lagnaSign + 12) mod 12) + 1`; the 7th's sign is
 > `(lagnaSign + 6) mod 12`. Read its lord's placement and dignity, and any occupants.
 
-#### 2.1.2 Darakaraka — the spouse significator ✅ — `POST /karakas/chara` → `DK`
+#### 2.1.2 Darakaraka — the spouse significator ✅ — `GET /karakas/chara` → `DK`
 > **Formula** · BPHS 32.13-17 · the **lowest** of the eight chara-karaka ranks — see 1.1.4.
 > If an exact longitude tie leaves Dara vacant, Venus stands in.
 
-#### 2.1.3 Upapada Lagna — the image of marriage ✅ — `POST /arudhas` → `UL`
+#### 2.1.3 Upapada Lagna — the image of marriage ✅ — `GET /arudhas` → `UL`
 > **Formula** · BPHS 30.1-6 · `upapada()`, `upapadaHouse()`
 > The pada (1.1.7) taken of the **12th house**. ⚠️ **Convention conflict:** BPHS takes the
 > 12th for an **odd** ascendant and the **2nd for an even** one, and its worked example uses
@@ -312,7 +321,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > charts.** The engine exposes both; the app is deliberately unchanged pending a product
 > decision.
 
-#### 2.1.4 The spouse read from the 7th FROM Venus ✅ **(P28)** — `POST /bphs/32/karaka-frames`
+#### 2.1.4 The spouse read from the 7th FROM Venus ✅ **(P28)** — `GET /bphs/32/karaka-frames`
 > **Formula** · BPHS 32.22-24 · `karakaFrameSign()`
 > A matter is judged from a house counted **from its significator**, not from the ascendant:
 > `sign = (significator's sign + house − 1) mod 12`. Venus + 7th → the spouse.
@@ -323,8 +332,8 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > A second, independent frame on the same question, and it disagrees with the natal 7th often
 > enough to be worth showing beside it rather than instead of it.
 
-#### 2.1.5 2nd from UL — what sustains a marriage ✅ — `POST /arudhas`, count 2 from `UL`
-#### 2.1.6 Dara pada (A7) — how the partner is perceived ✅ — `POST /arudhas` → `A7`
+#### 2.1.5 2nd from UL — what sustains a marriage ✅ — `GET /arudhas`, count 2 from `UL`
+#### 2.1.6 Dara pada (A7) — how the partner is perceived ✅ — `GET /arudhas` → `A7`
 > **Formula** · the pada rule of 1.1.7 applied to the 7th house.
 #### 2.1.7 D9 navamsa — the marriage division ✅ — `GET /vargas?longitude=`
 > **Formula** · `vargaSign(L, 9)` — nine equal parts of 3°20′ each. The start sign depends on
@@ -338,7 +347,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > ("Rakshasa, Manushya, Deva") does not fit the rotation the other two follow. The rotation
 > is implemented — a scheme regular in two cases of three is far likelier to have a
 > transcription slip in the odd one — and flagged for a second edition.
-#### 2.1.8 Vivaha & preeti sahams ✅ — `POST /tajaka/sahams`
+#### 2.1.8 Vivaha & preeti sahams ✅ — `GET /tajaka/sahams`
 > **Formula** · Ch 28.8 · `saham(A, B, C)`
 > Every saham is one shape: **`A − B + C`** by day, **`B − A + C`** by night, all mod 360.
 > Then **add 30° if C does not fall between B and A zodiacally**. A few sahams are flagged
@@ -346,9 +355,9 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > *Vivaha* (marriage) = Venus − Saturn + Lagna. *Punya* (fortune) = Moon − Sun + Lagna.
 > Verified against the book's worked artha-saham example (2°30′ Scorpio).
 > Seven sahams need a bhava **cusp** longitude and are left to a caller holding that chart.
-#### 2.1.9 7th-house strength (SAV) ✅ — `POST /ashtakavarga` → `sav[7th sign]` — see §12.8
-#### 2.1.10 Ch 18 rule corpus — 7th house effects ✅ **(P22)** — `POST /bphs/rules/fire`
-#### 2.1.11 Raja yogas involving the 7th ✅ **(P32)** — `POST /bphs/37-40/yogas`
+#### 2.1.9 7th-house strength (SAV) ✅ — `GET /ashtakavarga` → `sav[7th sign]` — see §12.8
+#### 2.1.10 Ch 18 rule corpus — 7th house effects ✅ **(P22)** — `GET /bphs/rules/fire`
+#### 2.1.11 Raja yogas involving the 7th ✅ **(P32)** — `GET /bphs/37-40/yogas`
 
 ### 2.2 When 🔶
 #### 2.2.1 Which dasha activates partnership 🔶 — `GET /dasha/vimshottari?moonLong=` + `getCourtAt`
@@ -381,7 +390,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 ## 3. CAREER & VOCATION
 
 ### 3.1 What work suits you ✅
-#### 3.1.1 Aptitude from the karakamsa ✅ **(P29)** — `POST /bphs/33/reading`
+#### 3.1.1 Aptitude from the karakamsa ✅ **(P29)** — `GET /bphs/33/reading`
 > **Formula** · BPHS 33.36-45, 77-92 · `karakamsaRules()`
 > 1. Build the karakamsa chart (1.1.5): D-9, framed on the Atmakaraka's navamsa.
 > 2. Read which planet occupies the **karakamsa itself, or the 2nd, 3rd or 5th from it** —
@@ -396,14 +405,14 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > 42). Both are whole sentences, so it is a genuine source inconsistency rather than an OCR
 > fault; **we carry neither claim**.
 > Excluded from the same chapter: its medical, hazard, deity and longevity material.
-#### 3.1.2 10th house, lord, occupants ✅ — `POST /kundali` → `houses[9]`
+#### 3.1.2 10th house, lord, occupants ✅ — `GET /kundali` → `houses[9]`
 #### 3.1.3 D10 dasamsa ✅ — `GET /varga?longitude=&divisor=10`
 > **Formula** · ten equal parts of 3°. Odd signs count from the sign itself; even signs from
 > the 9th from it.
-#### 3.1.4 Amatyakaraka — the career karaka ✅ — `POST /karakas/chara` → `AmK`
+#### 3.1.4 Amatyakaraka — the career karaka ✅ — `GET /karakas/chara` → `AmK`
 > **Formula** · the **second** chara-karaka rank (1.1.4).
-#### 3.1.5 Karma pada (A10) — professional reputation ✅ — `POST /arudhas` → `A10`
-#### 3.1.6 Karma saham ✅ — `POST /tajaka/sahams` → `karma` — formula shape in 2.1.8
+#### 3.1.5 Karma pada (A10) — professional reputation ✅ — `GET /arudhas` → `A10`
+#### 3.1.6 Karma saham ✅ — `GET /tajaka/sahams` → `karma` — formula shape in 2.1.8
 #### 3.1.7 Dig bala — which planet is strong at the top of the chart ✅ **(P1/P10)** — `GET /bphs/dig-bala`
 > **Formula** · BPHS 27.7 · `digBala()` — see §12.4. Each planet has a house whose **cusp**
 > gives it full strength and the opposite cusp none: Sun and Mars the 10th, Jupiter and
@@ -417,7 +426,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 #### 3.1.10 Yoga karakas ✅ **(P30)** — `GET /bphs/34/yoga-karaka/:lagna` — formula in 1.1.2
 
 ### 3.2 Career timing 🔶
-#### 3.2.1 Dasha lord's relation to the 10th 🔶 — engine + `POST /kundali`
+#### 3.2.1 Dasha lord's relation to the 10th 🔶 — engine + `GET /kundali`
 #### 3.2.2 Saturn transit to the 10th 🔶 — engine `computeTransit` · **precision:** days
 #### 3.2.3 Annual chart (Varshaphal) muntha ✅ — `GET /tajaka/muntha?lagnaSign=&year=`
 > **Formula** · the muntha advances **one sign per completed year** from the natal ascendant:
@@ -425,7 +434,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 #### 3.2.4 Dasha-bound career effects ⏳ P38 (ch 48)
 
 ### 3.3 Status, rank, recognition ✅ **(P32)**
-#### 3.3.1 Raja yogas — capacity for elevation ✅ — `POST /bphs/37-40/yogas`
+#### 3.3.1 Raja yogas — capacity for elevation ✅ — `GET /bphs/37-40/yogas`
 > **Formula** · BPHS 39-40 · `rajaYogaRules()`
 > ⚠️ **These chapters state their effect as kingship. We state it as ELEVATION** — a capacity
 > to rise in standing and hold authority — **and the reframing is ours, not the text's.** It
@@ -448,7 +457,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > 6+ → the chapter's maximum.
 > 39.44's clause making the outcome depend on being "of royal scion" is **dropped**: a rule
 > conditioned on the class you were born into is not one we surface.
-#### 3.3.3 Rajya saham ✅ — `POST /tajaka/sahams` → `rajya`
+#### 3.3.3 Rajya saham ✅ — `GET /tajaka/sahams` → `rajya`
 #### 3.3.4 ⚠️ The two chapters disagree on how an angle and a trine lord relate ✅ **(P33)**
 > BPHS **34.11-12** gives **six** relations; **41.28** gives **five**, and neither list
 > contains the other. 41.28 names **conjunction** as its own case, which 34.11-12 never does;
@@ -462,7 +471,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 ## 4. WEALTH & RESOURCES
 
 ### 4.1 Capacity to accumulate 🔶
-#### 4.1.1 2nd and 11th houses ✅ — `POST /kundali`
+#### 4.1.1 2nd and 11th houses ✅ — `GET /kundali`
 #### 4.1.2 D2 hora ✅ — `GET /varga?divisor=2`
 > **Formula** · two halves of 15°. **Odd** sign: first half → Leo (Sun's hora), second → Cancer
 > (Moon's). **Even** sign: reversed.
@@ -470,7 +479,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > **Formula** · BPHS 6.5-6 · `bphsHoraLord()`. Same split, but framed as a **lord** rather
 > than a sign — which is how wealth is actually read: a planet in the Sun's hora and one in
 > the Moon's hora behave differently regardless of which sign they sit in.
-#### 4.1.3 Dhana yoga from the Moon ✅ **(P32)** — `POST /bphs/37-40/yogas`
+#### 4.1.3 Dhana yoga from the Moon ✅ **(P32)** — `GET /bphs/37-40/yogas`
 > **Formula** · BPHS 37.6 · benefics in the **upachaya houses (3, 6, 10, 11) counted from the
 > Moon**, graded by how many are there: all three benefics → very affluent, two → medium,
 > one → negligible.
@@ -484,7 +493,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > Kemadruma is the counterweight: **no** planet with the Moon, in her 2nd or 12th, or in an
 > angle from the ascendant. Its shape is reported; its reading (reproach, destitution) is
 > **refused**.
-#### 4.1.6 Combinations for wealth ✅ **(P33)** — `GET /bphs/41/wealth` · `POST /bphs/41-42/reading`
+#### 4.1.6 Combinations for wealth ✅ **(P33)** — `GET /bphs/41/wealth` · `GET /bphs/41-42/reading`
 > **Formula** · BPHS 41.8 · `wealthRules()`
 > **The chapter states its own rule**, at the notes to 41.8: the formula behind its seven
 > "great affluence" verses is **the 5th lord in the 5th and the 11th lord in the 11th**. The
@@ -539,7 +548,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > destitution and of certainty about the future, because "you will struggle financially" trips
 > no doom pattern and is exactly the sentence not to ship. The rules keep a **negative
 > valence** — the safety is in the wording, not in hiding a real headwind from arbitration.
-#### 4.1.8 Aggregate Ashtakavarga on wealth houses ✅ — `POST /ashtakavarga` — see §12.8
+#### 4.1.8 Aggregate Ashtakavarga on wealth houses ✅ — `GET /ashtakavarga` — see §12.8
 
 ### 4.2 Wealth timing 🔶
 #### 4.2.1 11th-lord dasha periods 🔶 — engine
@@ -559,38 +568,38 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 ## 5. CHILDREN & CREATIVITY
 
 ### 5.1 Children 🔶
-#### 5.1.1 5th house, lord, occupants ✅ — `POST /kundali` → `houses[4]`
+#### 5.1.1 5th house, lord, occupants ✅ — `GET /kundali` → `houses[4]`
 #### 5.1.2 D7 saptamsa ✅ — `GET /varga?divisor=7`
 > **Formula** · seven equal parts of 4°17′08″. Odd signs count from the sign itself; even
 > signs from the 7th from it.
-#### 5.1.3 Putrakaraka ✅ — `POST /karakas/chara` → `PK` — the sixth chara rank (1.1.4)
-#### 5.1.4 Putra saham ✅ — `POST /tajaka/sahams` → `putra` — shape in 2.1.8
+#### 5.1.3 Putrakaraka ✅ — `GET /karakas/chara` → `PK` — the sixth chara rank (1.1.4)
+#### 5.1.4 Putra saham ✅ — `GET /tajaka/sahams` → `putra` — shape in 2.1.8
 #### 5.1.5 Ch 16 rule corpus — 5th house effects ✅ **(P21)**
 #### 5.1.6 Child-timing indications ✅ **(P21)** — `GET /bphs/child-timing`
 > **Formula** · BPHS 16.18-20 · ages read off static placements, the same trick ch 70 uses
 > for transits — an **age** attached to a placement rather than to a period.
-#### 5.1.7 Mantra pada (A5) ✅ — `POST /arudhas` → `A5`
-#### 5.1.8 Children read from the 5th FROM Jupiter ✅ **(P28)** — `POST /bphs/32/karaka-frames`
+#### 5.1.7 Mantra pada (A5) ✅ — `GET /arudhas` → `A5`
+#### 5.1.8 Children read from the 5th FROM Jupiter ✅ **(P28)** — `GET /bphs/32/karaka-frames`
 > **Formula** · `(Jupiter's sign + 4) mod 12` — see 2.1.4.
 
-### 5.2 Creative output ✅ — 5th house + Venus/Mercury condition, `POST /kundali`
+### 5.2 Creative output ✅ — 5th house + Venus/Mercury condition, `GET /kundali`
 > Also 3.1.1: the karakamsa aptitude block is the stronger signal for creative *vocation*.
 
 ---
 
 ## 6. HOME, FAMILY & PROPERTY
 
-#### 6.1 4th house, lord, occupants ✅ — `POST /kundali` → `houses[3]`
+#### 6.1 4th house, lord, occupants ✅ — `GET /kundali` → `houses[3]`
 #### 6.2 D4 chaturthamsa ✅ — `GET /varga?divisor=4`
 > **Formula** · four parts of 7°30′, counted 1st / 4th / 7th / 10th from the sign.
 #### 6.3 D12 — parents and inheritance ✅ — `GET /varga?divisor=12`
 > **Formula** · twelve parts of 2°30′, counted from the sign itself.
-#### 6.4 Matri / Pitri karakas ✅ — `POST /karakas/chara` → `MK`, `PiK`
-#### 6.4a The father, read from the 9th FROM the Sun ✅ — `POST /bphs/32/karaka-frames`
+#### 6.4 Matri / Pitri karakas ✅ — `GET /karakas/chara` → `MK`, `PiK`
+#### 6.4a The father, read from the 9th FROM the Sun ✅ — `GET /bphs/32/karaka-frames`
 #### 6.4b The mother, read from the 4th FROM the Moon ✅ — same route (BPHS 32.22-24)
 #### 6.4c Maternal relatives — the 6th from Mercury ✅ — same route
 > All three use the frame formula of 2.1.4: `(significator's sign + house − 1) mod 12`.
-#### 6.5 Sukha pada (A4) ✅ — `POST /arudhas` → `A4`
+#### 6.5 Sukha pada (A4) ✅ — `GET /arudhas` → `A4`
 #### 6.6 Vehicles and comforts — D16 ✅ — `GET /varga?divisor=16`
 #### 6.7 Ch 15 rule corpus — 4th house effects ✅ **(P21)**
 #### 6.8 Which book's significators? 🔶 — `GET /bphs/32/karakas`
@@ -606,10 +615,10 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 
 ### 7.1 Leaving home / relocating 🔶
 - **asks:** "will I move", "should I move abroad", "when do I leave home"
-#### 7.1.1 4th house (roots) vs 12th (foreign, distance) ✅ — `POST /kundali`
-#### 7.1.2 3rd house — short journeys ✅ — `POST /kundali` → `houses[2]`
-#### 7.1.3 9th house — long journeys ✅ — `POST /kundali` → `houses[8]`
-#### 7.1.4 Paradesa saham — foreign countries ✅ — `POST /tajaka/sahams-bhava` → `paradesa`
+#### 7.1.1 4th house (roots) vs 12th (foreign, distance) ✅ — `GET /kundali`
+#### 7.1.2 3rd house — short journeys ✅ — `GET /kundali` → `houses[2]`
+#### 7.1.3 9th house — long journeys ✅ — `GET /kundali` → `houses[8]`
+#### 7.1.4 Paradesa saham — foreign countries ✅ — `GET /tajaka/sahams-bhava` → `paradesa`
 > Needs a bhava **cusp** longitude, so it is served by the bhava-aware route. Shape in 2.1.8.
 #### 7.1.5 Direction to travel or settle ✅ **(P1)** — `GET /bphs/strength-seeds` → `digBalaHouse`
 > **Formula** · BPHS 3.35-38 · lookup + condition.
@@ -618,7 +627,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > A planet **with** directional strength favours its own direction during its periods; a
 > direction ruled by a planet **without** dig bala brings obstruction. So the reading is the
 > direction-lord's dig bala (3.1.7), not the direction alone.
-#### 7.1.6 Jalapatana saham — crossing an ocean ✅ — `POST /tajaka/sahams-bhava` → `jalapatana`
+#### 7.1.6 Jalapatana saham — crossing an ocean ✅ — `GET /tajaka/sahams-bhava` → `jalapatana`
 #### 7.1.7 Ch 23 rule corpus — 12th house effects ✅ **(P24)**
 #### 7.1.8 Ambulation class for the journey ✅ **(P2)** — `GET /bphs/sign-class?sign=`
 > **Formula** · BPHS 4.6-8 · lookup with one twist. Quadruped signs favour land, animals and
@@ -647,15 +656,15 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 
 ## 8. EDUCATION & LEARNING
 
-#### 8.1 4th (schooling) and 5th (intellect) ✅ — `POST /kundali`
+#### 8.1 4th (schooling) and 5th (intellect) ✅ — `GET /kundali`
 #### 8.2 D24 — formal learning ✅ — `GET /varga?divisor=24`
 > **Formula** · 24 parts of 1°15′. Odd signs count from Leo, even signs from Cancer.
-#### 8.3 Vidya saham ✅ — `POST /tajaka/sahams` → `vidya` — shape in 2.1.8
-#### 8.4 Sastra saham — the sciences ✅ — `POST /tajaka/sahams` → `sastra`
+#### 8.3 Vidya saham ✅ — `GET /tajaka/sahams` → `vidya` — shape in 2.1.8
+#### 8.4 Sastra saham — the sciences ✅ — `GET /tajaka/sahams` → `sastra`
 > Note: `sastra` is itself an **input** to later sahams, so the table is ordered to resolve it
 > first — chained sahams are computed in dependency order.
 #### 8.5 Auspicious day to begin study ✅ — `GET /muhurta?task=teaching-alphabet`
-#### 8.6 Aptitude for learning ✅ **(P29)** — `POST /bphs/33/reading` — see 3.1.1
+#### 8.6 Aptitude for learning ✅ **(P29)** — `GET /bphs/33/reading` — see 3.1.1
 > The karakamsa block names the *kind* of learning: philosophy, logic, mathematics, music,
 > rhetoric. A stronger answer than "the 5th house is strong".
 
@@ -663,10 +672,10 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 
 ## 9. OBSTACLES, ENEMIES, LITIGATION
 
-#### 9.1 6th house ✅ — `POST /kundali` → `houses[5]`
-#### 9.2 Gnatikaraka — rivals ✅ — `POST /karakas/chara` → `GK` — the seventh chara rank
-#### 9.3 Satru saham ✅ — `POST /tajaka/sahams` → `satru`
-#### 9.4 Vipareeta raja yoga — difficulty that inverts into gain ✅ — `POST /kundali` → `vipareeta`
+#### 9.1 6th house ✅ — `GET /kundali` → `houses[5]`
+#### 9.2 Gnatikaraka — rivals ✅ — `GET /karakas/chara` → `GK` — the seventh chara rank
+#### 9.3 Satru saham ✅ — `GET /tajaka/sahams` → `satru`
+#### 9.4 Vipareeta raja yoga — difficulty that inverts into gain ✅ — `GET /kundali` → `vipareeta`
 > **Formula** · BPHS 17.2 + 19.4-7 · the lords of the **dusthanas (6, 8, 12)** placed in one
 > another's houses, or otherwise afflicted, invert: the harm they would do is turned against
 > the difficulty itself. Encoded as `VIPAREETA_READING`, named once rather than restated per
@@ -696,13 +705,13 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 
 ## 10. SPIRITUALITY & INNER LIFE
 
-#### 10.1 9th house, dharma ✅ — `POST /kundali` → `houses[8]`
-#### 10.2 12th house — release, isolation ✅ — `POST /kundali` → `houses[11]`
+#### 10.1 9th house, dharma ✅ — `GET /kundali` → `houses[8]`
+#### 10.2 12th house — release, isolation ✅ — `GET /kundali` → `houses[11]`
 #### 10.3 D20 — practice and discipline ✅ — `GET /varga?divisor=20`
 > **Formula** · 20 parts of 1°30′. Movable signs count from Aries, fixed from Sagittarius,
 > dual from Leo.
-#### 10.4 Atmakaraka's condition ✅ — `POST /karakas/chara` — see 1.1.4
-#### 10.5 Karakamsa — the soul's stated subject ✅ **(P29)** — `POST /bphs/33/reading`
+#### 10.4 Atmakaraka's condition ✅ — `GET /karakas/chara` — see 1.1.4
+#### 10.5 Karakamsa — the soul's stated subject ✅ **(P29)** — `GET /bphs/33/reading`
 > The karakamsa **sign** itself carries a reading (33.2-8), separate from the planets in it —
 > and it is a **lookup keyed on the frame**, not a rule, because there is no planet-condition
 > to test. Five of the twelve signs are refused (hazard and medical claims); Pisces is the
@@ -766,7 +775,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 >   sub-period rule is not verified against *this* chapter.
 
 #### 11.1.4 **Which dasha system applies to THIS chart** ✅ **NEW (P37)** ← *the crown jewel*
-`POST /bphs/46/select-dasha`
+`GET /bphs/46/select-dasha`
 > **Formula** · BPHS 46.17-43 · `selectDashaSystem()`
 > 1. **Vimshottari always applies** — 46.2-5 makes it the default for everyone, not a
 >    conditional option. It is never returned as a candidate.
@@ -993,7 +1002,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > exist (`computeTransit`, dated dasha boundaries) and the shape is Part 29's `vargaFacts` —
 > project the facts to that moment, then run the same predicates unchanged.
 
-#### 11.1.10 Reading a rasi dasha from the DASHA RASI ✅ **(P38)** — `POST /bphs/dasha/chara`
+#### 11.1.10 Reading a rasi dasha from the DASHA RASI ✅ **(P38)** — `GET /bphs/dasha/chara`
 > **Formula** · BPHS 50.4-10 · `charaHouseVerdict()`, `charaRasiVerdict()`
 > Nine structural clauses, portable across **every** rasi dasha (Chara, Sthira, Trikona and
 > the rest), because they all count **from the dasha rasi — not from the ascendant**.
@@ -1228,7 +1237,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 #### 11.3.2 Mudda dasha ✅ — `GET /dasha/mudda`
 > **Formula** · `muddaDays(lord) = its Vimshottari years × 3`. The 120-year cycle compressed
 > into a 360-day year, so Venus's 20 years become 60 days of the annual chart.
-#### 11.3.3 Patyayini ✅ — `POST /dasha/patyayini`
+#### 11.3.3 Patyayini ✅ — `GET /dasha/patyayini`
 > **Formula** · each planet's share of the year is proportional to its **advancement within
 > its rasi**, so the annual chart's periods are unequal and chart-specific.
 #### 11.3.4 Harsha bala ✅ — `GET /tajaka/harsha`
@@ -1297,7 +1306,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > - **Ghatika lagna** (power, rank) — one sign per **1 ghati**
 > ⚠️ The Bhava-lagna rate was **corrected in this codebase**: it had been 4× too fast, which
 > broke the 5 / 2.5 / 1 ordering the chapter states.
-#### 11.5.2 Do the four charts agree? ✅ **(P2)** — `POST /bphs/bhava-agreement`
+#### 11.5.2 Do the four charts agree? ✅ **(P2)** — `GET /bphs/bhava-agreement`
 > **Formula** · BPHS 5.9 notes · `bhavaAgreement()`
 > Count how many of the four ascendants place a planet in the **same bhava**. **4 of 4** means
 > that bhava's results arrive in full; fewer means proportionally. Cheap, real corroboration,
@@ -1371,7 +1380,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > small teeth, complexion, weight in karshas) ending in a death prediction. No meaning is
 > invented to replace them: the rules carry a neutral summary and nothing more.
 
-#### 11.7.2 Elemental temperament and guna ✅ — `POST /bphs/76/temperament`
+#### 11.7.2 Elemental temperament and guna ✅ — `GET /bphs/76/temperament`
 > **Formula** · BPHS 76, 77.1-4 · `dominantElement()`, `dominantGuna()`
 > Both are read off **Shadbala** — not off sign distribution. Sum each group's strength and take
 > the largest.
@@ -1474,7 +1483,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 ## 12. THE ANSWERING ENGINE
 
 ### 12.1 Evaluate conditions against a chart ✅ **(P1)**
-- `POST /rules/evaluate` — `{ facts, predicates }` → which held, which did not
+- `GET /rules/evaluate` — `{ facts, predicates }` → which held, which did not
 > **The predicate kinds**, each a formula over `ChartFacts`:
 > | kind | asks |
 > |---|---|
@@ -1492,7 +1501,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > not fire", not to a crash or a guess.
 
 ### 12.2 Fire and rank a rule set ✅ **(P1)**
-- `POST /rules/fire` — `{ facts, rules }` → ranked hits with traceable verse ids
+- `GET /rules/fire` — `{ facts, rules }` → ranked hits with traceable verse ids
 > **Formula** · `arity` is **counted, never authored**: it is the number of conditions in
 > `when`. That is what lets the engine rank a 6-condition rule above a 1-condition one.
 > A rule whose `unless` holds is **dropped entirely**, not down-weighted — BPHS ch 10 is an
@@ -1599,7 +1608,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 
 ### 12.5 Tendency — which way a strength points ✅ **(P12)**
 - `GET /bphs/ishta-kashta?uchchaBala=&cheshtaBala=` · `/bala-tendency?virupas=` ·
-  `/subhanka?tier=&divisor=` · `/aspect-tendency?drishti=&tier=` · `POST /bphs/ishta-attribution`
+  `/subhanka?tier=&divisor=` · `/aspect-tendency?drishti=&tier=` · `GET /bphs/ishta-attribution`
 > **Formula** · BPHS 28.6 · `ishtaPhala()`, `ishtaKashtaOf()`
 > The verse says "reduce 1 from each rasmi, multiply by 10, add, halve". Reducing 1 and
 > multiplying by 10 is exactly the inverse of the rasmi conversion — so the whole verse
@@ -1617,7 +1626,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 > are independent: a planet can be strong and hostile.
 
 ### 12.6 Bhava effect — BPHS's own arbitration procedure ✅ **(P12)**
-- `POST /bphs/bhava-effect` → `{ auspicious, inauspicious, net, verdict, ledger }`
+- `GET /bphs/bhava-effect` → `{ auspicious, inauspicious, net, verdict, ledger }`
 > **Formula** · BPHS 28.15-20 · `bhavaEffect()`
 > A **signed ledger**, in the verse's own order: bhava strength → lord strength → occupants →
 > aspects → dignity → Ashtakavarga. Every term is signed and nothing is special-cased.
@@ -1696,7 +1705,7 @@ Almost every pointer below eventually calls one of these, so they are stated onc
 
 ### 12.10 Arbitration — the full ordering ✅ **(P19)**
 - `GET /bphs/arbitration` → the ordering, with the verse behind each stage
-- `POST /bphs/arbitrate` → ranked findings, withheld items with reasons, ties reported as mixed
+- `GET /bphs/arbitrate` → ranked findings, withheld items with reasons, ties reported as mixed
 > **Formula** · `arbitrate()` — nine stages, in order:
 > 1. **Cancellation** — a rule whose `unless` holds is dropped outright, not down-weighted.
 >    *(BPHS ch 10, an entire chapter of antidotes.)*

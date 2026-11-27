@@ -126,6 +126,17 @@ const commit = await gh('POST', `/repos/${repoName}/git/commits`, {
 await gh('PATCH', `/repos/${repoName}/git/refs/heads/${branch}`, { sha: commit.sha });
 console.log(`pushed commit ${commit.sha.slice(0, 7)}: https://github.com/${repoName}/commit/${commit.sha}`);
 
+// Render's GitHub auto-deploy does not reliably fire for API-made commits, so trigger the
+// deploy explicitly through the service's Deploy Hook (Settings > Deploy Hook) when we have it.
+const hook = process.env.RENDER_DEPLOY_HOOK;
+if (hook) {
+  const res = await fetch(hook, { method: 'POST' });
+  console.log(res.ok ? 'Render deploy triggered via deploy hook' : `Render deploy hook failed: ${res.status} ${await res.text()}`);
+  if (!res.ok) process.exit(1);
+} else {
+  console.log('no Render deploy hook stored: if Render does not start a deploy, use Manual Deploy > Deploy latest commit');
+}
+
 // ── 4. Wait for Render to serve this build ──────────────────────────────────
 if (args.has('--no-wait')) process.exit(0);
 console.log(`\nwaiting for ${LIVE} to report build ${buildId} (Render builds take ~5-10 min)…`);
