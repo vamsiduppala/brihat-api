@@ -10,6 +10,8 @@ import { getChatStatus, ackChat, updateChatStatus } from './chatBuffer.js';
 import { runServerAIPipeline, type HistoryTurn } from './geminiPipeline.js';
 import crypto from 'crypto';
 import { Worker } from 'node:worker_threads';
+import { readFileSync } from 'node:fs';
+import { cpus as osCpus } from 'node:os';
 import { existsSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -189,21 +191,71 @@ function buildKundaliReading(input: KundaliInput) {
  * the host's health check) during the build. Under vitest, which cannot load a .ts worker,
  * it runs inline as before.
  */
+// Written by deploy.ps1 on every deploy, so the script can tell when the new build is live.
+const BUILD_ID = (() => {
+  try { return readFileSync(new URL('../build-id.txt', import.meta.url), 'utf8').trim(); } catch { return 'dev'; }
+})();
+// Heap cap for the report worker: past it the worker fails with ERR_WORKER_OUT_OF_MEMORY and
+// the server stays up, instead of the whole container being OOM-killed. Tunable without a code
+// change via REPORT_WORKER_HEAP_MB.
+const REPORT_WORKER_HEAP_MB = Number(process.env.REPORT_WORKER_HEAP_MB ?? 256);
+let reportsRunning = 0;
+let rssPeakMB = 0;
+setInterval(() => {
+  const rss = process.memoryUsage().rss / 1048576;
+  if (rss > rssPeakMB) rssPeakMB = rss;
+}, 500).unref();
+
+export class ReportBusy extends Error {}
+
 function buildReportOffThread(birth: unknown, opts: Record<string, unknown>): Promise<string> {
   if (process.env.VITEST) {
     return Promise.resolve(buildFullReport(birth as never, {
       ...opts, now: typeof opts.now === 'string' ? new Date(opts.now) : undefined,
     } as never));
   }
-  return new Promise((resolveHtml, reject) => {
-    const worker = new Worker(new URL('./report/worker.ts', import.meta.url), { workerData: { birth, opts } });
+  // One report at a time: a second concurrent build would double the memory the first needs.
+  if (reportsRunning > 0) return Promise.reject(new ReportBusy('a report is already being built'));
+  reportsRunning++;
+  return new Promise<string>((resolveHtml, reject) => {
+    const worker = new Worker(new URL('./report/worker.ts', import.meta.url), {
+      workerData: { birth, opts },
+      resourceLimits: { maxOldGenerationSizeMb: REPORT_WORKER_HEAP_MB },
+    });
+    let settled = false;
+    const settle = (fn: () => void) => { if (!settled) { settled = true; reportsRunning--; fn(); } };
     worker.once('message', (m: { ok: boolean; html?: string; message?: string }) => {
-      if (m.ok) resolveHtml(m.html!); else reject(new Error(m.message));
+      settle(() => (m.ok ? resolveHtml(m.html!) : reject(new Error(m.message))));
       void worker.terminate();
     });
-    worker.once('error', reject);
-    worker.once('exit', (code) => { if (code !== 0) reject(new Error(`report worker exited with code ${code}`)); });
+    worker.once('error', (e) => settle(() => reject(e)));
+    worker.once('exit', (code) => settle(() => reject(new Error(`report worker exited with code ${code}`))));
   });
+}
+
+/** Container facts for diagnosing a host: cgroup v2 limits/usage, with v1 fallbacks. */
+function readDiag() {
+  const rd = (p: string): string | null => { try { return readFileSync(p, 'utf8').trim(); } catch { return null; } };
+  const mb = (n: number) => Math.round(n / 1048576);
+  const mu = process.memoryUsage();
+  const toMB = (v: string | null) => (v && /^\d+$/.test(v) ? mb(Number(v)) : v);
+  return {
+    build: BUILD_ID,
+    uptimeSec: Math.round(process.uptime()),
+    node: process.version,
+    cpus: osCpus().length,
+    reportsRunning,
+    reportWorkerHeapMB: REPORT_WORKER_HEAP_MB,
+    processMB: { rss: mb(mu.rss), rssPeak: Math.round(rssPeakMB), heapUsed: mb(mu.heapUsed), heapTotal: mb(mu.heapTotal), external: mb(mu.external) },
+    cgroup: {
+      memoryMaxMB: toMB(rd('/sys/fs/cgroup/memory.max') ?? rd('/sys/fs/cgroup/memory/memory.limit_in_bytes')),
+      memoryCurrentMB: toMB(rd('/sys/fs/cgroup/memory.current') ?? rd('/sys/fs/cgroup/memory/memory.usage_in_bytes')),
+      memoryPeakMB: toMB(rd('/sys/fs/cgroup/memory.peak') ?? rd('/sys/fs/cgroup/memory/memory.max_usage_in_bytes')),
+      memoryEvents: rd('/sys/fs/cgroup/memory.events'),
+      cpuMax: rd('/sys/fs/cgroup/cpu.max') ?? rd('/sys/fs/cgroup/cpu/cpu.cfs_quota_us'),
+      cpuStat: rd('/sys/fs/cgroup/cpu.stat'),
+    },
+  };
 }
 
 export function buildServer() {
@@ -226,6 +278,7 @@ export function buildServer() {
   });
 
   app.get('/health', async () => ({ ok: true, service: 'aura-knowledge', version: '0.1.0' }));
+  app.get('/diag', async () => readDiag());
 
   // ── Mentor (§4.7) ───────────────────────────────────────────────────────────
   // Stateless on purpose: threads live on the device, so a signed-out user has a Mentor and
@@ -1463,6 +1516,11 @@ export function buildServer() {
         .header('content-disposition', 'inline; filename="full-chart-reading.html"')
         .send(html);
     } catch (e) {
+      if (e instanceof ReportBusy) {
+        return reply.code(429).header('retry-after', '60').send({
+          error: 'another report is being built right now; retry in a minute',
+        });
+      }
       req.log.error({ err: e }, 'report build failed');
       return reply.code(500).send({
         error: 'report could not be built',
